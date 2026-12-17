@@ -1,0 +1,1960 @@
+{
+  "dev": {
+    "groups": {
+      "all": {
+        "n": 12,
+        "top3": {
+          "submitted": 12,
+          "bm25": 8,
+          "plain": 12,
+          "instructed": 12,
+          "semantic-original-centered": 12,
+          "keyword-original": 6,
+          "semantic-rich-raw": 12,
+          "terms": 8
+        },
+        "noTerms": 0
+      },
+      "cross": {
+        "n": 6,
+        "top3": {
+          "submitted": 6,
+          "bm25": 2,
+          "plain": 6,
+          "instructed": 6,
+          "semantic-original-centered": 6,
+          "keyword-original": 0,
+          "semantic-rich-raw": 6,
+          "terms": 3
+        },
+        "noTerms": 0
+      },
+      "nonEnglish": {
+        "n": 4,
+        "top3": {
+          "submitted": 4,
+          "bm25": 0,
+          "plain": 4,
+          "instructed": 4,
+          "semantic-original-centered": 4,
+          "keyword-original": 0,
+          "semantic-rich-raw": 4,
+          "terms": 1
+        },
+        "noTerms": 0
+      },
+      "hindiMarathi": {
+        "n": 2,
+        "top3": {
+          "submitted": 2,
+          "bm25": 0,
+          "plain": 2,
+          "instructed": 2,
+          "semantic-original-centered": 2,
+          "keyword-original": 0,
+          "semantic-rich-raw": 2,
+          "terms": 0
+        },
+        "noTerms": 0
+      }
+    },
+    "rows": [
+      {
+        "id": "Q01",
+        "query": "hi",
+        "note": "mr",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 5
+        }
+      },
+      {
+        "id": "Q02",
+        "query": "en",
+        "note": "hi",
+        "terms": 5,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "Q03",
+        "query": "mr",
+        "note": "en",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 3,
+          "terms": 4
+        }
+      },
+      {
+        "id": "Q04",
+        "query": "en",
+        "note": "mr",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 3,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "Q05",
+        "query": "mr",
+        "note": "hi",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "Q06",
+        "query": "hi",
+        "note": "en",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 3
+        }
+      },
+      {
+        "id": "C01",
+        "query": "mr",
+        "note": "mr",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "C02",
+        "query": "hi",
+        "note": "hi",
+        "terms": 6,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "C03",
+        "query": "en",
+        "note": "en",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "C04",
+        "query": "mr",
+        "note": "mr",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "C05",
+        "query": "hi",
+        "note": "hi",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "C06",
+        "query": "en",
+        "note": "en",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      }
+    ]
+  },
+  "test": {
+    "groups": {
+      "all": {
+        "n": 36,
+        "top3": {
+          "submitted": 34,
+          "bm25": 17,
+          "plain": 34,
+          "instructed": 35,
+          "semantic-original-centered": 31,
+          "keyword-original": 10,
+          "semantic-rich-raw": 30,
+          "terms": 19
+        },
+        "noTerms": 1
+      },
+      "cross": {
+        "n": 24,
+        "top3": {
+          "submitted": 22,
+          "bm25": 5,
+          "plain": 22,
+          "instructed": 23,
+          "semantic-original-centered": 19,
+          "keyword-original": 0,
+          "semantic-rich-raw": 18,
+          "terms": 14
+        },
+        "noTerms": 0
+      },
+      "nonEnglish": {
+        "n": 16,
+        "top3": {
+          "submitted": 14,
+          "bm25": 0,
+          "plain": 14,
+          "instructed": 15,
+          "semantic-original-centered": 12,
+          "keyword-original": 0,
+          "semantic-rich-raw": 10,
+          "terms": 6
+        },
+        "noTerms": 0
+      },
+      "hindiMarathi": {
+        "n": 8,
+        "top3": {
+          "submitted": 8,
+          "bm25": 0,
+          "plain": 8,
+          "instructed": 8,
+          "semantic-original-centered": 6,
+          "keyword-original": 0,
+          "semantic-rich-raw": 8,
+          "terms": 3
+        },
+        "noTerms": 0
+      }
+    },
+    "rows": [
+      {
+        "id": "Q07",
+        "query": "en",
+        "note": "mr",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 5,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": null,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "Q08",
+        "query": "en",
+        "note": "mr",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "Q09",
+        "query": "en",
+        "note": "mr",
+        "terms": 5,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 5,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 3
+        }
+      },
+      {
+        "id": "Q10",
+        "query": "en",
+        "note": "mr",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 3,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 3,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "Q11",
+        "query": "en",
+        "note": "hi",
+        "terms": 5,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "Q12",
+        "query": "en",
+        "note": "hi",
+        "terms": 6,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 2,
+          "semantic-original-centered": 3,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "Q13",
+        "query": "en",
+        "note": "hi",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 2,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "Q14",
+        "query": "en",
+        "note": "hi",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 2,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "Q15",
+        "query": "en",
+        "note": "en",
+        "terms": 5,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "Q16",
+        "query": "en",
+        "note": "en",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "Q17",
+        "query": "en",
+        "note": "en",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "Q18",
+        "query": "en",
+        "note": "en",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 3,
+          "keyword-original": 3,
+          "semantic-rich-raw": 1,
+          "terms": 3
+        }
+      },
+      {
+        "id": "Q19",
+        "query": "hi",
+        "note": "mr",
+        "terms": 3,
+        "ranks": {
+          "submitted": 2,
+          "bm25": null,
+          "plain": 2,
+          "instructed": 2,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 4
+        }
+      },
+      {
+        "id": "Q20",
+        "query": "hi",
+        "note": "mr",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "Q21",
+        "query": "hi",
+        "note": "mr",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 4,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 4
+        }
+      },
+      {
+        "id": "Q22",
+        "query": "hi",
+        "note": "mr",
+        "terms": 5,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 3,
+          "semantic-original-centered": null,
+          "keyword-original": null,
+          "semantic-rich-raw": 2,
+          "terms": null
+        }
+      },
+      {
+        "id": "Q23",
+        "query": "hi",
+        "note": "hi",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 4
+        }
+      },
+      {
+        "id": "Q24",
+        "query": "hi",
+        "note": "hi",
+        "terms": 5,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "Q25",
+        "query": "hi",
+        "note": "hi",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "Q26",
+        "query": "hi",
+        "note": "hi",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 2,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 2,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "Q27",
+        "query": "hi",
+        "note": "en",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 3,
+          "terms": 3
+        }
+      },
+      {
+        "id": "Q28",
+        "query": "hi",
+        "note": "en",
+        "terms": 7,
+        "ranks": {
+          "submitted": 2,
+          "bm25": null,
+          "plain": 2,
+          "instructed": 2,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": null,
+          "terms": 2
+        }
+      },
+      {
+        "id": "Q29",
+        "query": "hi",
+        "note": "en",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": 3,
+          "terms": 5
+        }
+      },
+      {
+        "id": "Q30",
+        "query": "hi",
+        "note": "en",
+        "terms": 5,
+        "ranks": {
+          "submitted": 2,
+          "bm25": null,
+          "plain": 2,
+          "instructed": 2,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 4,
+          "terms": null
+        }
+      },
+      {
+        "id": "Q31",
+        "query": "mr",
+        "note": "mr",
+        "terms": 0,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 3,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 4,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "Q32",
+        "query": "mr",
+        "note": "mr",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 3,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 4,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "Q33",
+        "query": "mr",
+        "note": "mr",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 2,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 2,
+          "keyword-original": 2,
+          "semantic-rich-raw": 1,
+          "terms": 4
+        }
+      },
+      {
+        "id": "Q34",
+        "query": "mr",
+        "note": "mr",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "Q35",
+        "query": "mr",
+        "note": "hi",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "Q36",
+        "query": "mr",
+        "note": "hi",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 3
+        }
+      },
+      {
+        "id": "Q37",
+        "query": "mr",
+        "note": "hi",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "Q38",
+        "query": "mr",
+        "note": "hi",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "Q39",
+        "query": "mr",
+        "note": "en",
+        "terms": 2,
+        "ranks": {
+          "submitted": 5,
+          "bm25": null,
+          "plain": 5,
+          "instructed": 4,
+          "semantic-original-centered": 5,
+          "keyword-original": null,
+          "semantic-rich-raw": null,
+          "terms": null
+        }
+      },
+      {
+        "id": "Q40",
+        "query": "mr",
+        "note": "en",
+        "terms": 1,
+        "ranks": {
+          "submitted": 2,
+          "bm25": null,
+          "plain": 2,
+          "instructed": 2,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": 4,
+          "terms": 3
+        }
+      },
+      {
+        "id": "Q41",
+        "query": "mr",
+        "note": "en",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": 5,
+          "terms": null
+        }
+      },
+      {
+        "id": "Q42",
+        "query": "mr",
+        "note": "en",
+        "terms": 3,
+        "ranks": {
+          "submitted": null,
+          "bm25": null,
+          "plain": null,
+          "instructed": 2,
+          "semantic-original-centered": 5,
+          "keyword-original": null,
+          "semantic-rich-raw": null,
+          "terms": null
+        }
+      }
+    ]
+  },
+  "stress": {
+    "groups": {
+      "all": {
+        "n": 48,
+        "top3": {
+          "submitted": 43,
+          "bm25": 31,
+          "plain": 43,
+          "instructed": 46,
+          "semantic-original-centered": 40,
+          "keyword-original": 16,
+          "semantic-rich-raw": 37,
+          "terms": 37
+        },
+        "noTerms": 0
+      },
+      "cross": {
+        "n": 36,
+        "top3": {
+          "submitted": 31,
+          "bm25": 19,
+          "plain": 31,
+          "instructed": 34,
+          "semantic-original-centered": 28,
+          "keyword-original": 4,
+          "semantic-rich-raw": 25,
+          "terms": 28
+        },
+        "noTerms": 0
+      },
+      "nonEnglish": {
+        "n": 16,
+        "top3": {
+          "submitted": 11,
+          "bm25": 0,
+          "plain": 11,
+          "instructed": 14,
+          "semantic-original-centered": 12,
+          "keyword-original": 0,
+          "semantic-rich-raw": 7,
+          "terms": 9
+        },
+        "noTerms": 0
+      },
+      "hindiMarathi": {
+        "n": 8,
+        "top3": {
+          "submitted": 7,
+          "bm25": 0,
+          "plain": 7,
+          "instructed": 8,
+          "semantic-original-centered": 7,
+          "keyword-original": 0,
+          "semantic-rich-raw": 7,
+          "terms": 6
+        },
+        "noTerms": 0
+      }
+    },
+    "rows": [
+      {
+        "id": "S01",
+        "query": "hi",
+        "note": "mr",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "S02",
+        "query": "mr",
+        "note": "hi",
+        "terms": 2,
+        "ranks": {
+          "submitted": 4,
+          "bm25": null,
+          "plain": 4,
+          "instructed": 3,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": 5,
+          "terms": null
+        }
+      },
+      {
+        "id": "S03",
+        "query": "en",
+        "note": "en",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "S04",
+        "query": "hinglish",
+        "note": "mr",
+        "terms": 5,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": null,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S05",
+        "query": "hi",
+        "note": "hi",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S06",
+        "query": "mr",
+        "note": "en",
+        "terms": 2,
+        "ranks": {
+          "submitted": 4,
+          "bm25": null,
+          "plain": 4,
+          "instructed": 2,
+          "semantic-original-centered": 3,
+          "keyword-original": null,
+          "semantic-rich-raw": null,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S07",
+        "query": "en",
+        "note": "mr",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S08",
+        "query": "hinglish",
+        "note": "hi",
+        "terms": 6,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S09",
+        "query": "hi",
+        "note": "en",
+        "terms": 2,
+        "ranks": {
+          "submitted": 3,
+          "bm25": null,
+          "plain": 3,
+          "instructed": 3,
+          "semantic-original-centered": null,
+          "keyword-original": null,
+          "semantic-rich-raw": 5,
+          "terms": null
+        }
+      },
+      {
+        "id": "S10",
+        "query": "mr",
+        "note": "mr",
+        "terms": 1,
+        "ranks": {
+          "submitted": 2,
+          "bm25": 1,
+          "plain": 2,
+          "instructed": 2,
+          "semantic-original-centered": 2,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "S11",
+        "query": "en",
+        "note": "hi",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 2,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S12",
+        "query": "hinglish",
+        "note": "en",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": null,
+          "terms": 2
+        }
+      },
+      {
+        "id": "S13",
+        "query": "hi",
+        "note": "mr",
+        "terms": 5,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": null,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S14",
+        "query": "mr",
+        "note": "hi",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 3
+        }
+      },
+      {
+        "id": "S15",
+        "query": "en",
+        "note": "en",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S16",
+        "query": "hinglish",
+        "note": "mr",
+        "terms": 5,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 5,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "S17",
+        "query": "hi",
+        "note": "hi",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S18",
+        "query": "mr",
+        "note": "en",
+        "terms": 2,
+        "ranks": {
+          "submitted": 4,
+          "bm25": null,
+          "plain": 4,
+          "instructed": 2,
+          "semantic-original-centered": null,
+          "keyword-original": null,
+          "semantic-rich-raw": null,
+          "terms": null
+        }
+      },
+      {
+        "id": "S19",
+        "query": "en",
+        "note": "mr",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 3,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 3,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S20",
+        "query": "hinglish",
+        "note": "hi",
+        "terms": 5,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": 2,
+          "terms": 5
+        }
+      },
+      {
+        "id": "S21",
+        "query": "hi",
+        "note": "en",
+        "terms": 5,
+        "ranks": {
+          "submitted": 2,
+          "bm25": null,
+          "plain": 2,
+          "instructed": 2,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": null,
+          "terms": 2
+        }
+      },
+      {
+        "id": "S22",
+        "query": "mr",
+        "note": "mr",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 3,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 3,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S23",
+        "query": "en",
+        "note": "hi",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 2,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "S24",
+        "query": "hinglish",
+        "note": "en",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "S25",
+        "query": "hi",
+        "note": "mr",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 3
+        }
+      },
+      {
+        "id": "S26",
+        "query": "mr",
+        "note": "hi",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "S27",
+        "query": "en",
+        "note": "en",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S28",
+        "query": "hinglish",
+        "note": "mr",
+        "terms": 6,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 3,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 5,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 3
+        }
+      },
+      {
+        "id": "S29",
+        "query": "hi",
+        "note": "hi",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 2,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "S30",
+        "query": "mr",
+        "note": "en",
+        "terms": 1,
+        "ranks": {
+          "submitted": 5,
+          "bm25": null,
+          "plain": 5,
+          "instructed": 4,
+          "semantic-original-centered": 4,
+          "keyword-original": null,
+          "semantic-rich-raw": null,
+          "terms": null
+        }
+      },
+      {
+        "id": "S31",
+        "query": "en",
+        "note": "mr",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 2,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S32",
+        "query": "hinglish",
+        "note": "hi",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S33",
+        "query": "hi",
+        "note": "en",
+        "terms": 1,
+        "ranks": {
+          "submitted": 4,
+          "bm25": null,
+          "plain": 4,
+          "instructed": 4,
+          "semantic-original-centered": 3,
+          "keyword-original": null,
+          "semantic-rich-raw": 5,
+          "terms": 5
+        }
+      },
+      {
+        "id": "S34",
+        "query": "mr",
+        "note": "mr",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "S35",
+        "query": "en",
+        "note": "hi",
+        "terms": 5,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 2,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S36",
+        "query": "hinglish",
+        "note": "en",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": 3
+        }
+      },
+      {
+        "id": "S37",
+        "query": "hi",
+        "note": "mr",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 3
+        }
+      },
+      {
+        "id": "S38",
+        "query": "mr",
+        "note": "hi",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S39",
+        "query": "en",
+        "note": "en",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 2,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S40",
+        "query": "hinglish",
+        "note": "mr",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 3,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": null,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "S41",
+        "query": "hi",
+        "note": "hi",
+        "terms": 4,
+        "ranks": {
+          "submitted": 2,
+          "bm25": 1,
+          "plain": 2,
+          "instructed": 2,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 2,
+          "terms": 2
+        }
+      },
+      {
+        "id": "S42",
+        "query": "mr",
+        "note": "en",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": null,
+          "terms": 5
+        }
+      },
+      {
+        "id": "S43",
+        "query": "en",
+        "note": "mr",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 2,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 3
+        }
+      },
+      {
+        "id": "S44",
+        "query": "hinglish",
+        "note": "hi",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S45",
+        "query": "hi",
+        "note": "en",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 3,
+          "keyword-original": null,
+          "semantic-rich-raw": null,
+          "terms": 2
+        }
+      },
+      {
+        "id": "S46",
+        "query": "mr",
+        "note": "mr",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": 1,
+          "semantic-rich-raw": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "S47",
+        "query": "en",
+        "note": "hi",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 1,
+          "keyword-original": null,
+          "semantic-rich-raw": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "S48",
+        "query": "hinglish",
+        "note": "en",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": 1,
+          "plain": 1,
+          "instructed": 1,
+          "semantic-original-centered": 2,
+          "keyword-original": 1,
+          "semantic-rich-raw": null,
+          "terms": 1
+        }
+      }
+    ]
+  },
+  "languages": {
+    "groups": {
+      "all": {
+        "n": 16,
+        "top3": {
+          "submitted": 16,
+          "bm25": 0,
+          "plain": 16,
+          "instructed": 16,
+          "terms": 6
+        },
+        "noTerms": 2
+      },
+      "cross": {
+        "n": 16,
+        "top3": {
+          "submitted": 16,
+          "bm25": 0,
+          "plain": 16,
+          "instructed": 16,
+          "terms": 6
+        },
+        "noTerms": 2
+      }
+    },
+    "rows": [
+      {
+        "id": "L01",
+        "query": "ta",
+        "note": "mr",
+        "terms": 5,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "L02",
+        "query": "ta",
+        "note": "hi",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": 4
+        }
+      },
+      {
+        "id": "L03",
+        "query": "ta",
+        "note": "en",
+        "terms": 0,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "L04",
+        "query": "ta",
+        "note": "mr",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": 2
+        }
+      },
+      {
+        "id": "L05",
+        "query": "bn",
+        "note": "hi",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "L06",
+        "query": "bn",
+        "note": "hi",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "L07",
+        "query": "bn",
+        "note": "mr",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "L08",
+        "query": "bn",
+        "note": "en",
+        "terms": 1,
+        "ranks": {
+          "submitted": 2,
+          "bm25": null,
+          "plain": 2,
+          "instructed": 2,
+          "terms": null
+        }
+      },
+      {
+        "id": "L09",
+        "query": "gu",
+        "note": "mr",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": 1
+        }
+      },
+      {
+        "id": "L10",
+        "query": "gu",
+        "note": "hi",
+        "terms": 0,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "L11",
+        "query": "gu",
+        "note": "en",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "L12",
+        "query": "gu",
+        "note": "mr",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "L13",
+        "query": "te",
+        "note": "en",
+        "terms": 2,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "L14",
+        "query": "te",
+        "note": "mr",
+        "terms": 4,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "L15",
+        "query": "te",
+        "note": "hi",
+        "terms": 1,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": null
+        }
+      },
+      {
+        "id": "L16",
+        "query": "te",
+        "note": "hi",
+        "terms": 3,
+        "ranks": {
+          "submitted": 1,
+          "bm25": null,
+          "plain": 1,
+          "instructed": 1,
+          "terms": null
+        }
+      }
+    ]
+  }
+}

@@ -36,3 +36,9 @@ The fixed [48-item register](../../src/items.json) and preassigned drawing key w
 5. Share only aggregates, including participant, answer, skip and error counts. The drawings and volunteer tool were created from the register. This tests independent wording and recall of visible details. It cannot measure outcomes with actual railway passengers.
 
 The private form, answer key and scoring files are excluded from the repository and static demo to protect the exercise and volunteer data.
+
+### Why investigate the language split?
+
+We grouped the same six known targets by the language of the original register note, using the saved rankings only. For four Marathi notes, BM25 hit four and Param 2 hit two in the first three. For the other two notes, BM25 hit zero and Param 2 hit one. This locates the gap in this pilot without proving a cause. The sample is too small for a general claim. [Aggregate breakdown](language-summary.json)
+
+The desk now lets staff ask for one more remembered detail and compare against the original search. A future test should collect that answer before revealing any leads. Use new participants and unseen targets, apply the same extra text to both methods and retain every miss. No improvement from clarification has been measured here.

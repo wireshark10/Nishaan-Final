@@ -23,9 +23,16 @@ export function fit(rows) {
 
 export function readCutoff(mode,items){
   try {
+    const active=runInfo(mode)
+    if(mode==='semantic' && active.instruction) {
+      const trial=JSON.parse(readFileSync(new URL('../evaluation/instruction.json',import.meta.url),'utf8'))
+      const arm=trial.methods.instructed
+      return trial.corpusHash===digest(items) && trial.model===active.model &&
+        arm.instruction===active.instruction && Number.isFinite(arm.cutoff) ? arm.cutoff : null
+    }
     const d=JSON.parse(readFileSync(new URL('../evaluation/'+mode+'-dev.json', import.meta.url),'utf8'))
     if (d.mode===mode && d.split==='dev' && d.corpusHash===digest(items) &&
-        digest(d.system)===digest(runInfo(mode)) && Number.isFinite(d.cutoff)) return d.cutoff
+        digest(d.system)===digest(active) && Number.isFinite(d.cutoff)) return d.cutoff
   } catch { /* The UI can still display an uncalibrated shortlist. */ }
   return null
 }

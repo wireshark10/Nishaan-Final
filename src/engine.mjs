@@ -5,6 +5,7 @@ import * as util from 'node:util';
 
 const cacheRoot = new URL('../.cache/', import.meta.url);
 const EMBEDDING_MODEL = 'param2-embedding';
+export const RETRIEVAL_INSTRUCTION = 'Retrieve text based on user query.';
 const DOCUMENT_BATCH_SIZE = 16;
 const pendingDocumentLoads = new Map();
 let fileEnvironment = {};
@@ -38,7 +39,8 @@ function configuration() {
   const environment = globalThis.process?.env ?? {};
   const setting = name => (environment[name] ?? fileEnvironment[name])?.trim();
   const model = setting('BHARATGEN_MODEL') || EMBEDDING_MODEL;
-  if (model !== EMBEDDING_MODEL || setting('BHARATGEN_INSTRUCTION')) return null;
+  const instruction = setting('BHARATGEN_INSTRUCTION') || null;
+  if (model !== EMBEDDING_MODEL || (instruction && instruction !== RETRIEVAL_INSTRUCTION)) return null;
 
   let key = setting('BHARATGEN_API_KEY');
   const keyFile = setting('BHARATGEN_API_KEY_FILE');
@@ -57,7 +59,7 @@ function configuration() {
   }
   if (url.protocol !== 'https:' || url.username || url.password || url.hash) return null;
 
-  return { key, url: url.href, model };
+  return { key, url: url.href, model, instruction };
 }
 
 export function configured() {
@@ -200,13 +202,13 @@ async function responseJson(response) {
   return JSON.parse(Buffer.concat(chunks, length).toString('utf8'));
 }
 
-async function embed(input, { url, key, model }) {
+async function embed(input, { url, key, model }, instruction = null) {
   let data;
   try {
     const response = await fetch(url, {
       method: 'POST',
       headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
-      body: JSON.stringify({ input, model }),
+      body: JSON.stringify({ input, model, ...(instruction && { instruction }) }),
       redirect: 'error',
       signal: AbortSignal.timeout(15_000),
     });
@@ -270,7 +272,7 @@ async function writeVector(file, vector) {
 async function queryVectors(texts, config) {
   const vectors = [];
   for (const text of texts) {
-    const [vector] = await embed([text], config);
+    const [vector] = await embed([text], config, config.instruction);
     vectors.push(vector);
   }
   return vectors;
@@ -379,5 +381,11 @@ export async function semanticBatch(queries, items, referenceItems = items) {
 export function runInfo(mode) {
   if (mode === 'keyword') return {name:'BM25', k1:1.2, b:0.75, strategy:'rich-bm25-v2'}
   return {name:'Param 2 Embedding', model:EMBEDDING_MODEL,
-    instruction:null, queryBatch:1, strategy:'rich-language-centered-cosine-v2'}
+    instruction:configuration()?.instruction ?? null, queryBatch:1, strategy:'rich-language-centered-cosine-v2'}
+}
+
+// Offline term index only. The sentence evaluation always sends a single query.
+export async function embedTermBatch(terms) {
+  if (!terms.length || terms.length > DOCUMENT_BATCH_SIZE) throw Error('Expected 1 to 16 terms.');
+  return embed(terms, requireConfiguration(), RETRIEVAL_INSTRUCTION);
 }

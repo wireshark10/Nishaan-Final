@@ -1,0 +1,15 @@
+{
+  "scope": "Retrospective breakdown of six present items by original note language. One Marathi volunteer. No new model calls.",
+  "top3": {
+    "same": {
+      "n": 4,
+      "semantic": 2,
+      "keyword": 4
+    },
+    "different": {
+      "n": 2,
+      "semantic": 1,
+      "keyword": 0
+    }
+  }
+}

@@ -2,6 +2,8 @@
 
 Open the downloaded [offline replay](replay.html). Use the named buttons or add a case ID such as `?case=H01` to the file URL. These are saved Param 2 responses. For a new semantic query, run the [configured local server](../README.md#run-it-locally). Use fictional details only.
 
+**If the jury wants a new item** · [Show the 29-second live recording](https://wireshark10.github.io/Nishaan-Final/intake.mp4) or use a fresh local data directory with the query instruction enabled. At Dadar, log an orange water bottle with a large black dinosaur painted on its side. Reload the desk and set Bandra as the reporting station. Search for “नारंगी बोतल पर काले रंग का डायनासोर बना हुआ था।” Check the returned ID against the receipt and open the ticket. The public browser version can save new records and search them by ID or Keyword. Only the configured local server embeds new records and reports.
+
 **0–30 seconds · Follow a Hindi report to a Marathi record**
 
 “This passenger remembers a blue fish on a lunchbox lid. They ask in Hindi at Dadar. Who should they contact?”

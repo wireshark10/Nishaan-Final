@@ -1,0 +1,2115 @@
+{
+  "definition": "Exact longest token phrase replacement using coverage.js category and color aliases; same normalization on query and each title, feature, text; one unmodified rich BM25 pass. Top3 is unique-target hits / match queries; noHit is zero returned candidates. Cross compares query language to target record language; hiMr includes both directions.",
+  "corpusHash": "414efddb5e81db759f8e943bc7d708e3db77aa3b734b10de5cb0b173b571dae6",
+  "coverageSourceHash": "86e5f247aa8b37e951bed93534383c5051564794dc2102efe2c809fd29a409cf",
+  "engineHash": "c006640b6d59a40237772e6ed9a8bc4d652d0b056b49fb8a1f0912e506ccb7fe",
+  "results": {
+    "dev": {
+      "queriesHash": "d2c06c6dec433fd5650eb115bb5195825a4c4e353f1fdb53d77f514e6009d9db",
+      "metrics": {
+        "allQueries": {
+          "n": 24,
+          "noHit": 0
+        },
+        "unique": {
+          "n": 12,
+          "top3": 8,
+          "noHit": 0
+        },
+        "cross": {
+          "n": 6,
+          "top3": 2,
+          "noHit": 0
+        },
+        "hiMr": {
+          "n": 2,
+          "top3": 0,
+          "noHit": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "Q01",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 8,
+          "top5": [
+            "NS-005",
+            "NS-041",
+            "NS-020",
+            "NS-002",
+            "NS-044"
+          ]
+        },
+        {
+          "id": "Q02",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-008",
+            "NS-009",
+            "NS-018",
+            "NS-012",
+            "NS-045"
+          ]
+        },
+        {
+          "id": "Q03",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 6,
+          "top5": [
+            "NS-017",
+            "NS-016",
+            "NS-001",
+            "NS-028",
+            "NS-013"
+          ]
+        },
+        {
+          "id": "Q04",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 3,
+          "top5": [
+            "NS-012",
+            "NS-021",
+            "NS-022",
+            "NS-036",
+            "NS-024"
+          ]
+        },
+        {
+          "id": "Q05",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 7,
+          "top5": [
+            "NS-025",
+            "NS-004",
+            "NS-037",
+            "NS-028",
+            "NS-007"
+          ]
+        },
+        {
+          "id": "Q06",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 9,
+          "top5": [
+            "NS-035",
+            "NS-032",
+            "NS-020",
+            "NS-008",
+            "NS-023"
+          ]
+        },
+        {
+          "id": "C01",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "mr",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-001",
+            "NS-004",
+            "NS-005",
+            "NS-002",
+            "NS-028"
+          ]
+        },
+        {
+          "id": "C02",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "hi",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-008",
+            "NS-011",
+            "NS-014",
+            "NS-029",
+            "NS-023"
+          ]
+        },
+        {
+          "id": "C03",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "en",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-015",
+            "NS-017",
+            "NS-016",
+            "NS-018",
+            "NS-042"
+          ]
+        },
+        {
+          "id": "C04",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "mr",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-022",
+            "NS-025",
+            "NS-037",
+            "NS-019",
+            "NS-007"
+          ]
+        },
+        {
+          "id": "C05",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "hi",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-029",
+            "NS-011",
+            "NS-041",
+            "NS-014",
+            "NS-008"
+          ]
+        },
+        {
+          "id": "C06",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "en",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-036",
+            "NS-033",
+            "NS-006",
+            "NS-035",
+            "NS-045"
+          ]
+        },
+        {
+          "id": "C07",
+          "kind": "absent",
+          "lang": "en",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-012",
+            "NS-003",
+            "NS-009",
+            "NS-036",
+            "NS-030"
+          ]
+        },
+        {
+          "id": "C08",
+          "kind": "absent",
+          "lang": "en",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-015",
+            "NS-009",
+            "NS-012",
+            "NS-010",
+            "NS-039"
+          ]
+        },
+        {
+          "id": "C09",
+          "kind": "absent",
+          "lang": "en",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-036",
+            "NS-045",
+            "NS-022",
+            "NS-048",
+            "NS-003"
+          ]
+        },
+        {
+          "id": "C10",
+          "kind": "absent",
+          "lang": "en",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-012",
+            "NS-009",
+            "NS-014",
+            "NS-026",
+            "NS-030"
+          ]
+        },
+        {
+          "id": "C11",
+          "kind": "absent",
+          "lang": "hi",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-044",
+            "NS-032",
+            "NS-029",
+            "NS-020",
+            "NS-002"
+          ]
+        },
+        {
+          "id": "C12",
+          "kind": "absent",
+          "lang": "hi",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-005",
+            "NS-017",
+            "NS-041",
+            "NS-047",
+            "NS-038"
+          ]
+        },
+        {
+          "id": "C13",
+          "kind": "absent",
+          "lang": "hi",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-035",
+            "NS-007",
+            "NS-020",
+            "NS-038",
+            "NS-017"
+          ]
+        },
+        {
+          "id": "C14",
+          "kind": "absent",
+          "lang": "hi",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-029",
+            "NS-035",
+            "NS-002",
+            "NS-032",
+            "NS-020"
+          ]
+        },
+        {
+          "id": "C15",
+          "kind": "absent",
+          "lang": "mr",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-022",
+            "NS-019",
+            "NS-007",
+            "NS-036",
+            "NS-023"
+          ]
+        },
+        {
+          "id": "C16",
+          "kind": "absent",
+          "lang": "mr",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-013",
+            "NS-037",
+            "NS-043",
+            "NS-010",
+            "NS-007"
+          ]
+        },
+        {
+          "id": "C17",
+          "kind": "absent",
+          "lang": "mr",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-028",
+            "NS-001",
+            "NS-040",
+            "NS-037",
+            "NS-027"
+          ]
+        },
+        {
+          "id": "C18",
+          "kind": "absent",
+          "lang": "mr",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-029",
+            "NS-028",
+            "NS-025",
+            "NS-027",
+            "NS-026"
+          ]
+        }
+      ]
+    },
+    "main": {
+      "queriesHash": "c8e8dd87e2cd48919314d2f94eca9342539df489a3a2773a5e11cb7c8262e18c",
+      "metrics": {
+        "allQueries": {
+          "n": 48,
+          "noHit": 0
+        },
+        "unique": {
+          "n": 36,
+          "top3": 24,
+          "noHit": 0
+        },
+        "cross": {
+          "n": 24,
+          "top3": 12,
+          "noHit": 0
+        },
+        "hiMr": {
+          "n": 8,
+          "top3": 4,
+          "noHit": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "Q07",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 5,
+          "top5": [
+            "NS-024",
+            "NS-009",
+            "NS-042",
+            "NS-003",
+            "NS-004"
+          ]
+        },
+        {
+          "id": "Q08",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 11,
+          "top5": [
+            "NS-021",
+            "NS-012",
+            "NS-009",
+            "NS-033",
+            "NS-015"
+          ]
+        },
+        {
+          "id": "Q09",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 4,
+          "top5": [
+            "NS-018",
+            "NS-009",
+            "NS-021",
+            "NS-010",
+            "NS-045"
+          ]
+        },
+        {
+          "id": "Q10",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 3,
+          "top5": [
+            "NS-018",
+            "NS-039",
+            "NS-013",
+            "NS-021",
+            "NS-030"
+          ]
+        },
+        {
+          "id": "Q11",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-002",
+            "NS-024",
+            "NS-001",
+            "NS-030",
+            "NS-045"
+          ]
+        },
+        {
+          "id": "Q12",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-005",
+            "NS-003",
+            "NS-006",
+            "NS-001",
+            "NS-048"
+          ]
+        },
+        {
+          "id": "Q13",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-011",
+            "NS-021",
+            "NS-009",
+            "NS-006",
+            "NS-024"
+          ]
+        },
+        {
+          "id": "Q14",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 2,
+          "top5": [
+            "NS-018",
+            "NS-014",
+            "NS-030",
+            "NS-039",
+            "NS-003"
+          ]
+        },
+        {
+          "id": "Q15",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "en",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-003",
+            "NS-045",
+            "NS-004",
+            "NS-048",
+            "NS-030"
+          ]
+        },
+        {
+          "id": "Q16",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "en",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-006",
+            "NS-018",
+            "NS-039",
+            "NS-024",
+            "NS-009"
+          ]
+        },
+        {
+          "id": "Q17",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "en",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-009",
+            "NS-012",
+            "NS-021",
+            "NS-042",
+            "NS-024"
+          ]
+        },
+        {
+          "id": "Q18",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "en",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-012",
+            "NS-009",
+            "NS-003",
+            "NS-006",
+            "NS-039"
+          ]
+        },
+        {
+          "id": "Q19",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 10,
+          "top5": [
+            "NS-017",
+            "NS-014",
+            "NS-044",
+            "NS-032",
+            "NS-038"
+          ]
+        },
+        {
+          "id": "Q20",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 8,
+          "top5": [
+            "NS-023",
+            "NS-008",
+            "NS-035",
+            "NS-020",
+            "NS-041"
+          ]
+        },
+        {
+          "id": "Q21",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 5,
+          "top5": [
+            "NS-035",
+            "NS-020",
+            "NS-029",
+            "NS-032",
+            "NS-025"
+          ]
+        },
+        {
+          "id": "Q22",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 2,
+          "top5": [
+            "NS-023",
+            "NS-028",
+            "NS-002",
+            "NS-044",
+            "NS-035"
+          ]
+        },
+        {
+          "id": "Q23",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "hi",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-017",
+            "NS-014",
+            "NS-041",
+            "NS-026",
+            "NS-038"
+          ]
+        },
+        {
+          "id": "Q24",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "hi",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-020",
+            "NS-035",
+            "NS-044",
+            "NS-023",
+            "NS-014"
+          ]
+        },
+        {
+          "id": "Q25",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "hi",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-023",
+            "NS-032",
+            "NS-002",
+            "NS-020",
+            "NS-005"
+          ]
+        },
+        {
+          "id": "Q26",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "hi",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-026",
+            "NS-014",
+            "NS-029",
+            "NS-020",
+            "NS-002"
+          ]
+        },
+        {
+          "id": "Q27",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 21,
+          "top5": [
+            "NS-041",
+            "NS-017",
+            "NS-014",
+            "NS-038",
+            "NS-005"
+          ]
+        },
+        {
+          "id": "Q28",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 7,
+          "top5": [
+            "NS-023",
+            "NS-032",
+            "NS-035",
+            "NS-002",
+            "NS-008"
+          ]
+        },
+        {
+          "id": "Q29",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 10,
+          "top5": [
+            "NS-032",
+            "NS-023",
+            "NS-014",
+            "NS-038",
+            "NS-020"
+          ]
+        },
+        {
+          "id": "Q30",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 17,
+          "top5": [
+            "NS-002",
+            "NS-044",
+            "NS-026",
+            "NS-035",
+            "NS-029"
+          ]
+        },
+        {
+          "id": "Q31",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "mr",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-031",
+            "NS-025",
+            "NS-037",
+            "NS-034",
+            "NS-033"
+          ]
+        },
+        {
+          "id": "Q32",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "mr",
+          "cross": false,
+          "rank": 2,
+          "top5": [
+            "NS-043",
+            "NS-034",
+            "NS-031",
+            "NS-033",
+            "NS-036"
+          ]
+        },
+        {
+          "id": "Q33",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "mr",
+          "cross": false,
+          "rank": 2,
+          "top5": [
+            "NS-040",
+            "NS-037",
+            "NS-007",
+            "NS-013",
+            "NS-001"
+          ]
+        },
+        {
+          "id": "Q34",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "mr",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-043",
+            "NS-022",
+            "NS-025",
+            "NS-044",
+            "NS-016"
+          ]
+        },
+        {
+          "id": "Q35",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-032",
+            "NS-034",
+            "NS-016",
+            "NS-031",
+            "NS-046"
+          ]
+        },
+        {
+          "id": "Q36",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-035",
+            "NS-034",
+            "NS-022",
+            "NS-028",
+            "NS-031"
+          ]
+        },
+        {
+          "id": "Q37",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 5,
+          "top5": [
+            "NS-040",
+            "NS-022",
+            "NS-016",
+            "NS-013",
+            "NS-038"
+          ]
+        },
+        {
+          "id": "Q38",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 2,
+          "top5": [
+            "NS-004",
+            "NS-044",
+            "NS-043",
+            "NS-013",
+            "NS-031"
+          ]
+        },
+        {
+          "id": "Q39",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 2,
+          "top5": [
+            "NS-007",
+            "NS-030",
+            "NS-013",
+            "NS-040",
+            "NS-031"
+          ]
+        },
+        {
+          "id": "Q40",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 3,
+          "top5": [
+            "NS-034",
+            "NS-031",
+            "NS-033",
+            "NS-036",
+            "NS-032"
+          ]
+        },
+        {
+          "id": "Q41",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 3,
+          "top5": [
+            "NS-037",
+            "NS-013",
+            "NS-039",
+            "NS-040",
+            "NS-023"
+          ]
+        },
+        {
+          "id": "Q42",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "en",
+          "cross": true,
+          "rank": null,
+          "top5": [
+            "NS-013",
+            "NS-044",
+            "NS-004",
+            "NS-010",
+            "NS-037"
+          ]
+        },
+        {
+          "id": "Q43",
+          "kind": "absent",
+          "lang": "en",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-009",
+            "NS-012",
+            "NS-021",
+            "NS-008",
+            "NS-010"
+          ]
+        },
+        {
+          "id": "Q44",
+          "kind": "absent",
+          "lang": "en",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-021",
+            "NS-018",
+            "NS-027",
+            "NS-033",
+            "NS-023"
+          ]
+        },
+        {
+          "id": "Q45",
+          "kind": "absent",
+          "lang": "hi",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-014",
+            "NS-038",
+            "NS-041",
+            "NS-017",
+            "NS-008"
+          ]
+        },
+        {
+          "id": "Q46",
+          "kind": "absent",
+          "lang": "hi",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-044",
+            "NS-035",
+            "NS-020",
+            "NS-041",
+            "NS-005"
+          ]
+        },
+        {
+          "id": "Q47",
+          "kind": "absent",
+          "lang": "mr",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-016",
+            "NS-022",
+            "NS-040",
+            "NS-034",
+            "NS-013"
+          ]
+        },
+        {
+          "id": "Q48",
+          "kind": "absent",
+          "lang": "mr",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-001",
+            "NS-007",
+            "NS-028",
+            "NS-043",
+            "NS-027"
+          ]
+        },
+        {
+          "id": "Q49",
+          "kind": "ambiguous",
+          "lang": "en",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-016",
+            "NS-017",
+            "NS-015",
+            "NS-018",
+            "NS-013"
+          ]
+        },
+        {
+          "id": "Q50",
+          "kind": "ambiguous",
+          "lang": "hi",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-023",
+            "NS-032",
+            "NS-020",
+            "NS-021",
+            "NS-005"
+          ]
+        },
+        {
+          "id": "Q51",
+          "kind": "ambiguous",
+          "lang": "mr",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-028",
+            "NS-025",
+            "NS-029",
+            "NS-027",
+            "NS-026"
+          ]
+        },
+        {
+          "id": "Q52",
+          "kind": "ambiguous",
+          "lang": "en",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-033",
+            "NS-036",
+            "NS-034",
+            "NS-039",
+            "NS-035"
+          ]
+        },
+        {
+          "id": "Q53",
+          "kind": "ambiguous",
+          "lang": "hi",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-041",
+            "NS-038",
+            "NS-040",
+            "NS-020",
+            "NS-014"
+          ]
+        },
+        {
+          "id": "Q54",
+          "kind": "ambiguous",
+          "lang": "mr",
+          "targetLang": null,
+          "cross": null,
+          "rank": null,
+          "top5": [
+            "NS-046",
+            "NS-043",
+            "NS-047",
+            "NS-007",
+            "NS-010"
+          ]
+        }
+      ]
+    },
+    "short": {
+      "queriesHash": "13d227b6e939ffac691a590cac40267e83988419c60b0cc4f18b6ab616f07056",
+      "metrics": {
+        "allQueries": {
+          "n": 48,
+          "noHit": 0
+        },
+        "unique": {
+          "n": 48,
+          "top3": 35,
+          "noHit": 0
+        },
+        "cross": {
+          "n": 36,
+          "top3": 23,
+          "noHit": 0
+        },
+        "hiMr": {
+          "n": 8,
+          "top3": 2,
+          "noHit": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "S01",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 11,
+          "top5": [
+            "NS-035",
+            "NS-005",
+            "NS-002",
+            "NS-032",
+            "NS-044"
+          ]
+        },
+        {
+          "id": "S02",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 6,
+          "top5": [
+            "NS-040",
+            "NS-043",
+            "NS-004",
+            "NS-001",
+            "NS-003"
+          ]
+        },
+        {
+          "id": "S03",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "en",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-003",
+            "NS-030",
+            "NS-004",
+            "NS-018",
+            "NS-044"
+          ]
+        },
+        {
+          "id": "S04",
+          "kind": "match",
+          "lang": "hinglish",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-004",
+            "NS-001",
+            "NS-006",
+            "NS-003",
+            "NS-005"
+          ]
+        },
+        {
+          "id": "S05",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "hi",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-005",
+            "NS-047",
+            "NS-044",
+            "NS-032",
+            "NS-002"
+          ]
+        },
+        {
+          "id": "S06",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-006",
+            "NS-005",
+            "NS-044",
+            "NS-007",
+            "NS-010"
+          ]
+        },
+        {
+          "id": "S07",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-007",
+            "NS-009",
+            "NS-011",
+            "NS-030",
+            "NS-018"
+          ]
+        },
+        {
+          "id": "S08",
+          "kind": "match",
+          "lang": "hinglish",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-008",
+            "NS-011",
+            "NS-007",
+            "NS-010",
+            "NS-009"
+          ]
+        },
+        {
+          "id": "S09",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 17,
+          "top5": [
+            "NS-041",
+            "NS-020",
+            "NS-011",
+            "NS-029",
+            "NS-026"
+          ]
+        },
+        {
+          "id": "S10",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "mr",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-010",
+            "NS-007",
+            "NS-013",
+            "NS-037",
+            "NS-043"
+          ]
+        },
+        {
+          "id": "S11",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-011",
+            "NS-021",
+            "NS-009",
+            "NS-012",
+            "NS-039"
+          ]
+        },
+        {
+          "id": "S12",
+          "kind": "match",
+          "lang": "hinglish",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-012",
+            "NS-024",
+            "NS-007",
+            "NS-010",
+            "NS-008"
+          ]
+        },
+        {
+          "id": "S13",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 12,
+          "top5": [
+            "NS-014",
+            "NS-017",
+            "NS-041",
+            "NS-038",
+            "NS-029"
+          ]
+        },
+        {
+          "id": "S14",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 7,
+          "top5": [
+            "NS-025",
+            "NS-013",
+            "NS-016",
+            "NS-015",
+            "NS-017"
+          ]
+        },
+        {
+          "id": "S15",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "en",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-015",
+            "NS-018",
+            "NS-045",
+            "NS-024",
+            "NS-021"
+          ]
+        },
+        {
+          "id": "S16",
+          "kind": "match",
+          "lang": "hinglish",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-016",
+            "NS-017",
+            "NS-013",
+            "NS-018",
+            "NS-015"
+          ]
+        },
+        {
+          "id": "S17",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "hi",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-017",
+            "NS-032",
+            "NS-026",
+            "NS-014",
+            "NS-047"
+          ]
+        },
+        {
+          "id": "S18",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 3,
+          "top5": [
+            "NS-037",
+            "NS-013",
+            "NS-018",
+            "NS-017",
+            "NS-014"
+          ]
+        },
+        {
+          "id": "S19",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-019",
+            "NS-021",
+            "NS-003",
+            "NS-009",
+            "NS-030"
+          ]
+        },
+        {
+          "id": "S20",
+          "kind": "match",
+          "lang": "hinglish",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-020",
+            "NS-021",
+            "NS-019",
+            "NS-023",
+            "NS-024"
+          ]
+        },
+        {
+          "id": "S21",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 5,
+          "top5": [
+            "NS-023",
+            "NS-032",
+            "NS-020",
+            "NS-002",
+            "NS-021"
+          ]
+        },
+        {
+          "id": "S22",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "mr",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-022",
+            "NS-007",
+            "NS-019",
+            "NS-036",
+            "NS-035"
+          ]
+        },
+        {
+          "id": "S23",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 2,
+          "top5": [
+            "NS-021",
+            "NS-023",
+            "NS-024",
+            "NS-042",
+            "NS-012"
+          ]
+        },
+        {
+          "id": "S24",
+          "kind": "match",
+          "lang": "hinglish",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-024",
+            "NS-019",
+            "NS-023",
+            "NS-020",
+            "NS-021"
+          ]
+        },
+        {
+          "id": "S25",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 3,
+          "top5": [
+            "NS-029",
+            "NS-020",
+            "NS-025",
+            "NS-035",
+            "NS-026"
+          ]
+        },
+        {
+          "id": "S26",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 7,
+          "top5": [
+            "NS-010",
+            "NS-028",
+            "NS-025",
+            "NS-029",
+            "NS-030"
+          ]
+        },
+        {
+          "id": "S27",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "en",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-027",
+            "NS-028",
+            "NS-006",
+            "NS-045",
+            "NS-048"
+          ]
+        },
+        {
+          "id": "S28",
+          "kind": "match",
+          "lang": "hinglish",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-028",
+            "NS-027",
+            "NS-029",
+            "NS-025",
+            "NS-026"
+          ]
+        },
+        {
+          "id": "S29",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "hi",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-029",
+            "NS-044",
+            "NS-026",
+            "NS-041",
+            "NS-035"
+          ]
+        },
+        {
+          "id": "S30",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 5,
+          "top5": [
+            "NS-007",
+            "NS-028",
+            "NS-025",
+            "NS-029",
+            "NS-030"
+          ]
+        },
+        {
+          "id": "S31",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-031",
+            "NS-033",
+            "NS-035",
+            "NS-018",
+            "NS-015"
+          ]
+        },
+        {
+          "id": "S32",
+          "kind": "match",
+          "lang": "hinglish",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-032",
+            "NS-046",
+            "NS-006",
+            "NS-016",
+            "NS-034"
+          ]
+        },
+        {
+          "id": "S33",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 13,
+          "top5": [
+            "NS-035",
+            "NS-032",
+            "NS-005",
+            "NS-044",
+            "NS-011"
+          ]
+        },
+        {
+          "id": "S34",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "mr",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-034",
+            "NS-031",
+            "NS-033",
+            "NS-036",
+            "NS-032"
+          ]
+        },
+        {
+          "id": "S35",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-035",
+            "NS-033",
+            "NS-036",
+            "NS-005",
+            "NS-031"
+          ]
+        },
+        {
+          "id": "S36",
+          "kind": "match",
+          "lang": "hinglish",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-036",
+            "NS-033",
+            "NS-035",
+            "NS-007",
+            "NS-022"
+          ]
+        },
+        {
+          "id": "S37",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 8,
+          "top5": [
+            "NS-041",
+            "NS-023",
+            "NS-014",
+            "NS-017",
+            "NS-044"
+          ]
+        },
+        {
+          "id": "S38",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 3,
+          "top5": [
+            "NS-022",
+            "NS-040",
+            "NS-038",
+            "NS-007",
+            "NS-013"
+          ]
+        },
+        {
+          "id": "S39",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "en",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-039",
+            "NS-037",
+            "NS-021",
+            "NS-042",
+            "NS-009"
+          ]
+        },
+        {
+          "id": "S40",
+          "kind": "match",
+          "lang": "hinglish",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-040",
+            "NS-039",
+            "NS-042",
+            "NS-041",
+            "NS-018"
+          ]
+        },
+        {
+          "id": "S41",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "hi",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-041",
+            "NS-038",
+            "NS-014",
+            "NS-044",
+            "NS-017"
+          ]
+        },
+        {
+          "id": "S42",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 5,
+          "top5": [
+            "NS-037",
+            "NS-040",
+            "NS-041",
+            "NS-039",
+            "NS-042"
+          ]
+        },
+        {
+          "id": "S43",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-043",
+            "NS-048",
+            "NS-018",
+            "NS-003",
+            "NS-045"
+          ]
+        },
+        {
+          "id": "S44",
+          "kind": "match",
+          "lang": "hinglish",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-044",
+            "NS-048",
+            "NS-046",
+            "NS-047",
+            "NS-045"
+          ]
+        },
+        {
+          "id": "S45",
+          "kind": "match",
+          "lang": "hi",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 6,
+          "top5": [
+            "NS-035",
+            "NS-011",
+            "NS-020",
+            "NS-032",
+            "NS-002"
+          ]
+        },
+        {
+          "id": "S46",
+          "kind": "match",
+          "lang": "mr",
+          "targetLang": "mr",
+          "cross": false,
+          "rank": 1,
+          "top5": [
+            "NS-046",
+            "NS-016",
+            "NS-047",
+            "NS-032",
+            "NS-031"
+          ]
+        },
+        {
+          "id": "S47",
+          "kind": "match",
+          "lang": "en",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 7,
+          "top5": [
+            "NS-045",
+            "NS-048",
+            "NS-009",
+            "NS-024",
+            "NS-003"
+          ]
+        },
+        {
+          "id": "S48",
+          "kind": "match",
+          "lang": "hinglish",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-048",
+            "NS-046",
+            "NS-047",
+            "NS-044",
+            "NS-045"
+          ]
+        }
+      ]
+    },
+    "additional": {
+      "queriesHash": "000107bbb894cd7ea946cf2952c680139561e81520e3b98cab0d6d592e1fc433",
+      "metrics": {
+        "allQueries": {
+          "n": 16,
+          "noHit": 6
+        },
+        "unique": {
+          "n": 16,
+          "top3": 6,
+          "noHit": 6
+        },
+        "cross": {
+          "n": 16,
+          "top3": 6,
+          "noHit": 6
+        },
+        "hiMr": {
+          "n": 0,
+          "top3": 0,
+          "noHit": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "L01",
+          "kind": "match",
+          "lang": "ta",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 2,
+          "top5": [
+            "NS-028",
+            "NS-001",
+            "NS-027",
+            "NS-002",
+            "NS-005"
+          ]
+        },
+        {
+          "id": "L02",
+          "kind": "match",
+          "lang": "ta",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 3,
+          "top5": [
+            "NS-019",
+            "NS-040",
+            "NS-008",
+            "NS-041"
+          ]
+        },
+        {
+          "id": "L03",
+          "kind": "match",
+          "lang": "ta",
+          "targetLang": "en",
+          "cross": true,
+          "rank": null,
+          "top5": []
+        },
+        {
+          "id": "L04",
+          "kind": "match",
+          "lang": "ta",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": null,
+          "top5": []
+        },
+        {
+          "id": "L05",
+          "kind": "match",
+          "lang": "bn",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 5,
+          "top5": [
+            "NS-028",
+            "NS-001",
+            "NS-027",
+            "NS-002",
+            "NS-005"
+          ]
+        },
+        {
+          "id": "L06",
+          "kind": "match",
+          "lang": "bn",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": null,
+          "top5": []
+        },
+        {
+          "id": "L07",
+          "kind": "match",
+          "lang": "bn",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-019",
+            "NS-040",
+            "NS-008",
+            "NS-041",
+            "NS-023"
+          ]
+        },
+        {
+          "id": "L08",
+          "kind": "match",
+          "lang": "bn",
+          "targetLang": "en",
+          "cross": true,
+          "rank": null,
+          "top5": []
+        },
+        {
+          "id": "L09",
+          "kind": "match",
+          "lang": "gu",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-013",
+            "NS-010",
+            "NS-037",
+            "NS-039",
+            "NS-018"
+          ]
+        },
+        {
+          "id": "L10",
+          "kind": "match",
+          "lang": "gu",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": null,
+          "top5": []
+        },
+        {
+          "id": "L11",
+          "kind": "match",
+          "lang": "gu",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 3,
+          "top5": [
+            "NS-007",
+            "NS-022",
+            "NS-036",
+            "NS-038"
+          ]
+        },
+        {
+          "id": "L12",
+          "kind": "match",
+          "lang": "gu",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": null,
+          "top5": []
+        },
+        {
+          "id": "L13",
+          "kind": "match",
+          "lang": "te",
+          "targetLang": "en",
+          "cross": true,
+          "rank": 5,
+          "top5": [
+            "NS-019",
+            "NS-023",
+            "NS-020",
+            "NS-021",
+            "NS-024"
+          ]
+        },
+        {
+          "id": "L14",
+          "kind": "match",
+          "lang": "te",
+          "targetLang": "mr",
+          "cross": true,
+          "rank": 1,
+          "top5": [
+            "NS-028",
+            "NS-027",
+            "NS-029",
+            "NS-025",
+            "NS-026"
+          ]
+        },
+        {
+          "id": "L15",
+          "kind": "match",
+          "lang": "te",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": 5,
+          "top5": [
+            "NS-041",
+            "NS-037",
+            "NS-039",
+            "NS-042",
+            "NS-038"
+          ]
+        },
+        {
+          "id": "L16",
+          "kind": "match",
+          "lang": "te",
+          "targetLang": "hi",
+          "cross": true,
+          "rank": null,
+          "top5": [
+            "NS-029",
+            "NS-028",
+            "NS-025",
+            "NS-027",
+            "NS-026"
+          ]
+        }
+      ]
+    }
+  },
+  "reproducibilityHash": "d1082e55e6c992f5d5d2944292e208fa2fea952c7ad219187e7950381b6069e4"
+}

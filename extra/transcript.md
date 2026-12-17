@@ -1,3 +1,13 @@
+# New recording · Register a found bottle
+
+[Watch the 29-second recording](https://wireshark10.github.io/Nishaan-Final/intake.mp4). This scripted example uses a local server with live Param 2 and the optional query instruction. The record is fictional, separate from every evaluation.
+
+* **0–8 s** · A clerk at Dadar logs an orange bottle in English. A large black dinosaur is painted on the side.
+* **8–12 s** · The new ID is NS-049. The entry survives a reload.
+* **12–18 s** · At Bandra, the passenger says in Hindi, “नारंगी बोतल पर काले रंग का डायनासोर बना हुआ था।” The desk searches all 49 records.
+* **18–26 s** · NS-049 appears first. The clerk checks the English description and the distinctive mark. The score warning threshold was calibrated on the original register.
+* **26–29 s** · The ticket identifies the two desks and the record without revealing the dinosaur. Staff must verify any claim.
+
 # Nishaan · live browser recording
 
 Recorded at normal speed in an isolated browser. The first three descriptions went through the local server to Param 2. The final archive examples use recorded rankings.

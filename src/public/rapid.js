@@ -119,7 +119,10 @@ async function setup(){
   for(const row of rows) sample.append(new Option(row.id+' · '+labels[row.lang]+' · '+row.text,row.id));
   const hits=method=>rows.filter(r=>r[method].slice(0,3).some(([id])=>id===r.target)).length;
   find('score').textContent='Top three on '+rows.length+' reports · Param 2 '+hits('semantic')+' · BM25 '+hits('keyword')+'.';
-  sample.value=rows[0].id;
+  const params=new URLSearchParams(location.search);
+  const requested=params.get('case');
+  const initial=requested===null ? rows[0] : rows.find(row=>row.id===requested);
+  sample.value=initial?.id || '';
   sample.disabled=browse.disabled=false;
   sample.onchange=selectReport;
   find('type-own').onclick=()=>{sample.value='';selectReport();};
@@ -127,5 +130,6 @@ async function setup(){
   swap.onclick=()=>{mode=mode==='semantic'?'keyword':'semantic';controls();search();};
   browse.onclick=()=>{find('directory').value='';generation++;controls();find('title').textContent='All item types';render(groups.map(item=>({item})),'Alphabetical order · Expand a type to inspect its original row numbers.');};
   selectReport();
+  if(!initial) find('summary').textContent='Unknown archive report. Select a saved case or enter a new description.';
 }
 setup().catch(()=>{find('status').textContent='Archive unavailable';find('summary').textContent='Unable to load the historical records.';});

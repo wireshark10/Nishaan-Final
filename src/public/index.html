@@ -27,6 +27,7 @@
     <symbol id="i-language" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.4 3.7 5.4 3.7 9s-1 6.6-3.7 9c-2.7-2.4-3.7-5.4-3.7-9s1-6.6 3.7-9Z"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
     <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5m-10 9H4V9h16v8h-3M7 14h10v7H7zm10-3h.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
   </svg>
 
   <header class="topbar">
@@ -49,7 +50,7 @@
       <div class="masthead-copy">
         <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> STAFF DESK</p>
         <h1 id="page-title">Lost <em>&amp;</em> Found</h1>
-          <p class="masthead-note">One enquiry across four Mumbai stations · 48 fictional records</p>
+        <p class="masthead-note">One enquiry across four Mumbai stations · <span id="record-count">48 fictional records</span></p>
       </div>
       <div class="rail-graphic" aria-hidden="true">
         <svg viewBox="0 0 400 140" fill="none">
@@ -71,6 +72,7 @@
       </div>
     </section>
 
+    <p id="storage-warning" class="detail-alert" role="alert" hidden></p>
     <div class="desk">
       <section class="ticket search-ticket" aria-labelledby="search-heading">
         <div class="search-header">
@@ -82,7 +84,8 @@
         </div>
         <form id="search-form">
           <label for="query">Passenger’s description</label>
-          <textarea id="query" name="query" rows="4" maxlength="500" required autocomplete="off" placeholder="A blue bag with a green ribbon tied to the zip…"></textarea>
+          <textarea id="query" name="query" rows="4" maxlength="500" required autocomplete="off" aria-describedby="query-hint" placeholder="A blue bag with a green ribbon tied to the zip…"></textarea>
+          <p class="field-hint" id="query-hint">Enter a description or a record ID such as NS-003.</p>
           <div class="sample-row">
             <span>Try a sample</span>
             <button type="button" data-sample="en" disabled>English</button>
@@ -138,14 +141,28 @@
             <p class="eyebrow section-kicker">FOUND PROPERTY</p>
             <h2 id="results-title">Property register</h2>
           </div>
-          <button id="browse-button" class="outline" type="button" disabled>Browse all<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          <div class="register-controls">
+            <button id="browse-button" class="outline" type="button" disabled>Browse all<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            <button id="add-item-button" class="primary" type="button" disabled><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg> Add found item</button>
+          </div>
         </div>
         <p id="result-summary" class="result-summary" role="status" tabindex="-1">Loading records…</p>
         <aside id="coverage" class="detail-alert" role="status" hidden></aside>
+        <details id="refine-details" class="refine-details" hidden>
+          <summary>Add another remembered detail</summary>
+          <form id="refine-form">
+            <label for="refine-text" id="refine-label"></label>
+            <div class="refine-controls">
+              <input id="refine-text" type="text" maxlength="240" required autocomplete="off">
+              <button class="outline" type="submit">Search with detail</button>
+            </div>
+          </form>
+        </details>
         <div id="narrow" hidden></div>
         <div id="detail-check" hidden></div>
         <div id="result-actions" class="result-actions" hidden>
           <button id="compare-button" class="outline" type="button" hidden></button>
+          <button id="restore-search" class="outline" type="button" hidden>Restore original search</button>
         </div>
         <div id="clarification" class="clarification" hidden>
           <span class="question-mark" aria-hidden="true">?</span>
@@ -188,6 +205,75 @@
     <span><b>Nishaan</b> <span class="footer-dot">/</span> Demonstration desk</span>
     <span>Fictional records · Unaffiliated with any railway operator</span>
   </footer>
+
+  <dialog id="intake-dialog" aria-labelledby="intake-title" aria-describedby="intake-storage intake-privacy">
+    <article class="handoff-ticket">
+      <header class="handoff-header">
+        <div>
+          <p class="eyebrow">NISHAAN · PROPERTY INTAKE</p>
+          <h2 id="intake-title">Add found item</h2>
+        </div>
+        <button type="button" class="icon-button" id="close-intake" aria-label="Close property intake"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+      </header>
+      <div class="intake-body">
+        <p id="intake-storage"></p>
+        <p id="intake-privacy">Use fictional details only. Leave out names, contact details, ticket numbers and identifiers from personal documents.</p>
+        <form id="intake-form" autocomplete="off">
+          <fieldset id="intake-fields">
+            <legend>All fields are required</legend>
+            <div class="intake-grid">
+              <div class="intake-wide">
+                <label for="intake-item-title">Item name</label>
+                <input id="intake-item-title" name="title" type="text" maxlength="120" placeholder="Blue lunchbox" required autofocus>
+              </div>
+              <div>
+                <label for="intake-station">Holding station</label>
+                <select id="intake-station" name="station" required><option value="">Choose a station</option></select>
+              </div>
+              <div>
+                <label for="intake-category">Category</label>
+                <select id="intake-category" name="category" required><option value="">Choose a category</option></select>
+              </div>
+              <div>
+                <label for="intake-color">Main color</label>
+                <input id="intake-color" name="color" type="text" maxlength="60" placeholder="Blue" required>
+              </div>
+              <div>
+                <label for="intake-date">Date logged</label>
+                <input id="intake-date" name="date" type="date" min="0001-01-01" max="9999-12-31" required>
+              </div>
+              <div>
+                <label for="intake-lang">Description language</label>
+                <select id="intake-lang" name="lang" required>
+                  <option value="en">English</option>
+                  <option value="hi" lang="hi">हिंदी</option>
+                  <option value="mr" lang="mr">मराठी</option>
+                </select>
+              </div>
+              <div class="intake-wide">
+                <label for="intake-text">Item description</label>
+                <textarea id="intake-text" name="text" rows="3" maxlength="1000" required></textarea>
+              </div>
+              <div class="intake-wide">
+                <label for="intake-feature">Distinguishing detail</label>
+                <input id="intake-feature" name="feature" type="text" maxlength="240" placeholder="A blue fish painted on the lid" required>
+              </div>
+            </div>
+            <button type="submit" class="primary" id="save-item-button">Save found item</button>
+          </fieldset>
+        </form>
+        <p id="intake-status" class="intake-status" role="status" tabindex="-1"></p>
+        <div class="intake-receipt" id="intake-receipt" hidden>
+          <button type="button" class="primary" id="view-added-item">Look up record by ID<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          <button type="button" class="outline" id="add-another-item">Add another item</button>
+        </div>
+        <div class="intake-clear" id="intake-clear" hidden>
+          <button type="button" class="text-button" id="clear-added-items">Clear added records</button>
+          <p class="field-hint">Removes demo entries saved in this browser.</p>
+        </div>
+      </div>
+    </article>
+  </dialog>
 
   <dialog id="verification-dialog" aria-labelledby="ticket-title">
     <article class="handoff-ticket">

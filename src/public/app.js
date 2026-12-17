@@ -22,6 +22,21 @@ const comparisonLists = document.querySelector('#comparison-lists');
 const compareButton = document.querySelector('#compare-button');
 const dismissButton = document.querySelector('#dismiss-button');
 const ticketDialog = document.querySelector('#verification-dialog');
+const refineDetails = document.querySelector('#refine-details');
+const refineForm = document.querySelector('#refine-form');
+const refineInput = document.querySelector('#refine-text');
+const restoreSearchButton = document.querySelector('#restore-search');
+const addItemButton = document.querySelector('#add-item-button');
+const intakeDialog = document.querySelector('#intake-dialog');
+const intakeForm = document.querySelector('#intake-form');
+const intakeFields = document.querySelector('#intake-fields');
+const intakeStatus = document.querySelector('#intake-status');
+const intakeReceipt = document.querySelector('#intake-receipt');
+const intakeClear = document.querySelector('#intake-clear');
+const clearItemsButton = document.querySelector('#clear-added-items');
+const closeIntakeButton = document.querySelector('#close-intake');
+const viewAddedButton = document.querySelector('#view-added-item');
+const addAnotherButton = document.querySelector('#add-another-item');
 
 const languageNames = {
   en: 'English',
@@ -95,6 +110,12 @@ const itemIcons = new Map([
   ['Handbag', 'bag'],
 ]);
 const modeLabels = { semantic: 'Param 2', keyword: 'Keyword' };
+const detailPrompts = {
+  en: 'What else do you remember about the item?',
+  hi: 'आपको उस चीज़ के बारे में और क्या याद है?',
+  mr: 'त्या वस्तूबद्दल तुम्हाला अजून काय आठवतं?',
+};
+const baseRecordCount = 48;
 const dateFormatter = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 let configured = false;
 let items = [];
@@ -103,6 +124,11 @@ let lastSearch = null;
 let comparedLists = new Map();
 let questionLanguage = 'en';
 let currentQuestion = null;
+let refinement = null;
+let replay = false;
+let addedCount = 0;
+let addedItemId = '';
+let intakePending = false;
 
 function make(tag, className, content) {
   const element = document.createElement(tag);
@@ -220,9 +246,16 @@ function clearTools() {
   document.querySelector('.lookalike-reveal')?.remove();
   resultActions.hidden = true;
   compareButton.hidden = true;
+  restoreSearchButton.hidden = true;
+  refineDetails.hidden = true;
+  refineDetails.open = false;
+  refineForm.reset();
+  refineInput.setCustomValidity('');
   dismissButton.hidden = true;
   comparison.hidden = true;
   comparison.open = false;
+  comparisonLists.replaceChildren();
+  currentQuestion = null;
 }
 
 function refineButton() {
@@ -249,13 +282,18 @@ function stopSearch() {
   request = null;
   resultList.setAttribute('aria-busy', 'false');
   searchButton.disabled = false;
-  searchButton.querySelector('span').textContent = 'Search register';
+  updateSearchButtonLabel();
+}
+
+function updateSearchButtonLabel() {
+  searchButton.querySelector('span').textContent = exactId(queryInput.value) ? 'Look up record' : 'Search register';
 }
 
 function showRegister(all, moveFocus = false) {
   stopSearch();
   clearTools();
   lastSearch = null;
+  refinement = null;
   comparedLists.clear();
   resultsTitle.textContent = 'Property register';
   const exampleIds = ['NS-003', 'NS-011', 'NS-019'];
@@ -286,6 +324,7 @@ function clarify(records) {
 }
 
 function showPassengerQuestion() {
+  if (!currentQuestion) return;
   passengerQuestion.lang = questionLanguage;
   passengerQuestion.textContent = currentQuestion[questionLanguage];
   for (const button of languageButtons) {
@@ -306,7 +345,7 @@ function showLookalikes(matches, mode, cards) {
     indices = [0, challengerIndex];
   }
 
-  const scoreLabel = mode === 'semantic' ? 'Cosine similarity' : 'BM25 score';
+  const scoreLabel = mode === 'keyword' ? 'BM25 score' : replay && !queryInput.readOnly ? 'Mean term similarity' : 'Cosine similarity';
   document.querySelector('#lookalikes-metric').textContent = `${category} · ${scoreLabel}`;
   currentQuestion = verificationQuestions.get(category) ?? generalVerificationQuestion;
   showPassengerQuestion();
@@ -353,12 +392,19 @@ function showLookalikes(matches, mode, cards) {
 }
 
 
+function showRefinePrompt() {
+  const label = document.querySelector('#refine-label');
+  label.lang = questionLanguage;
+  label.textContent = detailPrompts[questionLanguage];
+}
+
 for (const button of languageButtons) {
   button.addEventListener('click', () => {
     questionLanguage = button.dataset.scriptLanguage;
     const picker=document.querySelector('#narrow:not([hidden]) select');
     if(picker) {picker.value=questionLanguage;picker.dispatchEvent(new Event('change'));}
     else showPassengerQuestion();
+    showRefinePrompt();
   });
 }
 
@@ -470,7 +516,7 @@ function narrowResults(matches,mode) {
     for(const chip of line.children){
       const category=chip.dataset.type;
       const local=categoryLabels[category]?.[lang==='hi'?1:0];
-      chip.textContent=category ? (lang==='en'?category:local+' · '+category) : lang==='mr'?'सर्व':lang==='hi'?'सभी':'All';
+      chip.textContent=category ? (lang==='en' || !local ? category : local+' · '+category) : lang==='mr'?'सर्व':lang==='hi'?'सभी':'All';
     }
   }
   for(const type of ['',...choices]){
@@ -499,6 +545,7 @@ function narrowResults(matches,mode) {
   locale.addEventListener('change',()=>{
     questionLanguage=locale.value;
     renderLabels();
+    showRefinePrompt();
     if(!lookalikes.hidden) showPassengerQuestion();
     if(!clarification.hidden && currentQuestion && line.querySelector('[aria-pressed=true]').dataset.type)
       document.querySelector('#clarification-text').textContent=currentQuestion[questionLanguage];
@@ -526,7 +573,38 @@ function showShortlist(matches, records, mode) {
     showNoMatch('Try another identifying detail or browse the register.');
   }
   dismissButton.hidden = !records.length;
+  refineDetails.hidden = queryInput.readOnly;
+  showRefinePrompt();
   compareShortlists(mode);
+}
+
+function exactId(value) {
+  return /^NS-\d{3,9}$/i.test(value.trim());
+}
+
+function showExactRecord(values, records) {
+  const record = records[0];
+  const id = values.query.toUpperCase();
+  resultsTitle.textContent = 'Record lookup';
+  if (!record) {
+    const filtersApplied = values.station || values.category;
+    report(filtersApplied ? `No record ${id} under these filters.` : `No record ${id} in this register.`, true);
+    showNoMatch(filtersApplied ? 'Clear the station and category filters and try again.' : 'Check the record ID or browse the register.');
+    return;
+  }
+  report(`Record ${record.id} · Found by ID · Verify ownership in person.`);
+  const [card] = renderRecords([record]);
+  card.open = true;
+}
+
+function unratedMessage(mode, values) {
+  if (values.station || values.category) {
+    return `${modeLabels[mode]} · Score warnings are unavailable with station or category filters. Review the leads and verify in person.`;
+  }
+  if (items.length > baseRecordCount) {
+    return `${modeLabels[mode]} · Score warnings were calibrated on the original ${baseRecordCount} records. Review leads from the expanded register and verify in person.`;
+  }
+  return `${modeLabels[mode]} · Score warnings are unavailable for this search. The item may be absent.`;
 }
 
 async function search(values, mode, focusResults = true) {
@@ -537,11 +615,16 @@ async function search(values, mode, focusResults = true) {
   if (!hasSameFilters(lastSearch, values)) comparedLists = new Map();
   lastSearch = { ...values, mode };
   clearTools();
+  if (refinement) {
+    resultActions.hidden = false;
+    restoreSearchButton.hidden = false;
+  }
   browseButton.disabled = !items.length;
   searchButton.disabled = true;
-  searchButton.querySelector('span').textContent = 'Searching…';
-  resultsTitle.textContent = 'Search shortlist';
-  report(`Searching with ${modeLabels[mode]}…`);
+  const lookingUpId = exactId(values.query);
+  searchButton.querySelector('span').textContent = lookingUpId ? 'Looking up record…' : 'Searching…';
+  resultsTitle.textContent = lookingUpId ? 'Record lookup' : 'Search shortlist';
+  report(lookingUpId ? `Looking up ${values.query.toUpperCase()}…` : `Searching with ${modeLabels[mode]}…`);
   resultList.setAttribute('aria-busy', 'true');
   resultList.replaceChildren();
   try {
@@ -554,55 +637,104 @@ async function search(values, mode, focusResults = true) {
     if (request !== activeRequest) return;
     const payload = await response.json();
     if (request !== activeRequest) return;
-    if (!response.ok || !Array.isArray(payload.results) || !Object.hasOwn(modeLabels, payload.mode)) throw new Error('Search unavailable');
+    if (!response.ok) {
+      report(typeof payload.error === 'string' ? payload.error : 'Search could not be completed.', true);
+      showNoMatch('Check the query and filters, or browse the register.');
+      return;
+    }
+    if (!Array.isArray(payload.results) || !Object.hasOwn(modeLabels, payload.mode)) throw new Error('Search unavailable');
+    if (payload.storageWarning) {
+      showStorageWarning(payload.storageWarning);
+      applyInventory(items.slice(0, baseRecordCount));
+    }
     const records = payload.results.map(result => result.item);
+    if (payload.exact) {
+      showExactRecord(values, records);
+      return;
+    }
+    const preview = typeof payload.previewNote === 'string' ? payload.previewNote : '';
+    const previewStatus = message => preview ? `${preview} ${message}` : message;
     comparedLists.set(payload.mode, records);
     showShortlist(payload.results, records, payload.mode);
     if (payload.signal === 'review' && records.length) {
-      if(document.querySelector('#coverage').hidden) report('Possible matches only — none confirmed. Check a detail the passenger states before releasing anything.');
-      else {resultsTitle.textContent='Check the description';report('The shortlist may be misleading. Ask for another detail before proceeding.',true);}
+      if(document.querySelector('#coverage').hidden) report(previewStatus('Check a detail the passenger states before releasing anything.'));
+      else {resultsTitle.textContent='Check the description';report(previewStatus('The shortlist may be misleading. Ask for another detail before proceeding.'),true);}
     } else if (payload.signal === 'weak') {
       resultsTitle.textContent = 'No strong match';
-      report('Weak evidence. The item may be absent. Ask for another detail before using the leads below.', true);
+      report(previewStatus('Weak evidence. The item may be absent. Ask for another detail before using the leads below.'), true);
     } else if (payload.signal === 'unrated') {
-      report(modeLabels[payload.mode] + ' · Unverified leads. The item may be absent.');
+      const message = preview || unratedMessage(payload.mode, values);
+      const warning = 'Below the original register’s warning threshold. This list has changed, so ask for another detail and verify independently.';
+      report(payload.referenceWeak === true ? `${message} ${warning}` : message, payload.referenceWeak === true);
+    } else if (preview) {
+      report(preview);
     }
   } catch {
     if (request !== activeRequest) return;
-    report(mode === 'semantic' ? 'Param 2 could not complete this search.' : 'Keyword search could not be completed.', true);
-    showNoMatch(mode === 'semantic' ? 'Try Keyword, refine the description, or browse the register.' : 'Try searching again or browse the register.');
-    compareShortlists(mode);
+    report(lookingUpId ? 'Record lookup could not be completed.' : `${modeLabels[mode]} could not complete this search.`, true);
+    showNoMatch(!lookingUpId && mode === 'semantic' ? 'Try Keyword, refine the description, or browse the register.' : 'Try searching again or browse the register.');
+    if (!lookingUpId) compareShortlists(mode);
   } finally {
     if (request === activeRequest) {
       stopSearch();
-      if (focusResults && !ticketDialog.open) resultSummary.focus({ preventScroll: !matchMedia('(max-width: 700px)').matches });
+      if (focusResults && !ticketDialog.open && !intakeDialog.open) {
+        resultSummary.focus({ preventScroll: !matchMedia('(max-width: 700px)').matches });
+      }
     }
   }
 }
 
-function addFilterOptions(select, property) {
+function updateFilterOptions(select, property) {
+  const chosen = select.value;
   const options = [...new Set(items.map(item => item[property]))].sort((a, b) => a.localeCompare(b));
-  select.append(...options.map(value => new Option(value, value)));
+  select.replaceChildren(select.options[0], ...options.map(value => new Option(value, value)));
+  if (options.includes(chosen)) select.value = chosen;
+}
+
+function applyInventory(records) {
+  items = records;
+  updateFilterOptions(stationSelect, 'station');
+  updateFilterOptions(reportingDesk, 'station');
+  updateFilterOptions(categorySelect, 'category');
+  updateFilterOptions(intakeForm.elements.station, 'station');
+  updateFilterOptions(intakeForm.elements.category, 'category');
+  document.querySelector('#record-count').textContent = `${items.length} fictional ${items.length === 1 ? 'record' : 'records'}`;
+}
+
+function showStorageWarning(message) {
+  const banner = document.querySelector('#storage-warning');
+  banner.hidden = false;
+  banner.textContent = message;
+  addItemButton.disabled = true;
+}
+
+async function getRegister() {
+  const response = await fetch('/api/info');
+  const info = await response.json();
+  if (!response.ok || !Array.isArray(info.items)) throw new Error('Register unavailable');
+  return info;
 }
 
 async function initialize() {
   try {
-    const response = await fetch('/api/info');
-    const info = await response.json();
-    if (!response.ok || !Array.isArray(info.items)) throw new Error('Register unavailable');
-    items = info.items;
+    const info = await getRegister();
+    applyInventory(info.items);
+    replay = info.replay === true;
+    addedCount = info.addedCount ?? 0;
+    addItemButton.disabled = false;
+    if (info.storageWarning) showStorageWarning(info.storageWarning);
+    document.querySelector('#intake-storage').textContent = replay
+      ? 'Entries are stored in this browser and are searchable in custom keyword mode.'
+      : 'Entries are saved on this computer. Live semantic searches send uncached item names, details and descriptions to Param 2.';
     configured = info.configured === true;
-    addFilterOptions(stationSelect, 'station');
-    addFilterOptions(reportingDesk, 'station');
-    addFilterOptions(categorySelect, 'category');
     semanticMode.disabled = !configured;
     semanticMode.checked = configured;
     keywordMode.checked = !configured;
     document.querySelector('#mode-status').classList.toggle('is-online', configured);
-    document.querySelector('#mode-status-label').textContent = configured ? 'Param 2 configured' : 'Keyword preview • Param 2 offline';
+    document.querySelector('#mode-status-label').textContent = configured ? (info.instructed ? 'Param 2 · Query instruction on' : 'Param 2 configured') : 'Keyword preview • Param 2 offline';
     document.querySelector('#engine-help').textContent = configured
       ? 'Switch engines to compare the same description.'
-      : 'Keyword preview matches terms in the original text.';
+      : 'Keyword search is available. For live Param 2, configure event access as described in the README, then run npm start.';
     for (const button of document.querySelectorAll('[data-sample]')) button.disabled = false;
     showRegister(false);
   } catch {
@@ -621,25 +753,199 @@ async function initialize() {
   }
 }
 
+function reportIntake(message, error = false) {
+  intakeStatus.textContent = message;
+  intakeStatus.classList.toggle('is-error', error);
+}
+
+function setIntakePending(pending) {
+  intakePending = pending;
+  intakeFields.disabled = pending;
+  closeIntakeButton.disabled = pending;
+  clearItemsButton.disabled = pending;
+  viewAddedButton.disabled = pending;
+  addAnotherButton.disabled = pending;
+  intakeClear.hidden = !replay || addedCount === 0;
+}
+
+function resetIntake() {
+  addedItemId = '';
+  intakeForm.reset();
+  for (const field of intakeForm.querySelectorAll('input, select, textarea')) field.setCustomValidity('');
+  intakeForm.hidden = false;
+  intakeReceipt.hidden = true;
+  reportIntake('');
+  setIntakePending(false);
+  const now = new Date();
+  const localTime = new Date(now.getTime() - now.getTimezoneOffset() * 60_000);
+  intakeForm.elements.date.value = localTime.toISOString().slice(0, 10);
+  intakeForm.elements.station.value = reportingDesk.value;
+}
+
+async function refreshAfterChange(fallbackRecords) {
+  if (replay) document.dispatchEvent(new Event('nishaan:custom-search'));
+  try {
+    const info = await getRegister();
+    applyInventory(info.items);
+    addedCount = info.addedCount ?? addedCount;
+  } catch {
+    applyInventory(fallbackRecords);
+  }
+  showRegister(false);
+}
+
+addItemButton.addEventListener('click', () => {
+  resetIntake();
+  intakeDialog.showModal();
+});
+closeIntakeButton.addEventListener('click', () => intakeDialog.close());
+intakeDialog.addEventListener('cancel', event => {
+  if (intakePending) event.preventDefault();
+});
+intakeForm.addEventListener('input', event => event.target.setCustomValidity(''));
+intakeForm.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (intakePending) return;
+  const itemFields = {};
+  for (const [key, raw] of new FormData(intakeForm)) {
+    const value = raw.trim();
+    if (!value) {
+      const field = intakeForm.elements[key];
+      field.setCustomValidity('Enter a value for this field.');
+      field.reportValidity();
+      return;
+    }
+    itemFields[key] = value;
+  }
+
+  setIntakePending(true);
+  reportIntake('Saving found item…');
+  try {
+    const response = await fetch('/api/items', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(itemFields),
+    });
+    const payload = await response.json();
+    if (!response.ok || !payload.item?.id) throw new Error(payload.error || 'Could not save the found item.');
+    const { item } = payload;
+    const fallbackRecords = [...items.filter(record => record.id !== item.id), item];
+    addedCount += 1;
+    await refreshAfterChange(fallbackRecords);
+    addedItemId = item.id;
+    intakeForm.hidden = true;
+    intakeReceipt.hidden = false;
+    reportIntake(`Record ${item.id} saved. Use this ID to look it up directly.`);
+    intakeStatus.focus();
+  } catch (error) {
+    reportIntake(error.message || 'Could not save the found item.', true);
+    intakeStatus.focus();
+  } finally {
+    setIntakePending(false);
+  }
+});
+
+addAnotherButton.addEventListener('click', () => {
+  resetIntake();
+  intakeForm.elements.title.focus();
+});
+
+viewAddedButton.addEventListener('click', () => {
+  intakeDialog.close();
+  queryInput.value = addedItemId;
+  queryInput.setCustomValidity('');
+  queryInput.removeAttribute('lang');
+  stationSelect.value = '';
+  categorySelect.value = '';
+  search(formValues(), keywordMode.checked ? 'keyword' : 'semantic');
+});
+
+clearItemsButton.addEventListener('click', async () => {
+  if (!replay || !addedCount || intakePending) return;
+  if (!window.confirm('Remove all found items added in this browser? The original 48 records will stay.')) return;
+  setIntakePending(true);
+  reportIntake('Clearing added records…');
+  try {
+    const response = await fetch('/api/items', { method: 'DELETE' });
+    const payload = await response.json();
+    if (!response.ok) throw new Error(payload.error || 'Could not clear added records.');
+    addedCount = 0;
+    await refreshAfterChange(payload.items ?? items.slice(0, baseRecordCount));
+    resetIntake();
+    reportIntake('Added records cleared. The original register is available.');
+    intakeStatus.focus();
+  } catch (error) {
+    reportIntake(error.message || 'Could not clear added records.', true);
+    intakeStatus.focus();
+  } finally {
+    setIntakePending(false);
+  }
+});
+
+function clearStaleSearch() {
+  if (lastSearch && !hasSameFilters(lastSearch, formValues())) showRegister(false);
+  updateSearchButtonLabel();
+}
+
 queryInput.addEventListener('input', () => {
   queryInput.setCustomValidity('');
   queryInput.removeAttribute('lang');
-  updateCompareButton();
+  clearStaleSearch();
 });
-stationSelect.addEventListener('change', updateCompareButton);
+stationSelect.addEventListener('change', clearStaleSearch);
 reportingDesk.addEventListener('change', () => {
   for (const badge of resultList.querySelectorAll('.desk-badge')) updateDeskBadge(badge);
 });
-categorySelect.addEventListener('change', updateCompareButton);
+categorySelect.addEventListener('change', clearStaleSearch);
 searchForm.addEventListener('submit', event => {
   event.preventDefault();
   const values = formValues();
   if (!values.query) {
-    queryInput.setCustomValidity('Enter a description to search.');
+    queryInput.setCustomValidity('Enter a description or a record ID.');
+    queryInput.reportValidity();
+    return;
+  }
+  if (/^NS-\d+$/i.test(values.query) && !exactId(values.query)) {
+    queryInput.setCustomValidity('Enter a record ID such as NS-003.');
     queryInput.reportValidity();
     return;
   }
   search(values, semanticMode.checked ? 'semantic' : 'keyword');
+});
+
+refineInput.addEventListener('input', () => refineInput.setCustomValidity(''));
+refineForm.addEventListener('submit', event => {
+  event.preventDefault();
+  if (!lastSearch || queryInput.readOnly || exactId(lastSearch.query)) return;
+  const detail = refineInput.value.trim();
+  if (!detail) {
+    refineInput.setCustomValidity('Enter one detail you remember.');
+    refineInput.reportValidity();
+    return;
+  }
+  const combined = `${lastSearch.query}\n${detail}`;
+  if (combined.length > queryInput.maxLength) {
+    refineInput.setCustomValidity('Keep the full description within 500 characters.');
+    refineInput.reportValidity();
+    return;
+  }
+  const { mode, ...values } = lastSearch;
+  refinement ??= { values, mode, lang: queryInput.lang };
+  queryInput.setCustomValidity('');
+  queryInput.value = combined;
+  search({ ...values, query: combined }, mode);
+});
+
+restoreSearchButton.addEventListener('click', () => {
+  if (!refinement) return;
+  const { values, mode, lang } = refinement;
+  refinement = null;
+  queryInput.value = values.query;
+  queryInput.lang = lang;
+  queryInput.setCustomValidity('');
+  semanticMode.checked = mode === 'semantic';
+  keywordMode.checked = mode === 'keyword';
+  search(values, mode);
 });
 
 for (const button of document.querySelectorAll('[data-sample]')) {
@@ -651,7 +957,7 @@ for (const button of document.querySelectorAll('[data-sample]')) {
     queryInput.lang = language;
     stationSelect.value = '';
     categorySelect.value = '';
-    updateCompareButton();
+    clearStaleSearch();
     queryInput.focus();
   });
 }
@@ -675,7 +981,9 @@ dismissButton.addEventListener('click', () => {
   stopSearch();
   clearTools();
   lastSearch = null;
+  refinement = null;
   comparedLists.clear();
+  resultsTitle.textContent = 'Property register';
   report('Shortlist cleared.');
   showNoMatch('Ask the passenger for another identifying detail or browse the register.');
   resultSummary.focus({ preventScroll: true });

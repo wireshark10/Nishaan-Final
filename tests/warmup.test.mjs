@@ -22,12 +22,14 @@ async function fixture(t) {
     };
     const globalThis = { process: { env: settings } };
     export const calls = [];
+    export const requests = [];
     async function fetch(url, options) {
       if (url !== settings.BHARATGEN_EMBEDDINGS_URL || options.redirect !== 'error') {
         throw new Error('Unexpected embedding destination');
       }
       const request = JSON.parse(options.body);
-      if (request.model !== 'param2-embedding' || 'instruction' in request) {
+      requests.push(request);
+      if (request.model !== 'param2-embedding' || ('instruction' in request && request.instruction!==settings.BHARATGEN_INSTRUCTION)) {
         throw new Error('Unexpected model or instruction');
       }
       calls.push(request.input);
@@ -100,4 +102,16 @@ test('missing or blank model defaults to Param 2 and alternate settings never se
   assert.equal(engine.configured(), false);
   await assert.rejects(engine.warmDocumentCache(items), /configured embedding endpoint/);
   assert.deepEqual(engine.calls, [['query with default model']]);
+});
+
+test('the optional instruction is sent only for queries, never document indexing',async t=>{
+  const {engine}=await fixture(t);
+  engine.settings.BHARATGEN_INSTRUCTION=engine.RETRIEVAL_INSTRUCTION;
+  await engine.getVectors(['one document','another document'],false);
+  await engine.getVectors(['the query'],true);
+  await engine.embedTermBatch(['bag','umbrella']);
+  assert.deepEqual(engine.requests.map(r=>r.instruction),[undefined,engine.RETRIEVAL_INSTRUCTION,engine.RETRIEVAL_INSTRUCTION]);
+  assert(!Object.hasOwn(engine.requests[0],'instruction'));
+  assert.equal(engine.runInfo('semantic').instruction,engine.RETRIEVAL_INSTRUCTION);
+  await assert.rejects(engine.embedTermBatch(Array(17).fill('term')), /1 to 16/);
 });
