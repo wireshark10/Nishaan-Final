@@ -4,6 +4,8 @@
 
 **Where Param 2 helped most** · On the 24 cross-language searches in our main synthetic test, the right item appeared in the first three **22 times with Param 2 and 5 times with BM25**. Both found all 12 same-language targets. In a separate one-person Marathi pilot, BM25 led 4/6 to 3/6. [See the full comparison](#evaluation).
 
+[PowerPoint presentation](extra/Nishaan.pptx) · [Preview slides in your browser](extra/Nishaan.pdf)
+
 [Open the interactive demo](https://wireshark10.github.io/Nishaan-Final/) · [Watch the 69-second recording](https://wireshark10.github.io/Nishaan-Final/walkthrough.mp4) · [Transcript](extra/transcript.md) · [90-second jury demo](extra/demo.md) · [Try the staff desk](extra/replay.html) · [Explore real records](extra/rapid.html) · [Run locally](#run-it-locally)
 
 ![Hindi report about the blue fish on a lunchbox left on a train](extra/cover.png)
