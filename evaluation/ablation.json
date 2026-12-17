@@ -1,0 +1,6732 @@
+{
+  "completedAt": "2026-12-17T08:32:17.121Z",
+  "corpusHash": "414efddb5e81db759f8e943bc7d708e3db77aa3b734b10de5cb0b173b571dae6",
+  "methods": {
+    "keyword-rich": {
+      "dev": {
+        "queriesHash": "d2c06c6dec433fd5650eb115bb5195825a4c4e353f1fdb53d77f514e6009d9db",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 12,
+              "top1": 7,
+              "top3": 8,
+              "top5": 8,
+              "mrr": 0.61111,
+              "hitRates": {
+                "top1": 0.58333,
+                "top3": 0.66667,
+                "top5": 0.66667
+              }
+            },
+            "cross-language": {
+              "n": 6,
+              "top1": 1,
+              "top3": 2,
+              "top5": 2,
+              "mrr": 0.22222,
+              "hitRates": {
+                "top1": 0.16667,
+                "top3": 0.33333,
+                "top5": 0.33333
+              }
+            },
+            "same-language": {
+              "n": 6,
+              "top1": 6,
+              "top3": 6,
+              "top5": 6,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 4,
+              "top1": 2,
+              "top3": 2,
+              "top5": 2,
+              "mrr": 0.5,
+              "hitRates": {
+                "top1": 0.5,
+                "top3": 0.5,
+                "top5": 0.5
+              }
+            },
+            "mr": {
+              "n": 4,
+              "top1": 2,
+              "top3": 2,
+              "top5": 2,
+              "mrr": 0.5,
+              "hitRates": {
+                "top1": 0.5,
+                "top3": 0.5,
+                "top5": 0.5
+              }
+            },
+            "en": {
+              "n": 4,
+              "top1": 3,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.83333,
+              "hitRates": {
+                "top1": 0.75,
+                "top3": 1,
+                "top5": 1
+              }
+            }
+          },
+          "absent": {
+            "n": 12,
+            "returnedAny": 12
+          },
+          "ambiguous": {
+            "n": 0,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "Q01",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q02",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q03",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q04",
+            "rank": 3,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q05",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q06",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "C01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "C02",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "C03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "C04",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "C05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "C06",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "C07",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C08",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C09",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C10",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C11",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C12",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C13",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C14",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C15",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C16",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C17",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C18",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          }
+        ]
+      },
+      "test": {
+        "queriesHash": "c8e8dd87e2cd48919314d2f94eca9342539df489a3a2773a5e11cb7c8262e18c",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 36,
+              "top1": 10,
+              "top3": 17,
+              "top5": 19,
+              "mrr": 0.39351,
+              "hitRates": {
+                "top1": 0.27778,
+                "top3": 0.47222,
+                "top5": 0.52778
+              }
+            },
+            "cross-language": {
+              "n": 24,
+              "top1": 2,
+              "top3": 5,
+              "top5": 7,
+              "mrr": 0.18749,
+              "hitRates": {
+                "top1": 0.08333,
+                "top3": 0.20833,
+                "top5": 0.29167
+              }
+            },
+            "same-language": {
+              "n": 12,
+              "top1": 8,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.80556,
+              "hitRates": {
+                "top1": 0.66667,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 12,
+              "top1": 3,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.30243,
+              "hitRates": {
+                "top1": 0.25,
+                "top3": 0.33333,
+                "top5": 0.33333
+              }
+            },
+            "mr": {
+              "n": 12,
+              "top1": 1,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.2295,
+              "hitRates": {
+                "top1": 0.08333,
+                "top3": 0.33333,
+                "top5": 0.33333
+              }
+            },
+            "en": {
+              "n": 12,
+              "top1": 6,
+              "top3": 9,
+              "top5": 11,
+              "mrr": 0.64861,
+              "hitRates": {
+                "top1": 0.5,
+                "top3": 0.75,
+                "top5": 0.91667
+              }
+            }
+          },
+          "absent": {
+            "n": 6,
+            "returnedAny": 6
+          },
+          "ambiguous": {
+            "n": 6,
+            "twoOrMoreExpectedInTop3": 2
+          }
+        },
+        "ranks": [
+          {
+            "id": "Q07",
+            "rank": 5,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q08",
+            "rank": 20,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q09",
+            "rank": 5,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q10",
+            "rank": 3,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q11",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q12",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q13",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q14",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q15",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q16",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q17",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q18",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q19",
+            "rank": 15,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q20",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q21",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q22",
+            "rank": 16,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q23",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q24",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q25",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q26",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q27",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q28",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q29",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q30",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q31",
+            "rank": 3,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q32",
+            "rank": 3,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q33",
+            "rank": 2,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q34",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q35",
+            "rank": 6,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q36",
+            "rank": 6,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q37",
+            "rank": 9,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q38",
+            "rank": 7,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q39",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q40",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q41",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q42",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q43",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q44",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q45",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q46",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q47",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q48",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q49",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q50",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q51",
+            "rank": 2,
+            "kind": "ambiguous",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q52",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q53",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q54",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "mr",
+            "cross": null
+          }
+        ]
+      },
+      "stress": {
+        "queriesHash": "13d227b6e939ffac691a590cac40267e83988419c60b0cc4f18b6ab616f07056",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 48,
+              "top1": 23,
+              "top3": 31,
+              "top5": 31,
+              "mrr": 0.55419,
+              "hitRates": {
+                "top1": 0.47917,
+                "top3": 0.64583,
+                "top5": 0.64583
+              }
+            },
+            "cross-language": {
+              "n": 36,
+              "top1": 12,
+              "top3": 19,
+              "top5": 19,
+              "mrr": 0.42411,
+              "hitRates": {
+                "top1": 0.33333,
+                "top3": 0.52778,
+                "top5": 0.52778
+              }
+            },
+            "same-language": {
+              "n": 12,
+              "top1": 11,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.94444,
+              "hitRates": {
+                "top1": 0.91667,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 12,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.33333,
+              "hitRates": {
+                "top1": 0.33333,
+                "top3": 0.33333,
+                "top5": 0.33333
+              }
+            },
+            "mr": {
+              "n": 12,
+              "top1": 3,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.28968,
+              "hitRates": {
+                "top1": 0.25,
+                "top3": 0.33333,
+                "top5": 0.33333
+              }
+            },
+            "en": {
+              "n": 12,
+              "top1": 6,
+              "top3": 11,
+              "top5": 11,
+              "mrr": 0.70486,
+              "hitRates": {
+                "top1": 0.5,
+                "top3": 0.91667,
+                "top5": 0.91667
+              }
+            },
+            "hinglish": {
+              "n": 12,
+              "top1": 10,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.88889,
+              "hitRates": {
+                "top1": 0.83333,
+                "top3": 1,
+                "top5": 1
+              }
+            }
+          },
+          "absent": {
+            "n": 0,
+            "returnedAny": 0
+          },
+          "ambiguous": {
+            "n": 0,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "S01",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S02",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S04",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S06",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S07",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S08",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S09",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S10",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S11",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S12",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S13",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S14",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S15",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S16",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S17",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S18",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S19",
+            "rank": 3,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S20",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S21",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S22",
+            "rank": 3,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S23",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S24",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S25",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S26",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S27",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S28",
+            "rank": 3,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S29",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S30",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S31",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S32",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S33",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S34",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S35",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S36",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S37",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S38",
+            "rank": 7,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S39",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S40",
+            "rank": 3,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S41",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S42",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S43",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S44",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S45",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S46",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S47",
+            "rank": 8,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S48",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          }
+        ]
+      }
+    },
+    "semantic-rich-centered": {
+      "dev": {
+        "queriesHash": "d2c06c6dec433fd5650eb115bb5195825a4c4e353f1fdb53d77f514e6009d9db",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 12,
+              "top1": 12,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "cross-language": {
+              "n": 6,
+              "top1": 6,
+              "top3": 6,
+              "top5": 6,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "same-language": {
+              "n": 6,
+              "top1": 6,
+              "top3": 6,
+              "top5": 6,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 4,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "mr": {
+              "n": 4,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "en": {
+              "n": 4,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            }
+          },
+          "absent": {
+            "n": 12,
+            "returnedAny": 12
+          },
+          "ambiguous": {
+            "n": 0,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "Q01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q02",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q04",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q06",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "C01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "C02",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "C03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "C04",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "C05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "C06",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "C07",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C08",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C09",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C10",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C11",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C12",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C13",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C14",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C15",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C16",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C17",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C18",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          }
+        ]
+      },
+      "test": {
+        "queriesHash": "c8e8dd87e2cd48919314d2f94eca9342539df489a3a2773a5e11cb7c8262e18c",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 36,
+              "top1": 30,
+              "top3": 34,
+              "top5": 35,
+              "mrr": 0.89841,
+              "hitRates": {
+                "top1": 0.83333,
+                "top3": 0.94444,
+                "top5": 0.97222
+              }
+            },
+            "cross-language": {
+              "n": 24,
+              "top1": 18,
+              "top3": 22,
+              "top5": 23,
+              "mrr": 0.84762,
+              "hitRates": {
+                "top1": 0.75,
+                "top3": 0.91667,
+                "top5": 0.95833
+              }
+            },
+            "same-language": {
+              "n": 12,
+              "top1": 12,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 12,
+              "top1": 9,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.875,
+              "hitRates": {
+                "top1": 0.75,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "mr": {
+              "n": 12,
+              "top1": 9,
+              "top3": 10,
+              "top5": 11,
+              "mrr": 0.82024,
+              "hitRates": {
+                "top1": 0.75,
+                "top3": 0.83333,
+                "top5": 0.91667
+              }
+            },
+            "en": {
+              "n": 12,
+              "top1": 12,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            }
+          },
+          "absent": {
+            "n": 6,
+            "returnedAny": 6
+          },
+          "ambiguous": {
+            "n": 6,
+            "twoOrMoreExpectedInTop3": 4
+          }
+        },
+        "ranks": [
+          {
+            "id": "Q07",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q08",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q09",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q10",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q11",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q12",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q13",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q14",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q15",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q16",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q17",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q18",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q19",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q20",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q21",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q22",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q23",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q24",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q25",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q26",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q27",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q28",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q29",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q30",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q31",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q32",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q33",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q34",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q35",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q36",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q37",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q38",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q39",
+            "rank": 5,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q40",
+            "rank": 2,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q41",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q42",
+            "rank": 7,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q43",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q44",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q45",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q46",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q47",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q48",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q49",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q50",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q51",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q52",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q53",
+            "rank": 3,
+            "kind": "ambiguous",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q54",
+            "rank": 2,
+            "kind": "ambiguous",
+            "lang": "mr",
+            "cross": null
+          }
+        ]
+      },
+      "stress": {
+        "queriesHash": "13d227b6e939ffac691a590cac40267e83988419c60b0cc4f18b6ab616f07056",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 48,
+              "top1": 39,
+              "top3": 43,
+              "top5": 48,
+              "mrr": 0.87569,
+              "hitRates": {
+                "top1": 0.8125,
+                "top3": 0.89583,
+                "top5": 1
+              }
+            },
+            "cross-language": {
+              "n": 36,
+              "top1": 29,
+              "top3": 31,
+              "top5": 36,
+              "mrr": 0.86204,
+              "hitRates": {
+                "top1": 0.80556,
+                "top3": 0.86111,
+                "top5": 1
+              }
+            },
+            "same-language": {
+              "n": 12,
+              "top1": 10,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.91667,
+              "hitRates": {
+                "top1": 0.83333,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 12,
+              "top1": 8,
+              "top3": 11,
+              "top5": 12,
+              "mrr": 0.79861,
+              "hitRates": {
+                "top1": 0.66667,
+                "top3": 0.91667,
+                "top5": 1
+              }
+            },
+            "mr": {
+              "n": 12,
+              "top1": 7,
+              "top3": 8,
+              "top5": 12,
+              "mrr": 0.70417,
+              "hitRates": {
+                "top1": 0.58333,
+                "top3": 0.66667,
+                "top5": 1
+              }
+            },
+            "en": {
+              "n": 12,
+              "top1": 12,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hinglish": {
+              "n": 12,
+              "top1": 12,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            }
+          },
+          "absent": {
+            "n": 0,
+            "returnedAny": 0
+          },
+          "ambiguous": {
+            "n": 0,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "S01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S02",
+            "rank": 4,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S04",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S06",
+            "rank": 4,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S07",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S08",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S09",
+            "rank": 3,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S10",
+            "rank": 2,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S11",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S12",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S13",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S14",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S15",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S16",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S17",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S18",
+            "rank": 4,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S19",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S20",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S21",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S22",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S23",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S24",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S25",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S26",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S27",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S28",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S29",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S30",
+            "rank": 5,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S31",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S32",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S33",
+            "rank": 4,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S34",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S35",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S36",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S37",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S38",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S39",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S40",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S41",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S42",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S43",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S44",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S45",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S46",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S47",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S48",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          }
+        ]
+      }
+    },
+    "semantic-original-raw": {
+      "dev": {
+        "queriesHash": "d2c06c6dec433fd5650eb115bb5195825a4c4e353f1fdb53d77f514e6009d9db",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 12,
+              "top1": 11,
+              "top3": 11,
+              "top5": 12,
+              "mrr": 0.93333,
+              "hitRates": {
+                "top1": 0.91667,
+                "top3": 0.91667,
+                "top5": 1
+              }
+            },
+            "cross-language": {
+              "n": 6,
+              "top1": 5,
+              "top3": 5,
+              "top5": 6,
+              "mrr": 0.86667,
+              "hitRates": {
+                "top1": 0.83333,
+                "top3": 0.83333,
+                "top5": 1
+              }
+            },
+            "same-language": {
+              "n": 6,
+              "top1": 6,
+              "top3": 6,
+              "top5": 6,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 4,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "mr": {
+              "n": 4,
+              "top1": 3,
+              "top3": 3,
+              "top5": 4,
+              "mrr": 0.8,
+              "hitRates": {
+                "top1": 0.75,
+                "top3": 0.75,
+                "top5": 1
+              }
+            },
+            "en": {
+              "n": 4,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            }
+          },
+          "absent": {
+            "n": 12,
+            "returnedAny": 12
+          },
+          "ambiguous": {
+            "n": 0,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "Q01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q02",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q03",
+            "rank": 5,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q04",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q06",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "C01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "C02",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "C03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "C04",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "C05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "C06",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "C07",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C08",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C09",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C10",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C11",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C12",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C13",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C14",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C15",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C16",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C17",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C18",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          }
+        ]
+      },
+      "test": {
+        "queriesHash": "c8e8dd87e2cd48919314d2f94eca9342539df489a3a2773a5e11cb7c8262e18c",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 36,
+              "top1": 21,
+              "top3": 25,
+              "top5": 27,
+              "mrr": 0.67403,
+              "hitRates": {
+                "top1": 0.58333,
+                "top3": 0.69444,
+                "top5": 0.75
+              }
+            },
+            "cross-language": {
+              "n": 24,
+              "top1": 11,
+              "top3": 14,
+              "top5": 16,
+              "mrr": 0.56759,
+              "hitRates": {
+                "top1": 0.45833,
+                "top3": 0.58333,
+                "top5": 0.66667
+              }
+            },
+            "same-language": {
+              "n": 12,
+              "top1": 10,
+              "top3": 11,
+              "top5": 11,
+              "mrr": 0.8869,
+              "hitRates": {
+                "top1": 0.83333,
+                "top3": 0.91667,
+                "top5": 0.91667
+              }
+            },
+            "hi": {
+              "n": 12,
+              "top1": 5,
+              "top3": 8,
+              "top5": 8,
+              "mrr": 0.58628,
+              "hitRates": {
+                "top1": 0.41667,
+                "top3": 0.66667,
+                "top5": 0.66667
+              }
+            },
+            "mr": {
+              "n": 12,
+              "top1": 8,
+              "top3": 8,
+              "top5": 9,
+              "mrr": 0.69335,
+              "hitRates": {
+                "top1": 0.66667,
+                "top3": 0.66667,
+                "top5": 0.75
+              }
+            },
+            "en": {
+              "n": 12,
+              "top1": 8,
+              "top3": 9,
+              "top5": 10,
+              "mrr": 0.74246,
+              "hitRates": {
+                "top1": 0.66667,
+                "top3": 0.75,
+                "top5": 0.83333
+              }
+            }
+          },
+          "absent": {
+            "n": 6,
+            "returnedAny": 6
+          },
+          "ambiguous": {
+            "n": 6,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "Q07",
+            "rank": 15,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q08",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q09",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q10",
+            "rank": 5,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q11",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q12",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q13",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q14",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q15",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q16",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q17",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q18",
+            "rank": 7,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q19",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q20",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q21",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q22",
+            "rank": 6,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q23",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q24",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q25",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q26",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q27",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q28",
+            "rank": 9,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q29",
+            "rank": 6,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q30",
+            "rank": 11,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q31",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q32",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q33",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q34",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q35",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q36",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q37",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q38",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q39",
+            "rank": 29,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q40",
+            "rank": 5,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q41",
+            "rank": 20,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q42",
+            "rank": 28,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q43",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q44",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q45",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q46",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q47",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q48",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q49",
+            "rank": 2,
+            "kind": "ambiguous",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q50",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q51",
+            "rank": 6,
+            "kind": "ambiguous",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q52",
+            "rank": 2,
+            "kind": "ambiguous",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q53",
+            "rank": 2,
+            "kind": "ambiguous",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q54",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "mr",
+            "cross": null
+          }
+        ]
+      },
+      "stress": {
+        "queriesHash": "13d227b6e939ffac691a590cac40267e83988419c60b0cc4f18b6ab616f07056",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 48,
+              "top1": 28,
+              "top3": 31,
+              "top5": 34,
+              "mrr": 0.65973,
+              "hitRates": {
+                "top1": 0.58333,
+                "top3": 0.64583,
+                "top5": 0.70833
+              }
+            },
+            "cross-language": {
+              "n": 36,
+              "top1": 16,
+              "top3": 19,
+              "top5": 22,
+              "mrr": 0.54631,
+              "hitRates": {
+                "top1": 0.44444,
+                "top3": 0.52778,
+                "top5": 0.61111
+              }
+            },
+            "same-language": {
+              "n": 12,
+              "top1": 12,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 12,
+              "top1": 7,
+              "top3": 7,
+              "top5": 7,
+              "mrr": 0.62731,
+              "hitRates": {
+                "top1": 0.58333,
+                "top3": 0.58333,
+                "top5": 0.58333
+              }
+            },
+            "mr": {
+              "n": 12,
+              "top1": 7,
+              "top3": 7,
+              "top5": 7,
+              "mrr": 0.62828,
+              "hitRates": {
+                "top1": 0.58333,
+                "top3": 0.58333,
+                "top5": 0.58333
+              }
+            },
+            "en": {
+              "n": 12,
+              "top1": 9,
+              "top3": 11,
+              "top5": 12,
+              "mrr": 0.85417,
+              "hitRates": {
+                "top1": 0.75,
+                "top3": 0.91667,
+                "top5": 1
+              }
+            },
+            "hinglish": {
+              "n": 12,
+              "top1": 5,
+              "top3": 6,
+              "top5": 8,
+              "mrr": 0.52917,
+              "hitRates": {
+                "top1": 0.41667,
+                "top3": 0.5,
+                "top5": 0.66667
+              }
+            }
+          },
+          "absent": {
+            "n": 0,
+            "returnedAny": 0
+          },
+          "ambiguous": {
+            "n": 0,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "S01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S02",
+            "rank": 7,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S04",
+            "rank": 10,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S06",
+            "rank": 7,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S07",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S08",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S09",
+            "rank": 15,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S10",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S11",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S12",
+            "rank": 20,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S13",
+            "rank": 10,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S14",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S15",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S16",
+            "rank": 5,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S17",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S18",
+            "rank": 27,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S19",
+            "rank": 4,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S20",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S21",
+            "rank": 12,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S22",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S23",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S24",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S25",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S26",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S27",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S28",
+            "rank": 6,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S29",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S30",
+            "rank": 20,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S31",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S32",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S33",
+            "rank": 6,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S34",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S35",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S36",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S37",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S38",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S39",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S40",
+            "rank": 4,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S41",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S42",
+            "rank": 6,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S43",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S44",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S45",
+            "rank": 9,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S46",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S47",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S48",
+            "rank": 12,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          }
+        ]
+      }
+    },
+    "semantic-original-centered": {
+      "dev": {
+        "queriesHash": "d2c06c6dec433fd5650eb115bb5195825a4c4e353f1fdb53d77f514e6009d9db",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 12,
+              "top1": 11,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.95833,
+              "hitRates": {
+                "top1": 0.91667,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "cross-language": {
+              "n": 6,
+              "top1": 5,
+              "top3": 6,
+              "top5": 6,
+              "mrr": 0.91667,
+              "hitRates": {
+                "top1": 0.83333,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "same-language": {
+              "n": 6,
+              "top1": 6,
+              "top3": 6,
+              "top5": 6,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 4,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "mr": {
+              "n": 4,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "en": {
+              "n": 4,
+              "top1": 3,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.875,
+              "hitRates": {
+                "top1": 0.75,
+                "top3": 1,
+                "top5": 1
+              }
+            }
+          },
+          "absent": {
+            "n": 12,
+            "returnedAny": 12
+          },
+          "ambiguous": {
+            "n": 0,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "Q01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q02",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q04",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q06",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "C01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "C02",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "C03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "C04",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "C05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "C06",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "C07",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C08",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C09",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C10",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C11",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C12",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C13",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C14",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C15",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C16",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C17",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C18",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          }
+        ]
+      },
+      "test": {
+        "queriesHash": "c8e8dd87e2cd48919314d2f94eca9342539df489a3a2773a5e11cb7c8262e18c",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 36,
+              "top1": 21,
+              "top3": 31,
+              "top5": 34,
+              "mrr": 0.73264,
+              "hitRates": {
+                "top1": 0.58333,
+                "top3": 0.86111,
+                "top5": 0.94444
+              }
+            },
+            "cross-language": {
+              "n": 24,
+              "top1": 11,
+              "top3": 19,
+              "top5": 22,
+              "mrr": 0.64757,
+              "hitRates": {
+                "top1": 0.45833,
+                "top3": 0.79167,
+                "top5": 0.91667
+              }
+            },
+            "same-language": {
+              "n": 12,
+              "top1": 10,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.90278,
+              "hitRates": {
+                "top1": 0.83333,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 12,
+              "top1": 6,
+              "top3": 10,
+              "top5": 11,
+              "mrr": 0.69792,
+              "hitRates": {
+                "top1": 0.5,
+                "top3": 0.83333,
+                "top5": 0.91667
+              }
+            },
+            "mr": {
+              "n": 12,
+              "top1": 7,
+              "top3": 10,
+              "top5": 12,
+              "mrr": 0.74167,
+              "hitRates": {
+                "top1": 0.58333,
+                "top3": 0.83333,
+                "top5": 1
+              }
+            },
+            "en": {
+              "n": 12,
+              "top1": 8,
+              "top3": 11,
+              "top5": 11,
+              "mrr": 0.75833,
+              "hitRates": {
+                "top1": 0.66667,
+                "top3": 0.91667,
+                "top5": 0.91667
+              }
+            }
+          },
+          "absent": {
+            "n": 6,
+            "returnedAny": 6
+          },
+          "ambiguous": {
+            "n": 6,
+            "twoOrMoreExpectedInTop3": 1
+          }
+        },
+        "ranks": [
+          {
+            "id": "Q07",
+            "rank": 10,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q08",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q09",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q10",
+            "rank": 3,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q11",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q12",
+            "rank": 3,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q13",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q14",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q15",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q16",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q17",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q18",
+            "rank": 3,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q19",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q20",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q21",
+            "rank": 4,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q22",
+            "rank": 8,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q23",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q24",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q25",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q26",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q27",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q28",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q29",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q30",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q31",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q32",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q33",
+            "rank": 2,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q34",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q35",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q36",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q37",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q38",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q39",
+            "rank": 5,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q40",
+            "rank": 2,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q41",
+            "rank": 2,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q42",
+            "rank": 5,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q43",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q44",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q45",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q46",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q47",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q48",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q49",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q50",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q51",
+            "rank": 3,
+            "kind": "ambiguous",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q52",
+            "rank": 2,
+            "kind": "ambiguous",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q53",
+            "rank": 2,
+            "kind": "ambiguous",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q54",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "mr",
+            "cross": null
+          }
+        ]
+      },
+      "stress": {
+        "queriesHash": "13d227b6e939ffac691a590cac40267e83988419c60b0cc4f18b6ab616f07056",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 48,
+              "top1": 26,
+              "top3": 40,
+              "top5": 43,
+              "mrr": 0.70286,
+              "hitRates": {
+                "top1": 0.54167,
+                "top3": 0.83333,
+                "top5": 0.89583
+              }
+            },
+            "cross-language": {
+              "n": 36,
+              "top1": 16,
+              "top3": 28,
+              "top5": 31,
+              "mrr": 0.63159,
+              "hitRates": {
+                "top1": 0.44444,
+                "top3": 0.77778,
+                "top5": 0.86111
+              }
+            },
+            "same-language": {
+              "n": 12,
+              "top1": 10,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.91667,
+              "hitRates": {
+                "top1": 0.83333,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 12,
+              "top1": 5,
+              "top3": 10,
+              "top5": 10,
+              "mrr": 0.62037,
+              "hitRates": {
+                "top1": 0.41667,
+                "top3": 0.83333,
+                "top5": 0.83333
+              }
+            },
+            "mr": {
+              "n": 12,
+              "top1": 6,
+              "top3": 10,
+              "top5": 11,
+              "mrr": 0.6875,
+              "hitRates": {
+                "top1": 0.5,
+                "top3": 0.83333,
+                "top5": 0.91667
+              }
+            },
+            "en": {
+              "n": 12,
+              "top1": 9,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.86111,
+              "hitRates": {
+                "top1": 0.75,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hinglish": {
+              "n": 12,
+              "top1": 6,
+              "top3": 8,
+              "top5": 10,
+              "mrr": 0.64246,
+              "hitRates": {
+                "top1": 0.5,
+                "top3": 0.66667,
+                "top5": 0.83333
+              }
+            }
+          },
+          "absent": {
+            "n": 0,
+            "returnedAny": 0
+          },
+          "ambiguous": {
+            "n": 0,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "S01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S02",
+            "rank": 2,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S04",
+            "rank": 7,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S06",
+            "rank": 3,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S07",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S08",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S09",
+            "rank": 6,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S10",
+            "rank": 2,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S11",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S12",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S13",
+            "rank": 9,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S14",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S15",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S16",
+            "rank": 5,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S17",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S18",
+            "rank": 6,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S19",
+            "rank": 3,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S20",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S21",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S22",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S23",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S24",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S25",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S26",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S27",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S28",
+            "rank": 5,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S29",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S30",
+            "rank": 4,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S31",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S32",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S33",
+            "rank": 3,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S34",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S35",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S36",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S37",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S38",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S39",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S40",
+            "rank": 6,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S41",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S42",
+            "rank": 2,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S43",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S44",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S45",
+            "rank": 3,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S46",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S47",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S48",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          }
+        ]
+      }
+    },
+    "semantic-rich-raw": {
+      "dev": {
+        "queriesHash": "d2c06c6dec433fd5650eb115bb5195825a4c4e353f1fdb53d77f514e6009d9db",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 12,
+              "top1": 11,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.94444,
+              "hitRates": {
+                "top1": 0.91667,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "cross-language": {
+              "n": 6,
+              "top1": 5,
+              "top3": 6,
+              "top5": 6,
+              "mrr": 0.88889,
+              "hitRates": {
+                "top1": 0.83333,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "same-language": {
+              "n": 6,
+              "top1": 6,
+              "top3": 6,
+              "top5": 6,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 4,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "mr": {
+              "n": 4,
+              "top1": 3,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.83333,
+              "hitRates": {
+                "top1": 0.75,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "en": {
+              "n": 4,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            }
+          },
+          "absent": {
+            "n": 12,
+            "returnedAny": 12
+          },
+          "ambiguous": {
+            "n": 0,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "Q01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q02",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q03",
+            "rank": 3,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q04",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q06",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "C01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "C02",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "C03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "C04",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "C05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "C06",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "C07",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C08",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C09",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C10",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C11",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C12",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C13",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C14",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C15",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C16",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C17",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C18",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          }
+        ]
+      },
+      "test": {
+        "queriesHash": "c8e8dd87e2cd48919314d2f94eca9342539df489a3a2773a5e11cb7c8262e18c",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 36,
+              "top1": 27,
+              "top3": 30,
+              "top5": 33,
+              "mrr": 0.80937,
+              "hitRates": {
+                "top1": 0.75,
+                "top3": 0.83333,
+                "top5": 0.91667
+              }
+            },
+            "cross-language": {
+              "n": 24,
+              "top1": 15,
+              "top3": 18,
+              "top5": 21,
+              "mrr": 0.71406,
+              "hitRates": {
+                "top1": 0.625,
+                "top3": 0.75,
+                "top5": 0.875
+              }
+            },
+            "same-language": {
+              "n": 12,
+              "top1": 12,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 12,
+              "top1": 7,
+              "top3": 10,
+              "top5": 11,
+              "mrr": 0.71528,
+              "hitRates": {
+                "top1": 0.58333,
+                "top3": 0.83333,
+                "top5": 0.91667
+              }
+            },
+            "mr": {
+              "n": 12,
+              "top1": 8,
+              "top3": 8,
+              "top5": 10,
+              "mrr": 0.71285,
+              "hitRates": {
+                "top1": 0.66667,
+                "top3": 0.66667,
+                "top5": 0.83333
+              }
+            },
+            "en": {
+              "n": 12,
+              "top1": 12,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            }
+          },
+          "absent": {
+            "n": 6,
+            "returnedAny": 6
+          },
+          "ambiguous": {
+            "n": 6,
+            "twoOrMoreExpectedInTop3": 3
+          }
+        },
+        "ranks": [
+          {
+            "id": "Q07",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q08",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q09",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q10",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q11",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q12",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q13",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q14",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q15",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q16",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q17",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q18",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q19",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q20",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q21",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q22",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q23",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q24",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q25",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q26",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q27",
+            "rank": 3,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q28",
+            "rank": 6,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q29",
+            "rank": 3,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q30",
+            "rank": 4,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q31",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q32",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q33",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q34",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q35",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q36",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q37",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q38",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q39",
+            "rank": 16,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q40",
+            "rank": 4,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q41",
+            "rank": 5,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q42",
+            "rank": 24,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q43",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q44",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q45",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q46",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q47",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q48",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q49",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q50",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q51",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q52",
+            "rank": 2,
+            "kind": "ambiguous",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q53",
+            "rank": 2,
+            "kind": "ambiguous",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q54",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "mr",
+            "cross": null
+          }
+        ]
+      },
+      "stress": {
+        "queriesHash": "13d227b6e939ffac691a590cac40267e83988419c60b0cc4f18b6ab616f07056",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 48,
+              "top1": 34,
+              "top3": 37,
+              "top5": 40,
+              "mrr": 0.7725,
+              "hitRates": {
+                "top1": 0.70833,
+                "top3": 0.77083,
+                "top5": 0.83333
+              }
+            },
+            "cross-language": {
+              "n": 36,
+              "top1": 24,
+              "top3": 25,
+              "top5": 28,
+              "mrr": 0.72445,
+              "hitRates": {
+                "top1": 0.66667,
+                "top3": 0.69444,
+                "top5": 0.77778
+              }
+            },
+            "same-language": {
+              "n": 12,
+              "top1": 10,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.91667,
+              "hitRates": {
+                "top1": 0.83333,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 12,
+              "top1": 7,
+              "top3": 8,
+              "top5": 10,
+              "mrr": 0.6795,
+              "hitRates": {
+                "top1": 0.58333,
+                "top3": 0.66667,
+                "top5": 0.83333
+              }
+            },
+            "mr": {
+              "n": 12,
+              "top1": 7,
+              "top3": 7,
+              "top5": 8,
+              "mrr": 0.63621,
+              "hitRates": {
+                "top1": 0.58333,
+                "top3": 0.58333,
+                "top5": 0.66667
+              }
+            },
+            "en": {
+              "n": 12,
+              "top1": 11,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.95833,
+              "hitRates": {
+                "top1": 0.91667,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hinglish": {
+              "n": 12,
+              "top1": 9,
+              "top3": 10,
+              "top5": 10,
+              "mrr": 0.81597,
+              "hitRates": {
+                "top1": 0.75,
+                "top3": 0.83333,
+                "top5": 0.83333
+              }
+            }
+          },
+          "absent": {
+            "n": 0,
+            "returnedAny": 0
+          },
+          "ambiguous": {
+            "n": 0,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "S01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S02",
+            "rank": 5,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S04",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S06",
+            "rank": 10,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S07",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S08",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S09",
+            "rank": 5,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S10",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S11",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S12",
+            "rank": 8,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S13",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S14",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S15",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S16",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S17",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S18",
+            "rank": 13,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S19",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S20",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S21",
+            "rank": 9,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S22",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S23",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S24",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S25",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S26",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S27",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S28",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S29",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S30",
+            "rank": 11,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S31",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S32",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S33",
+            "rank": 5,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S34",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S35",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S36",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S37",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S38",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S39",
+            "rank": 2,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S40",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S41",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S42",
+            "rank": 6,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S43",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S44",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S45",
+            "rank": 7,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S46",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S47",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S48",
+            "rank": 6,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          }
+        ]
+      }
+    },
+    "keyword-original": {
+      "dev": {
+        "queriesHash": "d2c06c6dec433fd5650eb115bb5195825a4c4e353f1fdb53d77f514e6009d9db",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 12,
+              "top1": 6,
+              "top3": 6,
+              "top5": 6,
+              "mrr": 0.5,
+              "hitRates": {
+                "top1": 0.5,
+                "top3": 0.5,
+                "top5": 0.5
+              }
+            },
+            "cross-language": {
+              "n": 6,
+              "top1": 0,
+              "top3": 0,
+              "top5": 0,
+              "mrr": 0,
+              "hitRates": {
+                "top1": 0,
+                "top3": 0,
+                "top5": 0
+              }
+            },
+            "same-language": {
+              "n": 6,
+              "top1": 6,
+              "top3": 6,
+              "top5": 6,
+              "mrr": 1,
+              "hitRates": {
+                "top1": 1,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 4,
+              "top1": 2,
+              "top3": 2,
+              "top5": 2,
+              "mrr": 0.5,
+              "hitRates": {
+                "top1": 0.5,
+                "top3": 0.5,
+                "top5": 0.5
+              }
+            },
+            "mr": {
+              "n": 4,
+              "top1": 2,
+              "top3": 2,
+              "top5": 2,
+              "mrr": 0.5,
+              "hitRates": {
+                "top1": 0.5,
+                "top3": 0.5,
+                "top5": 0.5
+              }
+            },
+            "en": {
+              "n": 4,
+              "top1": 2,
+              "top3": 2,
+              "top5": 2,
+              "mrr": 0.5,
+              "hitRates": {
+                "top1": 0.5,
+                "top3": 0.5,
+                "top5": 0.5
+              }
+            }
+          },
+          "absent": {
+            "n": 12,
+            "returnedAny": 12
+          },
+          "ambiguous": {
+            "n": 0,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "Q01",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q02",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q03",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q04",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q05",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q06",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "C01",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "C02",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "C03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "C04",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "C05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "C06",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "C07",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C08",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C09",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C10",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "C11",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C12",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C13",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C14",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "C15",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C16",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C17",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "C18",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          }
+        ]
+      },
+      "test": {
+        "queriesHash": "c8e8dd87e2cd48919314d2f94eca9342539df489a3a2773a5e11cb7c8262e18c",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 36,
+              "top1": 7,
+              "top3": 10,
+              "top5": 12,
+              "mrr": 0.26478,
+              "hitRates": {
+                "top1": 0.19444,
+                "top3": 0.27778,
+                "top5": 0.33333
+              }
+            },
+            "cross-language": {
+              "n": 24,
+              "top1": 0,
+              "top3": 0,
+              "top5": 0,
+              "mrr": 0.02911,
+              "hitRates": {
+                "top1": 0,
+                "top3": 0,
+                "top5": 0
+              }
+            },
+            "same-language": {
+              "n": 12,
+              "top1": 7,
+              "top3": 10,
+              "top5": 12,
+              "mrr": 0.73611,
+              "hitRates": {
+                "top1": 0.58333,
+                "top3": 0.83333,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 12,
+              "top1": 3,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.30243,
+              "hitRates": {
+                "top1": 0.25,
+                "top3": 0.33333,
+                "top5": 0.33333
+              }
+            },
+            "mr": {
+              "n": 12,
+              "top1": 1,
+              "top3": 2,
+              "top5": 4,
+              "mrr": 0.21412,
+              "hitRates": {
+                "top1": 0.08333,
+                "top3": 0.16667,
+                "top5": 0.33333
+              }
+            },
+            "en": {
+              "n": 12,
+              "top1": 3,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.27778,
+              "hitRates": {
+                "top1": 0.25,
+                "top3": 0.33333,
+                "top5": 0.33333
+              }
+            }
+          },
+          "absent": {
+            "n": 6,
+            "returnedAny": 6
+          },
+          "ambiguous": {
+            "n": 6,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "Q07",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q08",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q09",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q10",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q11",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q12",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q13",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q14",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "Q15",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q16",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q17",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q18",
+            "rank": 3,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "Q19",
+            "rank": 15,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q20",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q21",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q22",
+            "rank": 16,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q23",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q24",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q25",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q26",
+            "rank": 2,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "Q27",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q28",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q29",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q30",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "Q31",
+            "rank": 4,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q32",
+            "rank": 4,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q33",
+            "rank": 2,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q34",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "Q35",
+            "rank": 6,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q36",
+            "rank": 6,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q37",
+            "rank": 9,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q38",
+            "rank": 8,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q39",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q40",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q41",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q42",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "Q43",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q44",
+            "rank": null,
+            "kind": "absent",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q45",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q46",
+            "rank": null,
+            "kind": "absent",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q47",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q48",
+            "rank": null,
+            "kind": "absent",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q49",
+            "rank": null,
+            "kind": "ambiguous",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q50",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q51",
+            "rank": 3,
+            "kind": "ambiguous",
+            "lang": "mr",
+            "cross": null
+          },
+          {
+            "id": "Q52",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "en",
+            "cross": null
+          },
+          {
+            "id": "Q53",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "hi",
+            "cross": null
+          },
+          {
+            "id": "Q54",
+            "rank": 1,
+            "kind": "ambiguous",
+            "lang": "mr",
+            "cross": null
+          }
+        ]
+      },
+      "stress": {
+        "queriesHash": "13d227b6e939ffac691a590cac40267e83988419c60b0cc4f18b6ab616f07056",
+        "metrics": {
+          "unique": {
+            "all unique targets": {
+              "n": 48,
+              "top1": 15,
+              "top3": 16,
+              "top5": 16,
+              "mrr": 0.32242,
+              "hitRates": {
+                "top1": 0.3125,
+                "top3": 0.33333,
+                "top5": 0.33333
+              }
+            },
+            "cross-language": {
+              "n": 36,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.11508,
+              "hitRates": {
+                "top1": 0.11111,
+                "top3": 0.11111,
+                "top5": 0.11111
+              }
+            },
+            "same-language": {
+              "n": 12,
+              "top1": 11,
+              "top3": 12,
+              "top5": 12,
+              "mrr": 0.94444,
+              "hitRates": {
+                "top1": 0.91667,
+                "top3": 1,
+                "top5": 1
+              }
+            },
+            "hi": {
+              "n": 12,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.33333,
+              "hitRates": {
+                "top1": 0.33333,
+                "top3": 0.33333,
+                "top5": 0.33333
+              }
+            },
+            "mr": {
+              "n": 12,
+              "top1": 3,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.28968,
+              "hitRates": {
+                "top1": 0.25,
+                "top3": 0.33333,
+                "top5": 0.33333
+              }
+            },
+            "en": {
+              "n": 12,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.33333,
+              "hitRates": {
+                "top1": 0.33333,
+                "top3": 0.33333,
+                "top5": 0.33333
+              }
+            },
+            "hinglish": {
+              "n": 12,
+              "top1": 4,
+              "top3": 4,
+              "top5": 4,
+              "mrr": 0.33333,
+              "hitRates": {
+                "top1": 0.33333,
+                "top3": 0.33333,
+                "top5": 0.33333
+              }
+            }
+          },
+          "absent": {
+            "n": 0,
+            "returnedAny": 0
+          },
+          "ambiguous": {
+            "n": 0,
+            "twoOrMoreExpectedInTop3": 0
+          }
+        },
+        "ranks": [
+          {
+            "id": "S01",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S02",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S03",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S04",
+            "rank": null,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S05",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S06",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S07",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S08",
+            "rank": null,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S09",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S10",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S11",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S12",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S13",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S14",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S15",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S16",
+            "rank": null,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S17",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S18",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S19",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S20",
+            "rank": null,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S21",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S22",
+            "rank": 3,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S23",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S24",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S25",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S26",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S27",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S28",
+            "rank": null,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S29",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S30",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S31",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S32",
+            "rank": null,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S33",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S34",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S35",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S36",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S37",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S38",
+            "rank": 7,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S39",
+            "rank": 1,
+            "kind": "match",
+            "lang": "en",
+            "cross": false
+          },
+          {
+            "id": "S40",
+            "rank": null,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S41",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hi",
+            "cross": false
+          },
+          {
+            "id": "S42",
+            "rank": null,
+            "kind": "match",
+            "lang": "mr",
+            "cross": true
+          },
+          {
+            "id": "S43",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S44",
+            "rank": null,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          },
+          {
+            "id": "S45",
+            "rank": null,
+            "kind": "match",
+            "lang": "hi",
+            "cross": true
+          },
+          {
+            "id": "S46",
+            "rank": 1,
+            "kind": "match",
+            "lang": "mr",
+            "cross": false
+          },
+          {
+            "id": "S47",
+            "rank": null,
+            "kind": "match",
+            "lang": "en",
+            "cross": true
+          },
+          {
+            "id": "S48",
+            "rank": 1,
+            "kind": "match",
+            "lang": "hinglish",
+            "cross": true
+          }
+        ]
+      }
+    }
+  }
+}

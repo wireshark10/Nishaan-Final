@@ -1,0 +1,692 @@
+[
+  {
+    "id": "Q01",
+    "text": "मेरे बैग की चेन टूट गई थी, उसकी जगह हरा फीता बाँधा था।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-001"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q02",
+    "text": "I lost a small roller case. One wheel had already fallen off and there's a yellow triangle by the grip.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-008"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q03",
+    "text": "माझ्या तीन मजली डब्याची कडी तुटली होती. बंद करण्यासाठी तिथे तांब्याची तार वाकवून लावली होती.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-015"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q04",
+    "text": "My umbrella has a piece of red cloth sewn over a tear toward the bottom. The piece is cut like a triangle.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-022"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q05",
+    "text": "हरवलेलं पाकीट चामड्याचं आहे. पुढच्या बाजूला दाबून उमटवलेली पानाची छोटी आकृती आहे.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-029"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q06",
+    "text": "बिना तार वाले हेडफ़ोन का दायाँ जोड़ चटक गया था। मैंने दरार के पास से लाल प्लास्टिक की पट्टी डालकर उसे कस दिया था।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-036"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q07",
+    "text": "The zip on my schoolbag's outer pouch has a strip of orange material that I use to open it.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-004"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q08",
+    "text": "We left a little grey roller case behind. Its upper grip is padded with a piece of scarlet fabric.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-007"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q09",
+    "text": "There's a blue yarn pompom on the side grip of my grey hard case, and the release button on the pull-out grip is stuck.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-010"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q10",
+    "text": "Mine is the round metal food tin with a hand-painted little blue fish on top.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-013"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q11",
+    "text": "I sewed a green square over a hole in the side sleeve that holds my drink. That's on my dark blue schoolbag.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-002"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q12",
+    "text": "Look for a green strip tied around the right strap on my deep blue rucksack. Both zip tabs should be intact.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-005"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q13",
+    "text": "I put a circular metallic decal with a star you can feel between the latches on my grey spinner.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-011"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q14",
+    "text": "My round metal lunch tin has a little bowl at the top with a bit sticking up like a tooth. The outer lid is dented too.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-014"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q15",
+    "text": "The navy rucksack jingles when moved. There is a brass chime on its front pocket, and the left strap is fraying at the seam.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-003"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q16",
+    "text": "My bright blue bag has a piece of grey footwear lace where you pull the big compartment open. There's a strip that catches the light near the bottom.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-006"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q17",
+    "text": "The little grey case has a hollow like a sliver of moon on one corner and some black string on the extending grip.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-009"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q18",
+    "text": "My dark grey roller bag has an elongated oval scorch near the base. I stuck transparent tape over it.",
+    "lang": "en",
+    "kind": "match",
+    "expected": [
+      "NS-012"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q19",
+    "text": "मेरे गोल टिफिन में दो डिब्बे हैं। ऊपर जामुनी रंग की तीन बिंदियाँ हैं और नीचे वाले डिब्बे का किनारा मुड़ गया था।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-016"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q20",
+    "text": "मेरी छोटी काली छतरी के हत्थे से पीले धागे का फंदा लटका है। मैं हाथ उसी फंदे में डालकर छतरी पकड़ता हूँ।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-019"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q21",
+    "text": "भूरे पर्स का बायाँ कोना उधड़ गया था। वहाँ मैंने मोटे सफेद धागे से टाँके लगाए थे।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-025"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q22",
+    "text": "मेरे भूरे बटुए का अंदर का कपड़ा हरा है। छुट्टे रखने वाली जेब चेन से बंद होती है और चेन में एक काला छल्ला लगा है।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-028"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q23",
+    "text": "खाने वाले डिब्बे की सबसे निचली तह में चम्मच अटकाने की जगह है। कुल तीन तहें हैं और सबसे ऊपर जामुनी रंग के तीन निशान हैं।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-017"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q24",
+    "text": "मेरी काली छतरी की एक कमानी टूट गई थी। उस जोड़ पर धातु का तार घुमाया था और सफेद सूत भी बाँधा था।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-020"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q25",
+    "text": "मेरी मोड़ने वाली काली छतरी पर नीला तारा है। उसे बंद रखने वाली पट्टी दबाने से चिपक जाती है। खींचने पर झर्र की आवाज़ आती है।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-023"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q26",
+    "text": "बटुए पर नीचे दाहिनी तरफ पानी की एक बूँद के आकार का दाग है। सिक्के रखने की जगह अंदर की तरफ है।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-026"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q27",
+    "text": "मेरे स्टील के खाने वाले डब्बे की पकड़ पर नीले रंग की रबड़ की नली चढ़ी है। अंदर बस एक ही खाना है।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-018"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q28",
+    "text": "काली छतरी के हैंडल के नीचे छोटा नीला तारा है। इसे समेटकर रखने वाली पट्टी बटन दबाने से बंद होती है।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-021"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q29",
+    "text": "छोटी काली छतरी के अंदर चाँदी जैसी चमकीली पट्टी चिपकी है। ऊपर से कपड़े के निचले किनारे तक जाती है।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-024"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q30",
+    "text": "भूरे पर्स के अंदर हरे रंग का कपड़ा है। खुले पैसे की जेब टिक की आवाज़ करने वाले गोल बटन से बंद होती है।",
+    "lang": "hi",
+    "kind": "match",
+    "expected": [
+      "NS-027"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q31",
+    "text": "माझ्या काळ्या हेडफोनच्या डाव्या बाजूला बाहेरून चंद्रकोर रंगवलेली आहे. डोक्यावर टेकणारा मऊ भागही निघाला आहे.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-031"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q32",
+    "text": "माझ्या हेडफोनच्या कानाला लागणाऱ्या दोन्ही बाजूंवर चौकोनी नक्षीचे कापड चढवले आहे.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-034"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q33",
+    "text": "पोलादाच्या बाटलीच्या खालून पाहिलं तर काळ्या रंगाची बाणाची खूण दिसते. बाटली बोटात अडकवायला झाकणावर निळं रबरी वर्तुळ आहे.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-037"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q34",
+    "text": "माझ्या फिकट बदामी पर्सच्या मुठीजवळ लाकडाचे चौकोनी मणी आहेत. आतल्या कापडावर निळे टिपके आहेत.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-043"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q35",
+    "text": "हेडफोनची वरची कमान मध्यभागी तुटली होती. तिथे दोन पांढरे पट्टे असलेली जांभळी कापडी पट्टी गुंडाळली आहे.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-032"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q36",
+    "text": "काळ्या हेडफोनच्या डावीकडच्या घडीच्या सांध्यावर उठून दिसणारी हिरवी त्रिकोणी खूण आहे. त्यासोबत पांढरी तार आहे.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-035"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q37",
+    "text": "माझ्या चंदेरी बाटलीच्या मानेवर एकाखाली एक दोन आडव्या रेघा पडल्या आहेत. झाकणाला लाल दोरी आहे.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-038"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q38",
+    "text": "हातात धरायच्या बदामी पिशवीच्या पुढच्या खिशाला छोटी गोल धातूची घंटी आहे. आतलं अस्तर निळ्या आणि पांढऱ्या पट्ट्यांचं आहे.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-044"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q39",
+    "text": "फिकट तपकिरी पाकिटाच्या वरच्या कोपऱ्यात छिद्र आहे. त्या छिद्राच्या कडेवर पितळेची गोल कडी बसवली आहे.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-030"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q40",
+    "text": "काळ्या हेडफोनच्या उजव्या कानाजवळच्या गादीवरच चौकडीचं कापड आहे. दुसऱ्या बाजूचं कापड साधं आहे.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-033"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q41",
+    "text": "बाटलीच्या बुडाखाली काळा बाण रंगवला आहे. स्टीलच्या त्या बाटलीचं पूर्ण झाकण आकाशी रंगाचं आहे.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-039"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q42",
+    "text": "माझ्या बदामी हातपिशवीचं झाकण उघडलं की आत निळी चंद्रकोर भरतकामात दिसते. खांद्याचा पट्टा वेगळा करता येतो.",
+    "lang": "mr",
+    "kind": "match",
+    "expected": [
+      "NS-045"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q43",
+    "text": "Has anyone handed in a burgundy hard-shell suitcase with a white rabbit sticker and a missing side handle?",
+    "lang": "en",
+    "kind": "absent",
+    "expected": [],
+    "split": "test"
+  },
+  {
+    "id": "Q44",
+    "text": "I left a folding walking stick with a cork grip and a black rubber foot.",
+    "lang": "en",
+    "kind": "absent",
+    "expected": [],
+    "split": "test"
+  },
+  {
+    "id": "Q45",
+    "text": "मेरे स्टील के टिफिन का ढक्कन चौकोर है और उस पर लाल रंग का हाथी बना है।",
+    "lang": "hi",
+    "kind": "absent",
+    "expected": [],
+    "split": "test"
+  },
+  {
+    "id": "Q46",
+    "text": "मेरा धूप का चश्मा कड़े नीले डिब्बे में था। डिब्बे पर सफेद रंग की लहर बनी है।",
+    "lang": "hi",
+    "kind": "absent",
+    "expected": [],
+    "split": "test"
+  },
+  {
+    "id": "Q47",
+    "text": "माझी जांभळी पाण्याची बाटली हरवली. तिच्या तळाशी बांबूचं गोल आवरण आहे आणि झाकणाला दोन काळ्या कड्या आहेत.",
+    "lang": "mr",
+    "kind": "absent",
+    "expected": [],
+    "split": "test"
+  },
+  {
+    "id": "Q48",
+    "text": "माझं हिरव्या कव्हरचं पुस्तक राहिलं. मध्ये नारिंगी रंगाची पानखूण होती.",
+    "lang": "mr",
+    "kind": "absent",
+    "expected": [],
+    "split": "test"
+  },
+  {
+    "id": "Q49",
+    "text": "I remember three purple dots on the lid of my round steel lunchbox.",
+    "lang": "en",
+    "kind": "ambiguous",
+    "expected": [
+      "NS-016",
+      "NS-017"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q50",
+    "text": "मेरी काली तह होने वाली छतरी के हत्थे के सिरे पर नीले तारे की निशानी थी।",
+    "lang": "hi",
+    "kind": "ambiguous",
+    "expected": [
+      "NS-021",
+      "NS-023"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q51",
+    "text": "माझं घडीचं पाकीट तपकिरी आहे आणि आत हिरवं कापड लावलेलं आहे.",
+    "lang": "mr",
+    "kind": "ambiguous",
+    "expected": [
+      "NS-027",
+      "NS-028"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q52",
+    "text": "I lost black headphones with a checkerboard pattern over the right ear pad.",
+    "lang": "en",
+    "kind": "ambiguous",
+    "expected": [
+      "NS-033",
+      "NS-034"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q53",
+    "text": "मेरी सिल्वर रंग की पानी की बोतल के ढक्कन पर पीली रबड़ की डोरी गाँठ लगाकर बाँधी थी।",
+    "lang": "hi",
+    "kind": "ambiguous",
+    "expected": [
+      "NS-040",
+      "NS-041"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q54",
+    "text": "माझ्या फिकट बदामी हातपिशवीच्या एका खिशाच्या साखळीला जांभळा गोंडा आहे.",
+    "lang": "mr",
+    "kind": "ambiguous",
+    "expected": [
+      "NS-046",
+      "NS-047"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "C01",
+    "lang": "mr",
+    "text": "पाठीवरच्या गडद निळ्या पिशवीची साखळी तुटली म्हणून मी ओढायला हिरवी फीत लावली होती.",
+    "kind": "match",
+    "expected": [
+      "NS-001"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "C02",
+    "lang": "hi",
+    "text": "मेरे सलेटी सूटकेस का एक पहिया निकल गया था। हैंडल के पास पीला तिकोना स्टिकर था।",
+    "kind": "match",
+    "expected": [
+      "NS-008"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "C03",
+    "lang": "en",
+    "text": "My steel food carrier has three tiers. I fixed a clasp with some copper wire.",
+    "kind": "match",
+    "expected": [
+      "NS-015"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "C04",
+    "lang": "mr",
+    "text": "माझ्या काळ्या छत्रीला खालच्या बाजूला लाल त्रिकोणी कापड शिवले आहे.",
+    "kind": "match",
+    "expected": [
+      "NS-022"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "C05",
+    "lang": "hi",
+    "text": "मेरे चमड़े के बटुए पर सामने की तरफ एक छोटा पत्ता उकेरा हुआ है।",
+    "kind": "match",
+    "expected": [
+      "NS-029"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "C06",
+    "lang": "en",
+    "text": "I fixed a crack in the right hinge of my headphones with a red cable tie.",
+    "kind": "match",
+    "expected": [
+      "NS-036"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "C07",
+    "lang": "en",
+    "text": "Small leather camera case with two gold locks and a long braided sling.",
+    "kind": "absent",
+    "expected": [],
+    "split": "dev"
+  },
+  {
+    "id": "C08",
+    "lang": "en",
+    "text": "A purple suitcase with my initials painted along the side and a broken lock.",
+    "kind": "absent",
+    "expected": [],
+    "split": "dev"
+  },
+  {
+    "id": "C09",
+    "lang": "en",
+    "text": "I lost a red bicycle helmet with a black chin strap.",
+    "kind": "absent",
+    "expected": [],
+    "split": "dev"
+  },
+  {
+    "id": "C10",
+    "lang": "en",
+    "text": "My cream cotton jacket had a badge shaped like a kite.",
+    "kind": "absent",
+    "expected": [],
+    "split": "dev"
+  },
+  {
+    "id": "C11",
+    "lang": "hi",
+    "text": "सफेद कपड़े की टोपी पर सामने नीली चिड़िया की कढ़ाई है।",
+    "kind": "absent",
+    "expected": [],
+    "split": "dev"
+  },
+  {
+    "id": "C12",
+    "lang": "hi",
+    "text": "मेरे पीले बैग की दोनों पट्टियों पर गुलाबी फूल बने हैं।",
+    "kind": "absent",
+    "expected": [],
+    "split": "dev"
+  },
+  {
+    "id": "C13",
+    "lang": "hi",
+    "text": "मेरी छोटी हरी डायरी में लाल धागे का बुकमार्क था।",
+    "kind": "absent",
+    "expected": [],
+    "split": "dev"
+  },
+  {
+    "id": "C14",
+    "lang": "hi",
+    "text": "मेरा चमड़े का बेल्ट खो गया है। बकल पर पीतल का घोड़ा है।",
+    "kind": "absent",
+    "expected": [],
+    "split": "dev"
+  },
+  {
+    "id": "C15",
+    "lang": "mr",
+    "text": "मी लाल छत्री विसरले. दांड्यावर काळ्या शाईने नाव लिहिलं आहे.",
+    "kind": "absent",
+    "expected": [],
+    "split": "dev"
+  },
+  {
+    "id": "C16",
+    "lang": "mr",
+    "text": "निळ्या रंगाचा छोटा रेडिओ राहिला. त्याच्या एका बाजूला भेग आहे.",
+    "kind": "absent",
+    "expected": [],
+    "split": "dev"
+  },
+  {
+    "id": "C17",
+    "lang": "mr",
+    "text": "गाडीमध्ये माझी चांदीची अंगठी पडली. त्यावर हिरवा खडा आहे.",
+    "kind": "absent",
+    "expected": [],
+    "split": "dev"
+  },
+  {
+    "id": "C18",
+    "lang": "mr",
+    "text": "माझ्या घड्याळाला तपकिरी पट्टा आणि सोनेरी काटे होते.",
+    "kind": "absent",
+    "expected": [],
+    "split": "dev"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "scope": "One consented Marathi recall export, fictional drawings. Unfiltered 48-item desk. No response text or item-level results included.",
+  "registerSha256": "a38a882d8286af8f6c4af9639372c6922b8a367f3ed86318c64256e6b74c993c",
+  "submissions": 1,
+  "answered": 8,
+  "skipped": 0,
+  "errors": 0,
+  "present": 6,
+  "absent": 2,
+  "methods": {
+    "semantic": {
+      "top1": 2,
+      "top3": 3,
+      "top5": 4,
+      "presentWarnings": {
+        "scoreWarning": 2,
+        "coverageCaution": 1,
+        "either": 2
+      },
+      "absentWarnings": {
+        "scoreWarning": 1,
+        "coverageCaution": 1,
+        "either": 1
+      }
+    },
+    "keyword": {
+      "top1": 4,
+      "top3": 4,
+      "top5": 4,
+      "presentWarnings": {
+        "scoreWarning": 4,
+        "coverageCaution": 2,
+        "either": 5
+      },
+      "absentWarnings": {
+        "scoreWarning": 2,
+        "coverageCaution": 1,
+        "either": 2
+      }
+    }
+  },
+  "pairedTop3": {
+    "both": 2,
+    "semanticOnly": 1,
+    "keywordOnly": 2,
+    "neither": 1
+  }
+}

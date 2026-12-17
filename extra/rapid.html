@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Nishaan · Rapid Metro archive</title>
+<style>:root {
+  color-scheme: light;
+  --paper: #f5f0e6;
+  --surface: #fffdf7;
+  --ink: #222c32;
+  --ink-soft: #535e5d;
+  --dim: #625e54;
+  --border: #d7cebf;
+  --red: #a83124;
+  --red-dark: #84271e;
+  --red-soft: #f7e8df;
+  --teal: #235b53;
+  --teal-dark: #174640;
+  --teal-soft: #e5eee7;
+  --sans: system-ui, "Noto Sans", sans-serif;
+  --serif: Georgia, "Times New Roman", serif;
+  --mono: "Courier New", monospace;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(ellipse at 24% 5%, #fff9ed 0, transparent 59%); }
+button, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+a { color: inherit; }
+button:focus-visible, a:focus-visible, summary:focus-visible, :is(select, textarea):focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 3px;
+}
+[hidden] { display: none !important; }
+.svg-library { position: absolute; width: 0; height: 0; overflow: hidden; }
+.icon { width: 19px; height: 19px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.frame { width: min(1184px, calc(100% - 84px)); margin-inline: auto; }
+
+.topbar { border-top: 4px solid var(--red); border-bottom: 1px solid var(--border); background: #fdf9ef; }
+.topbar-inner { display: flex; align-items: center; min-height: 73px; gap: 21px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.brand-mark { width: 43px; height: 43px; color: var(--red); }
+.brand-name { display: flex; align-items: baseline; gap: 9px; font-family: var(--serif); font-size: 26px; line-height: 1; font-weight: 700; letter-spacing: -.04em; }
+.brand-script { font-family: var(--sans); font-weight: 650; font-size: 15px; letter-spacing: 0; color: var(--red-dark); }
+.topbar-label { border-left: 1px solid var(--border); padding: 5px 0 5px 20px; color: var(--dim); font-family: var(--mono); font-size: 11px; letter-spacing: .095em; font-weight: 700; }
+.mode-status { margin-left: auto; max-width: 100%; display: inline-flex; align-items: center; gap: 8px; color: #694b27; border: 1px solid #ddc6a3; background: #faf0db; border-radius: 99px; padding: 7px 12px; font-size: 12px; font-weight: 650; line-height: 1.3; }
+.mode-status.is-online { color: var(--teal-dark); border-color: #bfcfc4; background: var(--teal-soft); }
+.status-light { width: 7px; height: 7px; border-radius: 50%; background: #a0642c; flex: none; }
+.is-online .status-light { background: var(--teal); }
+
+.masthead { display: flex; justify-content: space-between; align-items: center; gap: 22px; min-height: 215px; padding: 26px 0 30px; }
+.eyebrow { margin: 0; display: flex; align-items: center; gap: 9px; font: 700 11px/1.3 var(--mono); letter-spacing: .14em; color: var(--red-dark); }
+.eyebrow-line { display: inline-block; width: 27px; height: 2px; background: var(--red); }
+h1, h2 { font-family: var(--serif); margin: 0; font-weight: 700; }
+.masthead h1 { font-size: clamp(59px, 7.1vw, 91px); letter-spacing: -.074em; line-height: 1.01; margin: 8px 0 10px; }
+.masthead h1 em { color: var(--red); font-weight: 400; font-style: italic; }
+.masthead-note { margin: 0; color: var(--ink-soft); font-size: 16px; line-height: 1.55; }
+.rail-graphic { width: min(36vw, 404px); flex: none; margin-right: 1px; }
+.rail-graphic svg { display: block; width: 100%; }
+.rail-stamp { font: 700 10px var(--mono); fill: #625540; }
+
+.desk { display: grid; grid-template-columns: minmax(350px, 5fr) minmax(0, 7fr); gap: 26px; align-items: start; }
+.ticket, .register { border: 1px solid var(--border); border-radius: 13px; }
+.ticket { background: var(--surface); box-shadow: 0 5px 0 #e9dfcf; }
+.search-ticket { border-top: 3px solid var(--red); }
+.search-header { display: flex; align-items: center; gap: 13px; padding: 23px 25px 20px; }
+.section-mark { display: grid; place-items: center; width: 44px; height: 44px; flex: none; border-radius: 9px; background: var(--red-soft); color: var(--red-dark); }
+.section-mark .icon { width: 22px; height: 22px; }
+.section-kicker { margin-bottom: 4px; }
+.search-header h2, .register-header h2 { font-size: clamp(26px, 3.2vw, 34px); line-height: 1; letter-spacing: -.05em; }
+#search-form { padding: 0 25px 22px; }
+label, legend { display: block; color: var(--ink); font-size: 13px; font-weight: 650; line-height: 1.35; }
+textarea, select { width: 100%; color: var(--ink); background: #fbf8f0; border: 1px solid #cec4b5; border-radius: 7px; }
+textarea { display: block; margin-top: 7px; padding: 11px 12px; min-height: 104px; resize: vertical; font-size: 14px; line-height: 1.6; }
+textarea::placeholder { color: #71695d; opacity: 1; }
+.sample-row { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; margin: 10px 0 18px; color: var(--dim); }
+.sample-row > span { font-size: 12px; font-weight: 650; margin-right: 3px; }
+.sample-row button { min-height: 30px; padding: 3px 10px; border: 1px solid #d7cec0; border-radius: 99px; color: var(--ink); background: var(--surface); font-size: 12px; line-height: 1.3; font-weight: 650; }
+.sample-row button:hover { color: var(--red-dark); border-color: #c88a7d; background: #fff5ec; }
+.sample-row button:disabled { opacity: .5; }
+.filter-row { display: grid; gap: 11px; grid-template-columns: 1fr 1fr; }
+.filter-row > div { min-width: 0; }
+.select-control { margin-top: 6px; position: relative; }
+.select-control select { appearance: none; height: 41px; padding: 0 29px 0 10px; font-size: 13px; text-overflow: ellipsis; }
+.select-control .icon { pointer-events: none; position: absolute; right: 9px; top: 13px; width: 15px; height: 15px; color: var(--dim); }
+.reporting-desk { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 4px 12px; margin-top: 13px; }
+.reporting-desk .select-control { margin: 0; }
+.reporting-desk .select-control select { height: 34px; }
+.reporting-desk .select-control .icon { top: 10px; }
+.reporting-desk p { grid-column: 1 / -1; margin: 0; color: var(--dim); font-size: 12px; line-height: 1.4; }
+.mode-picker { margin: 17px 0 14px; padding: 0; border: 0; min-inline-size: 0; }
+.mode-picker legend { padding: 0; margin-bottom: 6px; }
+.mode-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px; border: 1px solid #d8cebe; background: #f2ede4; border-radius: 7px; padding: 3px; }
+.mode-options label { position: relative; }
+.mode-options input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
+.mode-options label span { display: block; border: 1px solid transparent; border-radius: 5px; padding: 6px 8px; text-align: center; font-size: 13px; color: var(--ink-soft); cursor: pointer; }
+.mode-options input:checked + span { background: var(--surface); color: var(--teal-dark); border-color: #c9d2c7; box-shadow: 0 1px 2px #252f2714; }
+.mode-options input:disabled + span { color: #746b5f; cursor: default; }
+.mode-options input:focus-visible + span { outline: 3px solid var(--teal); outline-offset: 2px; }
+#engine-help { min-height: 18px; color: var(--dim); font-size: 12px; line-height: 1.5; margin: 6px 0 0; }
+.primary { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding: 9px 13px; border: 1px solid var(--red-dark); border-radius: 7px; background: var(--red); color: #fffaf2; font-size: 14px; font-weight: 700; line-height: 1.3; }
+.primary:not(:disabled):hover { background: var(--red-dark); }
+.primary:disabled { opacity: .7; }
+.search-button { width: 100%; justify-content: space-between; }
+.search-foot { display: flex; align-items: center; gap: 8px; padding: 11px 25px; border-top: 1px dashed #cdbfae; border-radius: 0 0 13px 13px; background: #fcf7ed; color: var(--dim); font-size: 12px; line-height: 1.4; }
+.search-foot .icon { width: 16px; height: 16px; color: var(--teal); }
+
+.register { min-width: 0; padding: 23px 24px 16px; border-top: 3px solid var(--teal); background: #ede8dd; }
+.register-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.register-header .section-kicker { color: var(--teal-dark); }
+.register-title { min-width: 0; }
+.outline { display: inline-flex; align-items: center; gap: 6px; min-height: 37px; padding: 6px 9px; color: var(--teal-dark); background: #f9f8ef; border: 1px solid #b8c5b7; border-radius: 6px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.outline .icon { width: 15px; height: 15px; }
+.outline:not(:disabled):hover { background: var(--teal-soft); border-color: var(--teal); }
+.outline:disabled { opacity: .6; }
+.result-summary { color: var(--dim); min-height: 18px; margin: 12px 0 11px; font-size: 13px; line-height: 1.45; }
+.result-summary.is-error { color: var(--red-dark); }
+.result-list { display: grid; gap: 9px; }
+.result-card { min-width: 0; border: 1px solid #d6ccbc; border-radius: 9px; background: var(--surface); }
+.result-card[open] { border-color: #abbfb1; }
+.result-card summary { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 12px; min-height: 92px; padding: 11px 12px; border-radius: 8px; cursor: pointer; list-style: none; }
+.result-card summary::-webkit-details-marker { display: none; }
+.result-card summary:hover { background: #fbf7ed; }
+.item-mark { display: grid; align-items: center; justify-items: center; width: 47px; height: 49px; border-radius: 7px; background: var(--teal-soft); color: var(--teal-dark); }
+.turn-2 .item-mark { background: #f3e8d1; color: #765721; }
+.turn-3 .item-mark { background: var(--red-soft); color: var(--red-dark); }
+.item-mark .icon { width: 25px; height: 25px; stroke-width: 1.5; }
+.item-content { display: grid; gap: 5px; }
+.item-title { color: var(--ink); font-size: 16px; font-weight: 740; letter-spacing: -.017em; line-height: 1.35; overflow-wrap: anywhere; }
+.item-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; color: var(--dim); font-size: 12px; line-height: 1.35; }
+.item-station { display: inline-flex; align-items: center; gap: 3px; }
+.item-station .icon { height: 13px; width: 13px; }
+.item-meta i { display: block; width: 3px; height: 3px; border-radius: 50%; background: #857965; }
+.item-meta-tag { color: var(--teal-dark); }
+.desk-badge { padding: 2px 5px; border: 1px solid #b3c7b7; border-radius: 4px; background: var(--teal-soft); color: var(--teal-dark); font-size: 11px; font-weight: 700; white-space: nowrap; }
+.desk-badge.is-remote { border-color: #d8bc90; background: #f3e8d1; color: #6d4b17; }
+.item-aside { display: grid; justify-items: end; gap: 7px; color: var(--teal-dark); }
+.item-id { padding: 5px 6px 4px; border: 1px solid #dfd7c9; border-radius: 4px; color: var(--dim); background: #f5f0e7; white-space: nowrap; font: 700 11px/1.05 var(--mono); letter-spacing: .025em; }
+.item-aside .icon { width: 17px; height: 17px; }
+.result-card[open] .item-aside .icon { transform: rotate(180deg); }
+.item-detail { margin: 0 12px; border-top: 1px dashed var(--border); padding: 12px 0 14px; }
+.item-text { margin: 0 0 12px; line-height: 1.6; color: var(--ink); font-size: 14px; overflow-wrap: anywhere; }
+.detail-data { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; margin: 0 0 13px; }
+.detail-data dt, .handoff-body dt { color: var(--dim); font-size: 11px; text-transform: uppercase; letter-spacing: .065em; font-weight: 700; }
+.detail-data dd, .handoff-body dd { margin: 3px 0 0; font-size: 13px; overflow-wrap: anywhere; }
+.verify-note { display: flex; align-items: flex-start; gap: 9px; border-top: 1px dashed #c6bba9; color: var(--ink-soft); margin-top: 13px; padding-top: 11px; }
+.verify-note .icon { margin-top: 1px; color: var(--teal-dark); }
+.verify-note p { margin: 0; font-size: 12px; line-height: 1.55; }
+.verify-note strong { color: var(--teal-dark); }
+.clarification { display: flex; align-items: flex-start; gap: 10px; margin: 0 0 11px; padding: 9px 10px; border: 1px solid #b3c7b7; border-radius: 7px; background: var(--teal-soft); color: var(--teal-dark); font-size: 13px; line-height: 1.4; }
+.clarification p { margin: 3px 0 0; }
+.question-mark { display: grid; place-items: center; width: 23px; height: 23px; flex: none; border-radius: 50%; border: 1px solid #9cb3a5; font-weight: 750; }
+.empty-state { padding: 23px 14px; border: 1px dashed #c8bdab; border-radius: 8px; text-align: center; color: var(--dim); background: #f7f3e9; font-size: 13px; }
+.empty-state .icon { display: block; width: 24px; height: 24px; margin: 0 auto 9px; color: var(--teal); }
+.empty-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 13px; }
+.result-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.text-button { min-height: 37px; padding: 6px 9px; color: var(--red-dark); border: 1px solid transparent; border-radius: 6px; background: transparent; font-size: 12px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.text-button:hover { background: var(--red-soft); }
+#dismiss-button { margin-top: 6px; }
+.comparison { margin-bottom: 10px; border: 1px solid #b8c5b7; border-radius: 7px; background: #f9f8ef; }
+.comparison > summary { padding: 9px 11px; border-radius: 6px; font-size: 13px; font-weight: 700; color: var(--teal-dark); cursor: pointer; }
+.comparison-lists { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 1px 11px 11px; gap: 10px; color: var(--ink-soft); font-size: 12px; }
+.comparison-lists strong { color: var(--ink); }
+.comparison-lists ol { padding-left: 18px; margin: 5px 0 0; }
+.comparison-lists li { margin: 0 0 3px; }
+.comparison-lists p { margin: 5px 0 0; }
+
+.lookalikes { margin: 0 0 11px; padding: 11px 12px; border: 1px solid #a9c2b4; border-left: 3px solid var(--teal); border-radius: 8px; background: #f4f8f0; }
+.lookalikes-heading, .passenger-script-controls, .lookalike-record-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 9px; }
+.lookalikes-heading h3 { margin: 0; color: var(--teal-dark); font-size: 16px; }
+.lookalikes-heading p { margin: 0; color: var(--ink-soft); font-size: 12px; }
+.passenger-script { margin: 9px 0 8px; padding: 8px 9px; border-radius: 6px; background: var(--teal-soft); color: var(--teal-dark); }
+.passenger-script-controls { align-items: center; font-size: 12px; }
+.script-languages { display: flex; flex-wrap: wrap; gap: 4px; }
+.script-languages button { min-height: 26px; padding: 2px 6px; border: 1px solid #9cb3a5; border-radius: 5px; background: var(--surface); color: var(--teal-dark); font-size: 12px; line-height: 1.35; }
+.script-languages button[aria-pressed="true"] { border-color: var(--teal-dark); background: var(--teal-dark); color: var(--surface); }
+.script-languages button:hover { border-color: var(--teal-dark); }
+#passenger-question { margin: 4px 0 0; font-size: 13px; line-height: 1.55; }
+.lookalikes-staff { margin: 0 0 4px; color: var(--ink-soft); font-size: 11px; font-weight: 700; }
+.lookalikes-records { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+.lookalikes-records[data-count="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.lookalike-reveal { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 7px; color: var(--ink-soft); font-size: 12px; }
+.lookalike-record { display: flex; flex-direction: column; align-items: start; gap: 3px; min-width: 0; padding: 6px 8px; border: 1px solid #c7d2c4; border-radius: 6px; background: var(--surface); }
+.lookalike-record-heading { width: 100%; font: 700 12px var(--mono); }
+.lookalike-score { color: var(--teal-dark); }
+.lookalike-record p { margin: 0; color: var(--ink-soft); font-size: 12px; line-height: 1.4; overflow-wrap: anywhere; }
+.lookalike-record .text-button { margin-top: auto; min-height: 26px; padding: 2px 0; color: var(--teal-dark); }
+.lookalike-record .text-button:hover { background: var(--teal-soft); }
+
+.footer { display: flex; justify-content: space-between; gap: 10px; margin-top: 31px; padding: 14px 0 20px; border-top: 1px solid var(--border); color: var(--dim); font-size: 12px; line-height: 1.4; }
+.footer b { color: var(--ink); }
+.footer-dot { padding: 0 4px; color: var(--red); }
+
+dialog { max-width: min(550px, calc(100% - 28px)); width: 100%; padding: 0; border: 1px solid var(--border); border-top: 4px solid var(--red); border-radius: 11px; color: var(--ink); background: var(--surface); box-shadow: 0 18px 65px #16282655; }
+dialog::backdrop { background: #1d2b2bc2; }
+.handoff-header { display: flex; align-items: start; justify-content: space-between; gap: 8px; padding: 20px 23px 18px; border-bottom: 1px dashed #c2b49c; }
+.handoff-header h2 { margin: 5px 0 0; font-size: clamp(28px, 6vw, 41px); letter-spacing: -.055em; line-height: 1.08; }
+.icon-button { display: grid; place-items: center; min-width: 38px; min-height: 38px; border: 1px solid var(--border); border-radius: 7px; color: var(--ink); background: var(--paper); }
+.icon-button:hover { background: var(--red-soft); }
+.handoff-body { padding: 18px 23px 11px; }
+.handoff-reference { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; color: var(--ink-soft); font-size: 13px; font-weight: 700; }
+.handoff-code { display: inline-block; padding: 5px 9px; border: 1px solid var(--border); color: var(--teal-dark); background: var(--teal-soft); border-radius: 4px; font: 700 14px var(--mono); }
+.handoff-body dl { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px 15px; margin: 16px 0; }
+.handoff-body dl > div:first-child { grid-column: 1 / -1; }
+.handoff-body p { font-size: 13px; line-height: 1.55; margin: 0 0 8px; }
+.handoff-body .handoff-route { margin-top: 6px; color: var(--teal-dark); font-weight: 700; }
+.handoff-travel { color: var(--teal-dark); font-weight: 750; }
+.handoff-disclaimer { font-weight: 700; color: var(--red-dark); }
+.handoff-actions { display: flex; justify-content: end; padding: 0 23px 18px; }
+
+@media (max-width: 960px) {
+  .frame { width: calc(100% - 50px); }
+  .desk { gap: 17px; grid-template-columns: minmax(315px, .9fr) minmax(0, 1.1fr); }
+  .search-header, .search-foot { padding-inline: 17px; }
+  #search-form { padding-inline: 17px; }
+  .register { padding-inline: 15px; }
+}
+@media (max-width: 700px) {
+  .frame { width: calc(100% - 32px); }
+  .desk { grid-template-columns: 1fr; gap: 18px; }
+  .masthead { min-height: 172px; gap: 12px; }
+  .masthead h1 { font-size: clamp(50px, 10vw, 69px); }
+  .masthead-note { font-size: 14px; }
+  .rail-graphic { width: 28%; }
+  .topbar-label { display: none; }
+  .footer { margin-top: 22px; }
+}
+@media (max-width: 390px) {
+  .frame { width: calc(100% - 24px); }
+  .topbar-inner { min-height: 65px; gap: 10px; }
+  .brand { gap: 7px; }
+  .brand-mark { width: 34px; height: 34px; }
+  .brand-name { font-size: 22px; gap: 5px; }
+  .brand-script { font-size: 12px; }
+  .mode-status { font-size: 10px; padding: 6px 7px; }
+  .rail-graphic { display: none; }
+  .masthead { padding: 21px 0 25px; min-height: 0; }
+  .lookalikes-records, .lookalikes-records[data-count="3"] { grid-template-columns: 1fr; }
+  .footer { flex-direction: column; }
+}
+@media print {
+  body { background: white; }
+  body:has(dialog[open]) > :not(dialog) { display: none !important; }
+  dialog[open] { position: static; width: 100%; max-width: none; margin: 0; box-shadow: none; color: black; background: white; }
+  dialog::backdrop, .handoff-actions, .handoff-header form { display: none !important; }
+  .handoff-ticket { break-inside: avoid; }
+}
+
+#detail-check {font-size: .89rem;line-height:1.45;margin-bottom:14px;overflow-wrap:anywhere}
+#detail-check summary {color:var(--teal-dark);cursor:pointer;font-weight:650}
+.detail-alert {background:var(--red-soft);color:var(--red-dark);padding:12px 14px;border-left:4px solid var(--red);margin:0 0 10px}
+.word-controls {display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.word-controls button {font-size:.84rem;padding:6px 10px;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.word-controls button[aria-pressed=true] {color:white;background:var(--teal)}
+.word-answer {margin:8px 0;color:var(--ink-soft)}
+.archive-link {margin-right:auto;display:inline-block;color:var(--teal);text-decoration:none;font-size:14px;font-weight:650}
+.archive-link:hover{text-decoration:underline}
+.archive-link span{color:var(--red)}
+#narrow {border-block:1px solid var(--border);padding:10px 0;margin-bottom:12px}
+.choice-header,.choice-line{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.choice-header {justify-content:space-between;font-size:14px}
+.choice-lang{padding:4px 6px;border:1px solid var(--border);background:var(--surface);color:var(--teal-dark);border-radius:6px;font-size:13px}
+.choice-line{margin:8px 0 5px}
+.category-chip{padding:6px 10px;border:1px solid #a1b8b2;background:var(--surface);color:var(--teal-dark);border-radius:6px;font-size:13px;cursor:pointer}
+.category-chip[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+.choice-note{font-size:12px;color:var(--dim);margin:0}
+@media(max-width:700px){.topbar-inner{height:auto;min-height:60px;flex-wrap:wrap;padding-block:10px;gap:9px}.archive-link {order:3;width:100%;font-size:13px}.topbar{height:auto}}
+.archive-title{margin:38px 0 26px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.archive-title h1{font-size:clamp(42px,5vw,73px);letter-spacing:-.055em;margin-top:7px;line-height:1.05}
+.archive-title em{color:var(--red);font-weight:400}
+.archive-title>p{color:var(--teal-dark);font-weight:600;line-height:1.6}
+.history-form{padding:24px}
+.history-form h2,.historical .register h2{font-size:29px;letter-spacing:-.04em;margin:5px 0 15px}
+.history-form select,.history-form textarea{border:1px solid var(--border);width:100%;padding:11px;color:var(--ink);border-radius:7px;background:white;line-height:1.4;font-size:15px}
+.history-form textarea:read-only{background:#f8f3e9}
+.history-form label{display:block;margin:14px 0 6px;font-size:13px;font-weight:650}
+.history-form #help,.archive-metrics p{margin:5px 0 16px;color:var(--dim);font-size:14px;line-height:1.55}
+.history-buttons{display:flex;gap:8px;flex-wrap:wrap}.history-buttons button{flex:1 1 auto;justify-content:center;min-height:42px}
+.archive-metrics{border-top:1px dashed var(--border);padding-top:14px;margin-top:20px;line-height:1.5;font-size:14px}
+.archive-metrics summary{cursor:pointer;font-weight:650;color:var(--teal)}
+.archive-record{border:1px solid var(--border);border-radius:9px;margin:0 0 9px;background:var(--surface)}
+.archive-record summary{padding:15px;cursor:pointer;display:flex;gap:12px;align-items:center;list-style:none}
+.archive-record summary:after{content:'+';font-size:22px;color:var(--teal)}
+.archive-record[open] summary:after{content:'−'}
+.archive-record[open]{border-color:#76a49a}
+.archive-record strong{font:700 21px var(--serif);letter-spacing:-.03em;flex:1}
+.archive-record small{font-size:13px;color:var(--teal-dark);font-weight:600}
+.source-line{display:grid;grid-template-columns:minmax(120px,1fr) 56px minmax(88px,1fr);align-items:center;margin:0 15px;padding:7px 0;border-top:1px dotted var(--border);gap:8px;font-size:13px}
+.source-line b{color:var(--teal-dark)}.source-line span:last-child{font-family:var(--mono);color:var(--dim)}
+.historical .register{min-width:0}
+.historical .footer{font-size:14px;line-height:1.6}
+@media(max-width:700px){.archive-title{margin:24px 0 15px}.archive-title>p{font-size:14px;margin:0}.archive-title br{display:none}.archive-title br:after{content:' '}.history-form{padding:17px}.archive-record summary{flex-wrap:wrap;gap:6px}.archive-record strong{font-size:18px}.source-line{grid-template-columns:minmax(95px,1fr) 38px 1fr;overflow-wrap:anywhere}.archive-record small{max-width:41%}}
+.choice-header .choice-lang{width:auto;max-width:132px;height:auto;appearance:auto}
+.holding-hint{font-size:12px;color:var(--ink-soft);line-height:1.35}
+@media(min-width:961px){.masthead{min-height:158px;padding:15px 0 19px}.masthead h1{font-size:69px}.rail-graphic{max-width:330px}.topbar-inner{min-height:64px}}
+@media(max-width:360px){.topbar-inner{gap:8px}.mode-status{margin-left:0}}
+</style>
+
+</head>
+<body class="historical">
+<header class="topbar"><div class="frame topbar-inner">
+ <a class="brand" href="replay.html" aria-label="Nishaan staff desk"><span class="brand-name">Nishaan</span><span class="brand-script" lang="hi">निशान</span></a>
+ <a class="archive-link" href="replay.html">← Fictional staff desk</a>
+ <span class="mode-status" id="status">Opening archive…</span>
+</div></header>
+<main class="frame">
+ <section class="archive-title"><div><p class="eyebrow"><span class="eyebrow-line"></span>HISTORICAL RECORDS · GURUGRAM</p>
+ <h1>Rapid Metro <em>archive</em></h1></div><p>140 entries &nbsp; / &nbsp; 11 stations<br> June 2019 – July 2025</p></section>
+ <div class="desk">
+ <section class="ticket search-ticket history-form">
+ <p class="eyebrow">01 &nbsp; / &nbsp; TRY A REPORT</p><h2>Search by item type</h2>
+ <form id="archive-form">
+ <label for="sample">Saved report</label><select id="sample" disabled></select>
+ <label for="phrase">Description</label><textarea id="phrase" rows="3" maxlength="500" required readonly></textarea>
+ <button class="text-button" type="button" id="type-own">Type your own search</button>
+ <p id="help"></p>
+ <div class="history-buttons"><button class="primary" type="submit" id="go" disabled>Search</button><button class="outline" type="button" id="swap" disabled>Try keyword</button></div>
+ </form>
+ <label for="directory" lang="mr">वस्तू स्वतः निवडा · <span lang="en">Browse by hand</span></label>
+ <select id="directory" disabled><option value="">मराठी / English · All 55 item types</option></select>
+ <details class="archive-metrics"><summary>How well did search work?</summary><p id="score"></p>
+ <p>These constructed reports use Indian scripts with no exact keywords in the English labels. They test item types only. Try R05 and R14 to see the misses.</p></details>
+ </section>
+ <section class="register" aria-labelledby="title">
+ <div class="register-header"><div class="register-title"><p class="eyebrow">02 &nbsp; / &nbsp; SOURCE RECORDS</p><h2 id="title">Likely item types</h2></div>
+ <button class="outline" id="browse" disabled>Browse all 55</button></div>
+ <p class="result-summary" id="summary" role="status"></p><div id="matches"></div>
+ </section>
+ </div>
+ <footer class="footer"><p>Grouped from the <a href="https://backend.delhimetrorail.com/documents/9620/Lost-Found-Data-Nov-2025.pdf" target="_blank" rel="noopener noreferrer">Rapid Metro Lost &amp; Found Record ↗</a> hosted by Delhi Metro. Row numbers refer to the PDF. These records cannot confirm ownership or present availability.</p></footer>
+</main>
+<script>window.nishaanArchive={"groups":[{"id":"RM-01","lang":"en","text":"Bag with clothes","rows":[[31,"Sector 42-43",2019],[116,"Sector 54 Chowk",2022],[135,"Sector 54 Chowk",2024]]},{"id":"RM-02","lang":"en","text":"Bag with lunch box","rows":[[36,"Sector 53-54",2020]]},{"id":"RM-03","lang":"en","text":"Bank cards","rows":[[115,"Belvedere Towers",2022]]},{"id":"RM-04","lang":"en","text":"Cable","rows":[[83,"Phase 2",2022]]},{"id":"RM-05","lang":"en","text":"Cap","rows":[[79,"Belvedere Towers",2022],[99,"Sector 55-56",2022]]},{"id":"RM-06","lang":"en","text":"Cloth","rows":[[11,"Cyber City",2019],[49,"Sector 42-43",2021],[67,"Sector 55-56",2022],[75,"Sector 55-56",2022],[133,"Sector 42-43",2024]]},{"id":"RM-07","lang":"en","text":"Computer mouse","rows":[[91,"Sector 54 Chowk",2022]]},{"id":"RM-08","lang":"en","text":"Construction tools","rows":[[128,"Sector 55-56",2023],[129,"Sector 55-56",2023]]},{"id":"RM-09","lang":"en","text":"Diary","rows":[[82,"Moulsari Avenue",2022]]},{"id":"RM-10","lang":"en","text":"Ear pods","rows":[[72,"Sector 42-43",2022],[78,"Cyber City",2022],[94,"Cyber City",2022],[122,"Phase 2",2023],[124,"Sector 55-56",2023],[125,"Sector 55-56",2023]]},{"id":"RM-11","lang":"en","text":"Earbud","rows":[[90,"Sikanderpur",2022]]},{"id":"RM-12","lang":"en","text":"Earbud charging case","rows":[[57,"Sikanderpur",2021],[62,"Sector 53-54",2021],[69,"Sector 54 Chowk",2022]]},{"id":"RM-13","lang":"en","text":"Earphone","rows":[[10,"Cyber City",2019],[15,"Phase 3",2019],[24,"Phase 3",2019],[26,"Phase 2",2019],[27,"Belvedere Towers",2019],[46,"Sector 42-43",2020],[55,"Sector 53-54",2021]]},{"id":"RM-14","lang":"en","text":"Earrings","rows":[[59,"Sector 53-54",2021]]},{"id":"RM-15","lang":"en","text":"Electrical plug","rows":[[107,"Moulsari Avenue",2022]]},{"id":"RM-16","lang":"en","text":"Goggles","rows":[[28,"Sector 42-43",2019]]},{"id":"RM-17","lang":"en","text":"Gold-coloured ring","rows":[[131,"Sector 53-54",2024]]},{"id":"RM-18","lang":"en","text":"Hair band","rows":[[61,"Moulsari Avenue",2021]]},{"id":"RM-19","lang":"en","text":"Hair clip","rows":[[3,"Phase 3",2019]]},{"id":"RM-20","lang":"en","text":"Hat","rows":[[113,"Phase 1",2022]]},{"id":"RM-21","lang":"en","text":"Helmet","rows":[[14,"Sikanderpur",2019],[16,"Sikanderpur",2019],[20,"Sector 55-56",2019],[54,"Cyber City",2021],[95,"Sector 55-56",2022],[108,"Belvedere Towers",2022]]},{"id":"RM-22","lang":"en","text":"Jacket","rows":[[119,"Phase 2",2022]]},{"id":"RM-23","lang":"en","text":"Jute bag","rows":[[2,"Phase 3",2019],[34,"Sector 53-54",2019],[126,"Sector 42-43",2023]]},{"id":"RM-24","lang":"en","text":"Kindle","rows":[[130,"Sector 53-54",2023]]},{"id":"RM-25","lang":"en","text":"Laptop charger","rows":[[25,"Sector 54 Chowk",2019]]},{"id":"RM-26","lang":"en","text":"Led light","rows":[[64,"Phase 3",2021]]},{"id":"RM-27","lang":"en","text":"Lunch box","rows":[[6,"Belvedere Towers",2019],[12,"Phase 3",2019],[22,"Sikanderpur",2019],[23,"Phase 3",2019],[29,"Belvedere Towers",2019],[30,"Sector 54 Chowk",2019],[37,"Sector 54 Chowk",2020],[38,"Sector 42-43",2020],[39,"Sector 42-43",2020],[74,"Phase 3",2022],[85,"Belvedere Towers",2022],[86,"Phase 3",2022],[98,"Cyber City",2022],[100,"Sector 42-43",2022],[102,"Sector 42-43",2022],[106,"Sector 42-43",2022],[110,"Belvedere Towers",2022],[132,"Sector 42-43",2024]]},{"id":"RM-28","lang":"en","text":"Membership card","rows":[[70,"Belvedere Towers",2022]]},{"id":"RM-29","lang":"en","text":"Men’s wallet","rows":[[134,"Phase 1",2024]]},{"id":"RM-30","lang":"en","text":"Mixed belongings","rows":[[121,"Phase 2",2023],[136,"Sector 55-56",2024]]},{"id":"RM-31","lang":"en","text":"Mobile charger","rows":[[66,"Sector 55-56",2022],[127,"Sector 42-43",2023]]},{"id":"RM-32","lang":"en","text":"Mobile phone","rows":[[77,"Moulsari Avenue",2022],[123,"Phase 3",2023]]},{"id":"RM-33","lang":"en","text":"Muffler","rows":[[35,"Sikanderpur",2019]]},{"id":"RM-34","lang":"en","text":"Neckband","rows":[[101,"Phase 2",2022]]},{"id":"RM-35","lang":"en","text":"Necklace","rows":[[138,"Sikanderpur",2025]]},{"id":"RM-36","lang":"en","text":"Pen","rows":[[109,"Belvedere Towers",2022]]},{"id":"RM-37","lang":"en","text":"Pendant","rows":[[47,"Sikanderpur",2021]]},{"id":"RM-38","lang":"en","text":"Perfume bottle","rows":[[43,"Belvedere Towers",2020],[111,"Cyber City",2022]]},{"id":"RM-39","lang":"en","text":"Plastic box","rows":[[45,"Sector 53-54",2020]]},{"id":"RM-40","lang":"en","text":"Power cable","rows":[[32,"Sector 54 Chowk",2019]]},{"id":"RM-41","lang":"en","text":"Ring","rows":[[139,"Phase 2",2025]]},{"id":"RM-42","lang":"en","text":"Sandals","rows":[[63,"Sector 54 Chowk",2021],[76,"Sector 53-54",2022]]},{"id":"RM-43","lang":"en","text":"Screwdriver set","rows":[[44,"Phase 2",2020]]},{"id":"RM-44","lang":"en","text":"Small bag","rows":[[65,"Sector 55-56",2022]]},{"id":"RM-45","lang":"en","text":"Spectacles","rows":[[4,"Moulsari Avenue",2019],[60,"Phase 1",2021],[81,"Sector 42-43",2022],[120,"Sector 54 Chowk",2022]]},{"id":"RM-46","lang":"en","text":"Sportswear bag","rows":[[33,"Sector 54 Chowk",2019]]},{"id":"RM-47","lang":"en","text":"Sunglass case","rows":[[71,"Sector 53-54",2022]]},{"id":"RM-48","lang":"en","text":"Sunglasses","rows":[[51,"Sector 42-43",2021],[84,"Sector 42-43",2022]]},{"id":"RM-49","lang":"en","text":"Umbrella","rows":[[8,"Moulsari Avenue",2019],[13,"Phase 3",2019],[17,"Moulsari Avenue",2019],[52,"Sector 42-43",2021],[53,"Sector 53-54",2021],[92,"Sector 42-43",2022],[93,"Sector 42-43",2022],[96,"Phase 2",2022],[103,"Sector 54 Chowk",2022],[117,"Sector 53-54",2022],[118,"Sector 53-54",2022]]},{"id":"RM-50","lang":"en","text":"Wallet","rows":[[68,"Sector 54 Chowk",2022],[73,"Sector 42-43",2022]]},{"id":"RM-51","lang":"en","text":"Wallet box","rows":[[114,"Belvedere Towers",2022]]},{"id":"RM-52","lang":"en","text":"Watch","rows":[[1,"Phase 2",2019],[7,"Sector 54 Chowk",2019],[21,"Sikanderpur",2019],[41,"Phase 1",2020],[48,"Sector 55-56",2021],[56,"Sector 55-56",2021],[58,"Sector 53-54",2021],[80,"Sector 55-56",2022],[140,"Phase 2",2025]]},{"id":"RM-53","lang":"en","text":"Water bottle","rows":[[5,"Cyber City",2019],[9,"Belvedere Towers",2019],[18,"Sikanderpur",2019],[19,"Cyber City",2019],[42,"Sector 53-54",2020],[50,"Moulsari Avenue",2021],[87,"Sector 42-43",2022],[88,"Phase 3",2022],[89,"Cyber City",2022],[97,"Cyber City",2022],[104,"Sector 42-43",2022],[105,"Cyber City",2022],[112,"Cyber City",2022]]},{"id":"RM-54","lang":"en","text":"Wi-Fi device","rows":[[40,"Cyber City",2020]]},{"id":"RM-55","lang":"en","text":"Women’s wallet","rows":[[137,"Belvedere Towers",2024]]}],"rows":[{"id":"R01","lang":"mr","text":"माझा जेवणाचा डबा गाडीत राहिला आहे.","target":"RM-27","semantic":[["RM-27",0.37435],["RM-02",0.34733],["RM-09",0.15256],["RM-39",0.13596],["RM-51",0.13466]],"keyword":[]},{"id":"R02","lang":"mr","text":"पावसात वापरायची माझी छत्री कुणाला मिळाली का?","target":"RM-49","semantic":[["RM-49",0.14723],["RM-36",0.135],["RM-20",0.12011],["RM-52",0.11133],["RM-37",0.10286]],"keyword":[]},{"id":"R03","lang":"mr","text":"वेळ पाहण्यासाठी मनगटावर घालायची वस्तू मी हरवली.","target":"RM-52","semantic":[["RM-52",0.23479],["RM-20",0.1019],["RM-09",0.09073],["RM-14",0.08475],["RM-07",0.0839]],"keyword":[]},{"id":"R04","lang":"mr","text":"माझ्या दुचाकीवर बसताना डोक्यावर घालायचं हेल्मेट विसरलो.","target":"RM-21","semantic":[["RM-21",0.38911],["RM-20",0.1648],["RM-09",0.1141],["RM-52",0.09896],["RM-33",0.08452]],"keyword":[]},{"id":"R05","lang":"mr","text":"माझा वाचायचा चष्मा बाकावरच राहिला.","target":"RM-45","semantic":[["RM-52",0.26043],["RM-09",0.17913],["RM-48",0.13102],["RM-26",0.12233],["RM-45",0.1222]],"keyword":[]},{"id":"R06","lang":"mr","text":"पाणी पिण्याची बाटली सापडली का?","target":"RM-53","semantic":[["RM-53",0.57765],["RM-38",0.22246],["RM-39",0.17804],["RM-52",0.14586],["RM-02",0.13614]],"keyword":[]},{"id":"R07","lang":"hi","text":"मोबाइल की बैटरी भरने वाला चार्जर खो गया।","target":"RM-31","semantic":[["RM-31",0.56862],["RM-32",0.406],["RM-12",0.28115],["RM-25",0.2659],["RM-15",0.13536]],"keyword":[]},{"id":"R08","lang":"hi","text":"मेरे कान की बालियाँ कहीं गिर गई हैं।","target":"RM-14","semantic":[["RM-10",0.25422],["RM-11",0.23268],["RM-14",0.23076],["RM-18",0.21929],["RM-19",0.19995]],"keyword":[]},{"id":"R09","lang":"hi","text":"मैं जूट का थैला सीट पर छोड़ आया।","target":"RM-23","semantic":[["RM-23",0.3398],["RM-22",0.22134],["RM-01",0.20086],["RM-02",0.18663],["RM-44",0.162]],"keyword":[]},{"id":"R10","lang":"hi","text":"कंप्यूटर पर तीर चलाने वाला माउस रह गया।","target":"RM-07","semantic":[["RM-07",0.65575],["RM-25",0.23423],["RM-43",0.16986],["RM-52",0.16167],["RM-54",0.12797]],"keyword":[]},{"id":"R11","lang":"ta","text":"நான் தினமும் எழுதும் நாட்குறிப்பைத் தொலைத்துவிட்டேன்.","target":"RM-09","semantic":[["RM-09",0.5147],["RM-24",0.20737],["RM-36",0.17227],["RM-52",0.12608],["RM-28",0.06491]],"keyword":[]},{"id":"R12","lang":"ta","text":"என் கழுத்தில் அணிந்திருந்த சங்கிலி காணவில்லை.","target":"RM-35","semantic":[["RM-35",0.27676],["RM-34",0.22783],["RM-14",0.16921],["RM-19",0.14152],["RM-18",0.12667]],"keyword":[]},{"id":"R13","lang":"bn","text":"আমার সুগন্ধির শিশিটা ট্রেনে ফেলে এসেছি।","target":"RM-38","semantic":[["RM-38",0.26221],["RM-09",0.10977],["RM-11",0.08865],["RM-44",0.08286],["RM-30",0.08175]],"keyword":[]},{"id":"R14","lang":"bn","text":"আমার রোদচশমার খাপটা খুঁজে পাচ্ছি না।","target":"RM-47","semantic":[["RM-48",0.23893],["RM-42",0.12266],["RM-26",0.1188],["RM-52",0.11773],["RM-30",0.11771]],"keyword":[]},{"id":"R15","lang":"gu","text":"મારું લેપટોપ ચાર્જર સ્ટેશન પર રહી ગયું છે.","target":"RM-25","semantic":[["RM-25",0.63573],["RM-31",0.31735],["RM-40",0.27569],["RM-12",0.23909],["RM-15",0.23287]],"keyword":[]},{"id":"R16","lang":"te","text":"నేను చలికి వేసుకునే జాకెట్ రైల్లో మర్చిపోయాను.","target":"RM-22","semantic":[["RM-22",0.31835],["RM-23",0.17768],["RM-01",0.15293],["RM-09",0.13979],["RM-06",0.09517]],"keyword":[]}]};
+function tokens(text) {
+  return text.normalize('NFC').toLowerCase().replace(/[\u200C\u200D]/gu, '')
+    .match(/[\p{L}\p{M}\p{N}]+/gu) ?? [];
+}
+
+function recordText(item) {
+  return item.title && item.feature ? `${item.title}. ${item.feature}. ${item.text}` : item.text;
+}
+
+function keywords(query, items, rich = true) {
+  const terms = [...new Set(tokens(query))];
+  if (!terms.length || !items.length) return [];
+
+  const documents = items.map(item => {
+    const words = tokens(rich ? recordText(item) : item.text);
+    const counts = new Map();
+    for (const word of words) counts.set(word, (counts.get(word) ?? 0) + 1);
+    return { item, counts, length: words.length };
+  });
+
+  const averageLength = documents.reduce((sum, doc) => sum + doc.length, 0) / documents.length || 1;
+  const weights = terms.map(term => {
+    const frequency = documents.filter(doc => doc.counts.has(term)).length;
+    return Math.log1p((documents.length - frequency + 0.5) / (frequency + 0.5));
+  });
+  const k = 1.2;
+  const b = 0.75;
+
+  return documents.map(({ item, counts, length }) => {
+    const normalization = k * (1 - b + b * length / averageLength);
+    const score = terms.reduce((sum, term, index) => {
+      const count = counts.get(term) ?? 0;
+      return sum + weights[index] * count * (k + 1) / (count + normalization);
+    }, 0);
+    return { item, score };
+  }).filter(result => result.score > 0).sort((a, b) => b.score - a.score);
+}
+
+
+'use strict';
+const find = id => document.getElementById(id);
+const sample=find('sample'), phrase=find('phrase'), swap=find('swap'), go=find('go'), browse=find('browse');
+const labels={mr:'Marathi',hi:'Hindi',ta:'Tamil',bn:'Bengali',gu:'Gujarati',te:'Telugu'};
+// Marathi navigation labels for the human-operated directory only. Never used for retrieval.
+const mrNames=[
+ 'कपड्यांची पिशवी','डबा असलेली पिशवी','बँकेची कार्डे','केबल','टोपी','कापड','संगणकाचा माऊस','बांधकामाची साधने','रोजनिशी','इअर पॉड्स',
+ 'इअरबड','इअरबड चार्जिंग केस','इअरफोन','कानातले','विजेचा प्लग','गॉगल','सोनेरी रंगाची अंगठी','हेअर बँड','केसांची क्लिप','हॅट',
+ 'हेल्मेट','जॅकेट','ज्यूटची पिशवी','किंडल','लॅपटॉप चार्जर','एलईडी दिवा','जेवणाचा डबा','सभासद कार्ड','पुरुषांचे पाकीट','विविध वस्तू',
+ 'मोबाइल चार्जर','मोबाइल फोन','मफलर','नेकबँड','हार','पेन','लॉकेट','अत्तराची बाटली','प्लास्टिकचा डबा','वीज केबल',
+ 'अंगठी','चप्पल','स्क्रूड्रायव्हर संच','छोटी पिशवी','चष्मा','खेळाच्या कपड्यांची पिशवी','गॉगलचे कव्हर','उन्हाचा चष्मा','छत्री','पाकीट',
+ 'पाकिटाचा बॉक्स','घड्याळ','पाण्याची बाटली','वायफाय उपकरण','महिलांचे पाकीट'
+];
+function directChoice(){
+  const choice=find('directory');
+  if(!choice.value) return;
+  generation++;
+  controls();
+  const item=groups.find(g=>g.id===choice.value);
+  find('title').textContent='Selected by hand';
+  render([{item}],'Manual directory · '+mrNames[Number(item.id.slice(3))-1]+' · No search score.');
+}
+const archiveData=window.nishaanArchive;
+let groups=[], rows=[], selected, live=false, mode='semantic', generation=0;
+const elem=(tag,content,cls)=>{
+  const el=document.createElement(tag);
+  if(cls) el.className=cls;
+  if(content) el.textContent=content;
+  return el;
+};
+function render(results,caption){
+  find('summary').textContent=caption;
+  const cards=results.map(({item},index)=>{
+    const records=new Map();
+    for(const [row,station,year] of item.rows){
+      const key=station+'|'+year;
+      if(!records.has(key)) records.set(key,[]);
+      records.get(key).push(row);
+    }
+    const count=item.rows.length, stations=new Set(item.rows.map(r=>r[1])).size;
+    const card=elem('details','','archive-record');
+    const summary=elem('summary');
+    summary.append(elem('strong',item.text),elem('small',count+(count===1?' entry':' entries')+' · '+stations+(stations===1?' station':' stations')));
+    card.append(summary);
+    for(const [key,refs] of [...records].sort(([a],[b])=>a.localeCompare(b))){
+      const [station,year]=key.split('|');
+      const line=elem('div','','source-line');
+      line.append(elem('b',station),elem('span',year),elem('span',refs.map(r=>'#'+r).join(', ')));
+      card.append(line);
+    }
+    card.open=index===0 && results.length<=5;
+    return card;
+  });
+  if(!cards.length) cards.push(elem('p','No matching item type. Try a different description or browse the archive.','detail-alert'));
+  find('matches').replaceChildren(...cards);
+}
+function controls(){
+  phrase.readOnly=Boolean(selected);
+  find('type-own').hidden=!selected;
+  go.disabled=false;
+  swap.hidden=!selected&&!live;
+  swap.disabled=false;
+  swap.textContent=mode==='semantic'?'Try keyword':'Try Param 2';
+  go.textContent=mode==='semantic'?(selected?'Replay Param 2':'Search Param 2'):'Search keywords';
+  find('status').textContent=mode==='keyword'?'Local keyword search':selected?'Recorded Param 2':'Live Param 2';
+  find('help').textContent=selected?'Choose a saved example or try your own description.':live?'Fictional text only. Live Param 2 receives your query.':'New text uses local keywords. Try “lunch box” or “umbrella”. Live Param 2 requires the configured server.';
+}
+async function search(){
+  const query=phrase.value.trim();
+  if(!query){controls();phrase.focus();return;}
+  find('directory').value='';
+  const serial=++generation;
+  go.disabled=swap.disabled=true;
+  find('matches').replaceChildren();
+  find('summary').textContent='Searching…';
+  find('title').textContent='Likely item types';
+  try{
+    let results;
+    if(selected){
+      results=selected[mode].map(([id,score])=>({item:groups.find(g=>g.id===id),score}));
+    }else if(archiveData) {
+      results=keywords(query,groups).slice(0,5);
+    }else{
+      throw Error('Offline mode');
+    }
+    if(serial!==generation)return;
+    const method=mode==='keyword'?'BM25':selected?'Recorded Param 2':'Live Param 2';
+    let note=method+' · '+results.length+' of 55 types shown.';
+    if(selected){
+      const rank=results.findIndex(r=>r.item.id===selected.target);
+      note+=' Intended type “'+groups.find(g=>g.id===selected.target).text+'” '+(rank<0?'outside the first five.':'at rank '+(rank+1)+'.');
+    }
+    render(results,note);
+  }catch{
+    if(serial===generation) render([],'Could not complete the search. Try the saved reports.');
+  }finally{if(serial===generation)controls();}
+}
+function selectReport(){
+  find('directory').value='';
+  selected=rows.find(r=>r.id===sample.value);
+  mode=selected||live?'semantic':'keyword';
+  phrase.value=selected?.text||'';
+  phrase.lang=selected?.lang||'';
+  controls();
+  if(selected) search();else{
+    generation++;find('matches').replaceChildren();find('summary').textContent='Enter a new description to search all types.';phrase.focus();
+  }
+}
+async function setup(){
+  const data=archiveData;
+  groups=data.groups;rows=data.rows;live=Boolean(data.configured);
+  const directory=find('directory');
+  groups.forEach((g,i)=>directory.append(new Option(mrNames[i]+' · '+g.text,g.id)));
+  directory.onchange=directChoice;
+  directory.disabled=false;
+  sample.append(new Option('Custom description',''));
+  for(const row of rows) sample.append(new Option(row.id+' · '+labels[row.lang]+' · '+row.text,row.id));
+  const hits=method=>rows.filter(r=>r[method].slice(0,3).some(([id])=>id===r.target)).length;
+  find('score').textContent='Top three on '+rows.length+' reports · Param 2 '+hits('semantic')+' · BM25 '+hits('keyword')+'.';
+  sample.value=rows[0].id;
+  sample.disabled=browse.disabled=false;
+  sample.onchange=selectReport;
+  find('type-own').onclick=()=>{sample.value='';selectReport();};
+  find('archive-form').onsubmit=e=>{e.preventDefault();search();};
+  swap.onclick=()=>{mode=mode==='semantic'?'keyword':'semantic';controls();search();};
+  browse.onclick=()=>{find('directory').value='';generation++;controls();find('title').textContent='All item types';render(groups.map(item=>({item})),'Alphabetical order · Expand a type to inspect its original row numbers.');};
+  selectReport();
+}
+setup().catch(()=>{find('status').textContent='Archive unavailable';find('summary').textContent='Unable to load the historical records.';});
+</script></body></html>

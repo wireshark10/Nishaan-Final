@@ -1,0 +1,1980 @@
+{
+  "mode": "keyword",
+  "split": "test",
+  "system": {
+    "name": "BM25",
+    "k1": 1.2,
+    "b": 0.75,
+    "strategy": "rich-bm25-v2"
+  },
+  "completedAt": "2026-12-17T08:32:17.121Z",
+  "corpusHash": "414efddb5e81db759f8e943bc7d708e3db77aa3b734b10de5cb0b173b571dae6",
+  "queriesHash": "3718635a2d286acda5ca654cc064e21bd9badafe74c7d918d5bd9953e8e8d1fb",
+  "cutoff": 10.89953,
+  "metrics": {
+    "unique": {
+      "all unique targets": {
+        "n": 36,
+        "top1": 10,
+        "top3": 17,
+        "top5": 19,
+        "mrr": 0.39351
+      },
+      "cross-language": {
+        "n": 24,
+        "top1": 2,
+        "top3": 5,
+        "top5": 7,
+        "mrr": 0.18749
+      },
+      "same-language": {
+        "n": 12,
+        "top1": 8,
+        "top3": 12,
+        "top5": 12,
+        "mrr": 0.80556
+      },
+      "hi": {
+        "n": 12,
+        "top1": 3,
+        "top3": 4,
+        "top5": 4,
+        "mrr": 0.30243
+      },
+      "mr": {
+        "n": 12,
+        "top1": 1,
+        "top3": 4,
+        "top5": 4,
+        "mrr": 0.2295
+      },
+      "en": {
+        "n": 12,
+        "top1": 6,
+        "top3": 9,
+        "top5": 11,
+        "mrr": 0.64861
+      }
+    },
+    "ambiguous": {
+      "n": 6,
+      "twoOrMoreExpectedInTop3": 2
+    },
+    "absent": {
+      "n": 6,
+      "returnedAny": 6
+    },
+    "warning": {
+      "flaggedAbsent": 2,
+      "unflaggedAbsent": 4,
+      "flaggedPresent": 13,
+      "correctTop3WithoutWarning": 12
+    }
+  },
+  "rows": [
+    {
+      "id": "Q07",
+      "text": "The zip on my schoolbag's outer pouch has a strip of orange material that I use to open it.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-004"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 5,
+      "top5": [
+        {
+          "id": "NS-024",
+          "title": "Black folding umbrella",
+          "score": 12.98945
+        },
+        {
+          "id": "NS-009",
+          "title": "Grey suitcase",
+          "score": 10.13496
+        },
+        {
+          "id": "NS-042",
+          "title": "Silver bottle",
+          "score": 8.95734
+        },
+        {
+          "id": "NS-003",
+          "title": "Navy backpack",
+          "score": 8.47384
+        },
+        {
+          "id": "NS-004",
+          "title": "Navy backpack",
+          "score": 6.82507
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q08",
+      "text": "We left a little grey roller case behind. Its upper grip is padded with a piece of scarlet fabric.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-007"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 20,
+      "top5": [
+        {
+          "id": "NS-021",
+          "title": "Black folding umbrella",
+          "score": 10.48885
+        },
+        {
+          "id": "NS-033",
+          "title": "Black headphones",
+          "score": 9.28404
+        },
+        {
+          "id": "NS-015",
+          "title": "Steel lunchbox",
+          "score": 7.69947
+        },
+        {
+          "id": "NS-006",
+          "title": "Blue backpack",
+          "score": 7.13939
+        },
+        {
+          "id": "NS-012",
+          "title": "Charcoal suitcase",
+          "score": 6.85829
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q09",
+      "text": "There's a blue yarn pompom on the side grip of my grey hard case, and the release button on the pull-out grip is stuck.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-010"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 5,
+      "top5": [
+        {
+          "id": "NS-018",
+          "title": "Steel lunchbox",
+          "score": 12.24003
+        },
+        {
+          "id": "NS-009",
+          "title": "Grey suitcase",
+          "score": 10.99671
+        },
+        {
+          "id": "NS-045",
+          "title": "Beige handbag",
+          "score": 10.66313
+        },
+        {
+          "id": "NS-021",
+          "title": "Black folding umbrella",
+          "score": 10.11619
+        },
+        {
+          "id": "NS-010",
+          "title": "Grey suitcase",
+          "score": 8.14008
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q10",
+      "text": "Mine is the round metal food tin with a hand-painted little blue fish on top.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-013"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 3,
+      "top5": [
+        {
+          "id": "NS-018",
+          "title": "Steel lunchbox",
+          "score": 17.6334
+        },
+        {
+          "id": "NS-039",
+          "title": "Silver bottle",
+          "score": 10.80417
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 10.01745
+        },
+        {
+          "id": "NS-045",
+          "title": "Beige handbag",
+          "score": 8.61044
+        },
+        {
+          "id": "NS-021",
+          "title": "Black folding umbrella",
+          "score": 7.83436
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q11",
+      "text": "I sewed a green square over a hole in the side sleeve that holds my drink. That's on my dark blue schoolbag.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-002"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 11.28957
+        },
+        {
+          "id": "NS-045",
+          "title": "Beige handbag",
+          "score": 8.85181
+        },
+        {
+          "id": "NS-024",
+          "title": "Black folding umbrella",
+          "score": 7.99996
+        },
+        {
+          "id": "NS-006",
+          "title": "Blue backpack",
+          "score": 7.19753
+        },
+        {
+          "id": "NS-010",
+          "title": "Grey suitcase",
+          "score": 6.10635
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q12",
+      "text": "Look for a green strip tied around the right strap on my deep blue rucksack. Both zip tabs should be intact.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-005"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-005",
+          "title": "Navy backpack",
+          "score": 9.90421
+        },
+        {
+          "id": "NS-045",
+          "title": "Beige handbag",
+          "score": 7.60841
+        },
+        {
+          "id": "NS-003",
+          "title": "Navy backpack",
+          "score": 7.40699
+        },
+        {
+          "id": "NS-048",
+          "title": "Beige handbag",
+          "score": 7.14344
+        },
+        {
+          "id": "NS-006",
+          "title": "Blue backpack",
+          "score": 6.89125
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q13",
+      "text": "I put a circular metallic decal with a star you can feel between the latches on my grey spinner.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-011"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 2,
+      "top5": [
+        {
+          "id": "NS-021",
+          "title": "Black folding umbrella",
+          "score": 6.94262
+        },
+        {
+          "id": "NS-011",
+          "title": "Grey suitcase",
+          "score": 6.48567
+        },
+        {
+          "id": "NS-009",
+          "title": "Grey suitcase",
+          "score": 6.12929
+        },
+        {
+          "id": "NS-006",
+          "title": "Blue backpack",
+          "score": 5.65654
+        },
+        {
+          "id": "NS-024",
+          "title": "Black folding umbrella",
+          "score": 5.31284
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q14",
+      "text": "My round metal lunch tin has a little bowl at the top with a bit sticking up like a tooth. The outer lid is dented too.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-014"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 2,
+      "top5": [
+        {
+          "id": "NS-018",
+          "title": "Steel lunchbox",
+          "score": 12
+        },
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 9.8191
+        },
+        {
+          "id": "NS-030",
+          "title": "Tan wallet",
+          "score": 9.17833
+        },
+        {
+          "id": "NS-039",
+          "title": "Silver bottle",
+          "score": 8.50429
+        },
+        {
+          "id": "NS-015",
+          "title": "Steel lunchbox",
+          "score": 8.49092
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q15",
+      "text": "The navy rucksack jingles when moved. There is a brass chime on its front pocket, and the left strap is fraying at the seam.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-003"
+      ],
+      "split": "test",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-003",
+          "title": "Navy backpack",
+          "score": 20.39424
+        },
+        {
+          "id": "NS-048",
+          "title": "Beige handbag",
+          "score": 9.47885
+        },
+        {
+          "id": "NS-045",
+          "title": "Beige handbag",
+          "score": 9.01751
+        },
+        {
+          "id": "NS-030",
+          "title": "Tan wallet",
+          "score": 8.83491
+        },
+        {
+          "id": "NS-021",
+          "title": "Black folding umbrella",
+          "score": 8.5796
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q16",
+      "text": "My bright blue bag has a piece of grey footwear lace where you pull the big compartment open. There's a strip that catches the light near the bottom.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-006"
+      ],
+      "split": "test",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-006",
+          "title": "Blue backpack",
+          "score": 14.47722
+        },
+        {
+          "id": "NS-018",
+          "title": "Steel lunchbox",
+          "score": 12.74409
+        },
+        {
+          "id": "NS-024",
+          "title": "Black folding umbrella",
+          "score": 10.60619
+        },
+        {
+          "id": "NS-009",
+          "title": "Grey suitcase",
+          "score": 8.69916
+        },
+        {
+          "id": "NS-012",
+          "title": "Charcoal suitcase",
+          "score": 8.15139
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q17",
+      "text": "The little grey case has a hollow like a sliver of moon on one corner and some black string on the extending grip.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-009"
+      ],
+      "split": "test",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-009",
+          "title": "Grey suitcase",
+          "score": 16.8146
+        },
+        {
+          "id": "NS-012",
+          "title": "Charcoal suitcase",
+          "score": 9.27601
+        },
+        {
+          "id": "NS-021",
+          "title": "Black folding umbrella",
+          "score": 8.82285
+        },
+        {
+          "id": "NS-042",
+          "title": "Silver bottle",
+          "score": 8.48087
+        },
+        {
+          "id": "NS-024",
+          "title": "Black folding umbrella",
+          "score": 8.40757
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q18",
+      "text": "My dark grey roller bag has an elongated oval scorch near the base. I stuck transparent tape over it.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-012"
+      ],
+      "split": "test",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-012",
+          "title": "Charcoal suitcase",
+          "score": 10.59959
+        },
+        {
+          "id": "NS-006",
+          "title": "Blue backpack",
+          "score": 10.4395
+        },
+        {
+          "id": "NS-009",
+          "title": "Grey suitcase",
+          "score": 8.76395
+        },
+        {
+          "id": "NS-003",
+          "title": "Navy backpack",
+          "score": 7.49301
+        },
+        {
+          "id": "NS-039",
+          "title": "Silver bottle",
+          "score": 6.39527
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q19",
+      "text": "मेरे गोल टिफिन में दो डिब्बे हैं। ऊपर जामुनी रंग की तीन बिंदियाँ हैं और नीचे वाले डिब्बे का किनारा मुड़ गया था।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-016"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 15,
+      "top5": [
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 23.79489
+        },
+        {
+          "id": "NS-032",
+          "title": "Black headphones",
+          "score": 10.33293
+        },
+        {
+          "id": "NS-044",
+          "title": "Beige handbag",
+          "score": 10.33141
+        },
+        {
+          "id": "NS-026",
+          "title": "Brown wallet",
+          "score": 9.94225
+        },
+        {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "score": 9.92585
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q20",
+      "text": "मेरी छोटी काली छतरी के हत्थे से पीले धागे का फंदा लटका है। मैं हाथ उसी फंदे में डालकर छतरी पकड़ता हूँ।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-019"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-023",
+          "title": "Black folding umbrella",
+          "score": 19.07226
+        },
+        {
+          "id": "NS-008",
+          "title": "Grey suitcase",
+          "score": 12.41094
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 9.57329
+        },
+        {
+          "id": "NS-035",
+          "title": "Black headphones",
+          "score": 9.53887
+        },
+        {
+          "id": "NS-044",
+          "title": "Beige handbag",
+          "score": 8.68601
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q21",
+      "text": "भूरे पर्स का बायाँ कोना उधड़ गया था। वहाँ मैंने मोटे सफेद धागे से टाँके लगाए थे।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-025"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-035",
+          "title": "Black headphones",
+          "score": 8.29597
+        },
+        {
+          "id": "NS-029",
+          "title": "Brown wallet",
+          "score": 7.99469
+        },
+        {
+          "id": "NS-032",
+          "title": "Black headphones",
+          "score": 7.78055
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 7.53068
+        },
+        {
+          "id": "NS-026",
+          "title": "Brown wallet",
+          "score": 4.20066
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q22",
+      "text": "मेरे भूरे बटुए का अंदर का कपड़ा हरा है। छुट्टे रखने वाली जेब चेन से बंद होती है और चेन में एक काला छल्ला लगा है।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-028"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 16,
+      "top5": [
+        {
+          "id": "NS-023",
+          "title": "Black folding umbrella",
+          "score": 13.48792
+        },
+        {
+          "id": "NS-044",
+          "title": "Beige handbag",
+          "score": 12.95066
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 10.68591
+        },
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 10.24634
+        },
+        {
+          "id": "NS-029",
+          "title": "Brown wallet",
+          "score": 9.29406
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q23",
+      "text": "खाने वाले डिब्बे की सबसे निचली तह में चम्मच अटकाने की जगह है। कुल तीन तहें हैं और सबसे ऊपर जामुनी रंग के तीन निशान हैं।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-017"
+      ],
+      "split": "test",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 23.65065
+        },
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 14.64612
+        },
+        {
+          "id": "NS-041",
+          "title": "Silver bottle",
+          "score": 11.99628
+        },
+        {
+          "id": "NS-026",
+          "title": "Brown wallet",
+          "score": 10.8701
+        },
+        {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "score": 10.34375
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q24",
+      "text": "मेरी काली छतरी की एक कमानी टूट गई थी। उस जोड़ पर धातु का तार घुमाया था और सफेद सूत भी बाँधा था।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-020"
+      ],
+      "split": "test",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 24.27443
+        },
+        {
+          "id": "NS-044",
+          "title": "Beige handbag",
+          "score": 11.47946
+        },
+        {
+          "id": "NS-035",
+          "title": "Black headphones",
+          "score": 10.71918
+        },
+        {
+          "id": "NS-023",
+          "title": "Black folding umbrella",
+          "score": 10.58052
+        },
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 8.27163
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q25",
+      "text": "मेरी मोड़ने वाली काली छतरी पर नीला तारा है। उसे बंद रखने वाली पट्टी दबाने से चिपक जाती है। खींचने पर झर्र की आवाज़ आती है।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-023"
+      ],
+      "split": "test",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-023",
+          "title": "Black folding umbrella",
+          "score": 19.87619
+        },
+        {
+          "id": "NS-032",
+          "title": "Black headphones",
+          "score": 11.48268
+        },
+        {
+          "id": "NS-005",
+          "title": "Navy backpack",
+          "score": 9.1881
+        },
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 9.17781
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 8.09656
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q26",
+      "text": "बटुए पर नीचे दाहिनी तरफ पानी की एक बूँद के आकार का दाग है। सिक्के रखने की जगह अंदर की तरफ है।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-026"
+      ],
+      "split": "test",
+      "cross": false,
+      "rank": 2,
+      "top5": [
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 12.9298
+        },
+        {
+          "id": "NS-026",
+          "title": "Brown wallet",
+          "score": 11.36434
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 9.73303
+        },
+        {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "score": 9.18916
+        },
+        {
+          "id": "NS-023",
+          "title": "Black folding umbrella",
+          "score": 8.92984
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q27",
+      "text": "मेरे स्टील के खाने वाले डब्बे की पकड़ पर नीले रंग की रबड़ की नली चढ़ी है। अंदर बस एक ही खाना है।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-018"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-041",
+          "title": "Silver bottle",
+          "score": 13.66866
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 13.47321
+        },
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 13.38016
+        },
+        {
+          "id": "NS-005",
+          "title": "Navy backpack",
+          "score": 12.21214
+        },
+        {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "score": 9.90799
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q28",
+      "text": "काली छतरी के हैंडल के नीचे छोटा नीला तारा है। इसे समेटकर रखने वाली पट्टी बटन दबाने से बंद होती है।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-021"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-023",
+          "title": "Black folding umbrella",
+          "score": 23.72036
+        },
+        {
+          "id": "NS-032",
+          "title": "Black headphones",
+          "score": 10.24601
+        },
+        {
+          "id": "NS-008",
+          "title": "Grey suitcase",
+          "score": 6.37335
+        },
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 6.30265
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 6.0489
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q29",
+      "text": "छोटी काली छतरी के अंदर चाँदी जैसी चमकीली पट्टी चिपकी है। ऊपर से कपड़े के निचले किनारे तक जाती है।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-024"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-023",
+          "title": "Black folding umbrella",
+          "score": 13.87054
+        },
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 11.02584
+        },
+        {
+          "id": "NS-032",
+          "title": "Black headphones",
+          "score": 10.79511
+        },
+        {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "score": 8.94615
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 7.12524
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q30",
+      "text": "भूरे पर्स के अंदर हरे रंग का कपड़ा है। खुले पैसे की जेब टिक की आवाज़ करने वाले गोल बटन से बंद होती है।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-027"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 13.48655
+        },
+        {
+          "id": "NS-044",
+          "title": "Beige handbag",
+          "score": 13.43103
+        },
+        {
+          "id": "NS-026",
+          "title": "Brown wallet",
+          "score": 11.62314
+        },
+        {
+          "id": "NS-035",
+          "title": "Black headphones",
+          "score": 11.04983
+        },
+        {
+          "id": "NS-029",
+          "title": "Brown wallet",
+          "score": 10.32883
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q31",
+      "text": "माझ्या काळ्या हेडफोनच्या डाव्या बाजूला बाहेरून चंद्रकोर रंगवलेली आहे. डोक्यावर टेकणारा मऊ भागही निघाला आहे.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-031"
+      ],
+      "split": "test",
+      "cross": false,
+      "rank": 3,
+      "top5": [
+        {
+          "id": "NS-025",
+          "title": "Brown wallet",
+          "score": 7.83358
+        },
+        {
+          "id": "NS-022",
+          "title": "Black folding umbrella",
+          "score": 4.89185
+        },
+        {
+          "id": "NS-031",
+          "title": "Black headphones",
+          "score": 4.69313
+        },
+        {
+          "id": "NS-037",
+          "title": "Silver bottle",
+          "score": 4.69313
+        },
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 1.60914
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q32",
+      "text": "माझ्या हेडफोनच्या कानाला लागणाऱ्या दोन्ही बाजूंवर चौकोनी नक्षीचे कापड चढवले आहे.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-034"
+      ],
+      "split": "test",
+      "cross": false,
+      "rank": 3,
+      "top5": [
+        {
+          "id": "NS-043",
+          "title": "Beige handbag",
+          "score": 4.95703
+        },
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 1.60914
+        },
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 1.60914
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 1.59464
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 1.58041
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q33",
+      "text": "पोलादाच्या बाटलीच्या खालून पाहिलं तर काळ्या रंगाची बाणाची खूण दिसते. बाटली बोटात अडकवायला झाकणावर निळं रबरी वर्तुळ आहे.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-037"
+      ],
+      "split": "test",
+      "cross": false,
+      "rank": 2,
+      "top5": [
+        {
+          "id": "NS-040",
+          "title": "Silver bottle",
+          "score": 13.49341
+        },
+        {
+          "id": "NS-037",
+          "title": "Silver bottle",
+          "score": 11.15804
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 5.41224
+        },
+        {
+          "id": "NS-022",
+          "title": "Black folding umbrella",
+          "score": 4.89185
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 4.4928
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q34",
+      "text": "माझ्या फिकट बदामी पर्सच्या मुठीजवळ लाकडाचे चौकोनी मणी आहेत. आतल्या कापडावर निळे टिपके आहेत.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-043"
+      ],
+      "split": "test",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-043",
+          "title": "Beige handbag",
+          "score": 21.00526
+        },
+        {
+          "id": "NS-046",
+          "title": "Beige handbag",
+          "score": 6.81124
+        },
+        {
+          "id": "NS-004",
+          "title": "Navy backpack",
+          "score": 3.72796
+        },
+        {
+          "id": "NS-022",
+          "title": "Black folding umbrella",
+          "score": 3.72796
+        },
+        {
+          "id": "NS-025",
+          "title": "Brown wallet",
+          "score": 3.67958
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q35",
+      "text": "हेडफोनची वरची कमान मध्यभागी तुटली होती. तिथे दोन पांढरे पट्टे असलेली जांभळी कापडी पट्टी गुंडाळली आहे.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-032"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 6,
+      "top5": [
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 5.49018
+        },
+        {
+          "id": "NS-046",
+          "title": "Beige handbag",
+          "score": 5.23607
+        },
+        {
+          "id": "NS-001",
+          "title": "Navy backpack",
+          "score": 4.99807
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 4.8623
+        },
+        {
+          "id": "NS-016",
+          "title": "Steel lunchbox",
+          "score": 4.34563
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q36",
+      "text": "काळ्या हेडफोनच्या डावीकडच्या घडीच्या सांध्यावर उठून दिसणारी हिरवी त्रिकोणी खूण आहे. त्यासोबत पांढरी तार आहे.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-035"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 6,
+      "top5": [
+        {
+          "id": "NS-022",
+          "title": "Black folding umbrella",
+          "score": 11.80155
+        },
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 5.49018
+        },
+        {
+          "id": "NS-040",
+          "title": "Silver bottle",
+          "score": 5.29439
+        },
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 4.92152
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 2.77971
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q37",
+      "text": "माझ्या चंदेरी बाटलीच्या मानेवर एकाखाली एक दोन आडव्या रेघा पडल्या आहेत. झाकणाला लाल दोरी आहे.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-038"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 9,
+      "top5": [
+        {
+          "id": "NS-040",
+          "title": "Silver bottle",
+          "score": 13.49341
+        },
+        {
+          "id": "NS-022",
+          "title": "Black folding umbrella",
+          "score": 7.7138
+        },
+        {
+          "id": "NS-016",
+          "title": "Steel lunchbox",
+          "score": 7.52736
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 6.78604
+        },
+        {
+          "id": "NS-037",
+          "title": "Silver bottle",
+          "score": 4.69313
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q38",
+      "text": "हातात धरायच्या बदामी पिशवीच्या पुढच्या खिशाला छोटी गोल धातूची घंटी आहे. आतलं अस्तर निळ्या आणि पांढऱ्या पट्ट्यांचं आहे.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-044"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": 7,
+      "top5": [
+        {
+          "id": "NS-043",
+          "title": "Beige handbag",
+          "score": 9.85029
+        },
+        {
+          "id": "NS-004",
+          "title": "Navy backpack",
+          "score": 8.11633
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 6.62873
+        },
+        {
+          "id": "NS-031",
+          "title": "Black headphones",
+          "score": 6.06947
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 6.0184
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q39",
+      "text": "फिकट तपकिरी पाकिटाच्या वरच्या कोपऱ्यात छिद्र आहे. त्या छिद्राच्या कडेवर पितळेची गोल कडी बसवली आहे.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-030"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 5.35804
+        },
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 4.92152
+        },
+        {
+          "id": "NS-025",
+          "title": "Brown wallet",
+          "score": 4.69313
+        },
+        {
+          "id": "NS-046",
+          "title": "Beige handbag",
+          "score": 4.65141
+        },
+        {
+          "id": "NS-043",
+          "title": "Beige handbag",
+          "score": 4.40352
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q40",
+      "text": "काळ्या हेडफोनच्या उजव्या कानाजवळच्या गादीवरच चौकडीचं कापड आहे. दुसऱ्या बाजूचं कापड साधं आहे.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-033"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 5.49018
+        },
+        {
+          "id": "NS-022",
+          "title": "Black folding umbrella",
+          "score": 4.89185
+        },
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 1.60914
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 1.59464
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 1.58041
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q41",
+      "text": "बाटलीच्या बुडाखाली काळा बाण रंगवला आहे. स्टीलच्या त्या बाटलीचं पूर्ण झाकण आकाशी रंगाचं आहे.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-039"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-037",
+          "title": "Silver bottle",
+          "score": 8.91185
+        },
+        {
+          "id": "NS-040",
+          "title": "Silver bottle",
+          "score": 6.58372
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 5.42328
+        },
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 1.60914
+        },
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 1.60914
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q42",
+      "text": "माझ्या बदामी हातपिशवीचं झाकण उघडलं की आत निळी चंद्रकोर भरतकामात दिसते. खांद्याचा पट्टा वेगळा करता येतो.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-045"
+      ],
+      "split": "test",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-001",
+          "title": "Navy backpack",
+          "score": 3.498
+        },
+        {
+          "id": "NS-046",
+          "title": "Beige handbag",
+          "score": 3.40562
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 3.26766
+        },
+        {
+          "id": "NS-043",
+          "title": "Beige handbag",
+          "score": 3.22413
+        },
+        {
+          "id": "NS-004",
+          "title": "Navy backpack",
+          "score": 3.18173
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q43",
+      "text": "Has anyone handed in a burgundy hard-shell suitcase with a white rabbit sticker and a missing side handle?",
+      "lang": "en",
+      "kind": "absent",
+      "expected": [],
+      "split": "test",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-009",
+          "title": "Grey suitcase",
+          "score": 16.43371
+        },
+        {
+          "id": "NS-012",
+          "title": "Charcoal suitcase",
+          "score": 13.35909
+        },
+        {
+          "id": "NS-021",
+          "title": "Black folding umbrella",
+          "score": 12.38094
+        },
+        {
+          "id": "NS-008",
+          "title": "Grey suitcase",
+          "score": 9.25643
+        },
+        {
+          "id": "NS-006",
+          "title": "Blue backpack",
+          "score": 7.98291
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q44",
+      "text": "I left a folding walking stick with a cork grip and a black rubber foot.",
+      "lang": "en",
+      "kind": "absent",
+      "expected": [],
+      "split": "test",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-021",
+          "title": "Black folding umbrella",
+          "score": 7.58497
+        },
+        {
+          "id": "NS-018",
+          "title": "Steel lunchbox",
+          "score": 5.99351
+        },
+        {
+          "id": "NS-027",
+          "title": "Brown wallet",
+          "score": 5.91632
+        },
+        {
+          "id": "NS-033",
+          "title": "Black headphones",
+          "score": 5.84764
+        },
+        {
+          "id": "NS-009",
+          "title": "Grey suitcase",
+          "score": 4.84559
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q45",
+      "text": "मेरे स्टील के टिफिन का ढक्कन चौकोर है और उस पर लाल रंग का हाथी बना है।",
+      "lang": "hi",
+      "kind": "absent",
+      "expected": [],
+      "split": "test",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 13.83085
+        },
+        {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "score": 12.54911
+        },
+        {
+          "id": "NS-041",
+          "title": "Silver bottle",
+          "score": 10.73924
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 10.51886
+        },
+        {
+          "id": "NS-008",
+          "title": "Grey suitcase",
+          "score": 9.79734
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q46",
+      "text": "मेरा धूप का चश्मा कड़े नीले डिब्बे में था। डिब्बे पर सफेद रंग की लहर बनी है।",
+      "lang": "hi",
+      "kind": "absent",
+      "expected": [],
+      "split": "test",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-044",
+          "title": "Beige handbag",
+          "score": 11.95896
+        },
+        {
+          "id": "NS-005",
+          "title": "Navy backpack",
+          "score": 10.76948
+        },
+        {
+          "id": "NS-035",
+          "title": "Black headphones",
+          "score": 10.31612
+        },
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 9.70074
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 8.82365
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q47",
+      "text": "माझी जांभळी पाण्याची बाटली हरवली. तिच्या तळाशी बांबूचं गोल आवरण आहे आणि झाकणाला दोन काळ्या कड्या आहेत.",
+      "lang": "mr",
+      "kind": "absent",
+      "expected": [],
+      "split": "test",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-022",
+          "title": "Black folding umbrella",
+          "score": 12.34777
+        },
+        {
+          "id": "NS-016",
+          "title": "Steel lunchbox",
+          "score": 9.28158
+        },
+        {
+          "id": "NS-040",
+          "title": "Silver bottle",
+          "score": 7.0486
+        },
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 6.76323
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 6.6639
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q48",
+      "text": "माझं हिरव्या कव्हरचं पुस्तक राहिलं. मध्ये नारिंगी रंगाची पानखूण होती.",
+      "lang": "mr",
+      "kind": "absent",
+      "expected": [],
+      "split": "test",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-001",
+          "title": "Navy backpack",
+          "score": 6.14588
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 3.83183
+        },
+        {
+          "id": "NS-043",
+          "title": "Beige handbag",
+          "score": 2.85954
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q49",
+      "text": "I remember three purple dots on the lid of my round steel lunchbox.",
+      "lang": "en",
+      "kind": "ambiguous",
+      "expected": [
+        "NS-016",
+        "NS-017"
+      ],
+      "split": "test",
+      "cross": null,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-016",
+          "title": "Steel lunchbox",
+          "score": 15.47258
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 13.64096
+        },
+        {
+          "id": "NS-015",
+          "title": "Steel lunchbox",
+          "score": 10.9995
+        },
+        {
+          "id": "NS-018",
+          "title": "Steel lunchbox",
+          "score": 10.92677
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 7.32282
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q50",
+      "text": "मेरी काली तह होने वाली छतरी के हत्थे के सिरे पर नीले तारे की निशानी थी।",
+      "lang": "hi",
+      "kind": "ambiguous",
+      "expected": [
+        "NS-021",
+        "NS-023"
+      ],
+      "split": "test",
+      "cross": null,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-023",
+          "title": "Black folding umbrella",
+          "score": 23.74763
+        },
+        {
+          "id": "NS-005",
+          "title": "Navy backpack",
+          "score": 8.00413
+        },
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 7.4657
+        },
+        {
+          "id": "NS-032",
+          "title": "Black headphones",
+          "score": 6.74023
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 6.44699
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q51",
+      "text": "माझं घडीचं पाकीट तपकिरी आहे आणि आत हिरवं कापड लावलेलं आहे.",
+      "lang": "mr",
+      "kind": "ambiguous",
+      "expected": [
+        "NS-027",
+        "NS-028"
+      ],
+      "split": "test",
+      "cross": null,
+      "rank": 2,
+      "top5": [
+        {
+          "id": "NS-025",
+          "title": "Brown wallet",
+          "score": 8.37272
+        },
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 4.92152
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 4.8623
+        },
+        {
+          "id": "NS-004",
+          "title": "Navy backpack",
+          "score": 4.74816
+        },
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 1.60914
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q52",
+      "text": "I lost black headphones with a checkerboard pattern over the right ear pad.",
+      "lang": "en",
+      "kind": "ambiguous",
+      "expected": [
+        "NS-033",
+        "NS-034"
+      ],
+      "split": "test",
+      "cross": null,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-033",
+          "title": "Black headphones",
+          "score": 17.73463
+        },
+        {
+          "id": "NS-036",
+          "title": "Black headphones",
+          "score": 10.79594
+        },
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 6.77277
+        },
+        {
+          "id": "NS-039",
+          "title": "Silver bottle",
+          "score": 4.51289
+        },
+        {
+          "id": "NS-021",
+          "title": "Black folding umbrella",
+          "score": 4.41381
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q53",
+      "text": "मेरी सिल्वर रंग की पानी की बोतल के ढक्कन पर पीली रबड़ की डोरी गाँठ लगाकर बाँधी थी।",
+      "lang": "hi",
+      "kind": "ambiguous",
+      "expected": [
+        "NS-040",
+        "NS-041"
+      ],
+      "split": "test",
+      "cross": null,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-041",
+          "title": "Silver bottle",
+          "score": 32.10734
+        },
+        {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "score": 17.37926
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 7.72318
+        },
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 7.71106
+        },
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 6.83999
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q54",
+      "text": "माझ्या फिकट बदामी हातपिशवीच्या एका खिशाच्या साखळीला जांभळा गोंडा आहे.",
+      "lang": "mr",
+      "kind": "ambiguous",
+      "expected": [
+        "NS-046",
+        "NS-047"
+      ],
+      "split": "test",
+      "cross": null,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-046",
+          "title": "Beige handbag",
+          "score": 27.42376
+        },
+        {
+          "id": "NS-043",
+          "title": "Beige handbag",
+          "score": 10.85177
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 4.80453
+        },
+        {
+          "id": "NS-010",
+          "title": "Grey suitcase",
+          "score": 4.40352
+        },
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 1.60914
+        }
+      ],
+      "signal": "review"
+    }
+  ]
+}

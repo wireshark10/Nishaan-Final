@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Nishaan · Rapid Metro archive</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/rapid.js" defer></script>
+</head>
+<body class="historical">
+<header class="topbar"><div class="frame topbar-inner">
+ <a class="brand" href="/" aria-label="Nishaan staff desk"><span class="brand-name">Nishaan</span><span class="brand-script" lang="hi">निशान</span></a>
+ <a class="archive-link" href="/">← Fictional staff desk</a>
+ <span class="mode-status" id="status">Opening archive…</span>
+</div></header>
+<main class="frame">
+ <section class="archive-title"><div><p class="eyebrow"><span class="eyebrow-line"></span>HISTORICAL RECORDS · GURUGRAM</p>
+ <h1>Rapid Metro <em>archive</em></h1></div><p>140 entries &nbsp; / &nbsp; 11 stations<br> June 2019 – July 2025</p></section>
+ <div class="desk">
+ <section class="ticket search-ticket history-form">
+ <p class="eyebrow">01 &nbsp; / &nbsp; TRY A REPORT</p><h2>Search by item type</h2>
+ <form id="archive-form">
+ <label for="sample">Saved report</label><select id="sample" disabled></select>
+ <label for="phrase">Description</label><textarea id="phrase" rows="3" maxlength="500" required readonly></textarea>
+ <button class="text-button" type="button" id="type-own">Type your own search</button>
+ <p id="help"></p>
+ <div class="history-buttons"><button class="primary" type="submit" id="go" disabled>Search</button><button class="outline" type="button" id="swap" disabled>Try keyword</button></div>
+ </form>
+ <label for="directory" lang="mr">वस्तू स्वतः निवडा · <span lang="en">Browse by hand</span></label>
+ <select id="directory" disabled><option value="">मराठी / English · All 55 item types</option></select>
+ <details class="archive-metrics"><summary>How well did search work?</summary><p id="score"></p>
+ <p>These constructed reports use Indian scripts with no exact keywords in the English labels. They test item types only. Try R05 and R14 to see the misses.</p></details>
+ </section>
+ <section class="register" aria-labelledby="title">
+ <div class="register-header"><div class="register-title"><p class="eyebrow">02 &nbsp; / &nbsp; SOURCE RECORDS</p><h2 id="title">Likely item types</h2></div>
+ <button class="outline" id="browse" disabled>Browse all 55</button></div>
+ <p class="result-summary" id="summary" role="status"></p><div id="matches"></div>
+ </section>
+ </div>
+ <footer class="footer"><p>Grouped from the <a href="https://backend.delhimetrorail.com/documents/9620/Lost-Found-Data-Nov-2025.pdf" target="_blank" rel="noopener noreferrer">Rapid Metro Lost &amp; Found Record ↗</a> hosted by Delhi Metro. Row numbers refer to the PDF. These records cannot confirm ownership or present availability.</p></footer>
+</main>
+</body></html>

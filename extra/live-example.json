@@ -1,0 +1,162 @@
+{
+  "report": "मैंने अपना डिब्बा लोकल में छोड़ दिया। उसके ढक्कन पर हाथ से बनी नीली मछली है।",
+  "expected": "NS-013",
+  "reportingDesk": "Dadar",
+  "requestedAt": "2026-12-17T09:55:29.671Z",
+  "semantic": {
+    "results": [
+      {
+        "item": {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "text": "गोल पोलादी डबा आहे. झाकणावर निळ्या रंगाचा छोटा मासा रंगवला आहे. आत दोन डबे एकावर एक बसतात.",
+          "lang": "mr",
+          "station": "Bandra",
+          "date": "2026-12-17",
+          "category": "Lunchbox",
+          "color": "Silver",
+          "feature": "Small blue fish painted on the lid"
+        },
+        "score": 0.4058816515052982
+      },
+      {
+        "item": {
+          "id": "NS-018",
+          "title": "Steel lunchbox",
+          "text": "A round steel food container with a flat lid. A short length of blue rubber tubing covers the metal carry handle. There is only one food compartment.",
+          "lang": "en",
+          "station": "Bandra",
+          "date": "2026-12-15",
+          "category": "Lunchbox",
+          "color": "Silver",
+          "feature": "Blue rubber tubing on the carry handle"
+        },
+        "score": 0.19565960160525472
+      },
+      {
+        "item": {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "text": "गोल स्टील का खाने का डिब्बा मिला। ऊपर की छोटी कटोरी के किनारे पर दाँत जैसा उभार है और बाहर के ढक्कन पर एक जगह धँसी हुई है।",
+          "lang": "hi",
+          "station": "Dadar",
+          "date": "2026-12-16",
+          "category": "Lunchbox",
+          "color": "Silver",
+          "feature": "Tooth-like protrusion on the inner bowl rim"
+        },
+        "score": 0.17302447227480872
+      },
+      {
+        "item": {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "text": "गहरे नीले रंग का स्कूल बैग मिला। ऊपर की ज़िप ठीक है। बगल की पानी वाली जेब पर हरे कपड़े का चौकोर टुकड़ा सिलकर छेद बंद किया गया है।",
+          "lang": "hi",
+          "station": "Dadar",
+          "date": "2026-12-16",
+          "category": "Backpack",
+          "color": "Navy",
+          "feature": "Square green patch over a tear in the bottle pocket"
+        },
+        "score": 0.15191597634149812
+      },
+      {
+        "item": {
+          "id": "NS-015",
+          "title": "Steel lunchbox",
+          "text": "A round stainless steel lunch carrier with three stacked tiers. One side clasp was replaced with a bent piece of copper wire.",
+          "lang": "en",
+          "station": "Andheri",
+          "date": "2026-12-16",
+          "category": "Lunchbox",
+          "color": "Silver",
+          "feature": "Bent copper wire used as a side clasp"
+        },
+        "score": 0.14820830287719702
+      }
+    ],
+    "mode": "semantic",
+    "total": 48,
+    "signal": "review",
+    "elapsedMs": 2433
+  },
+  "keyword": {
+    "results": [
+      {
+        "item": {
+          "id": "NS-044",
+          "title": "Beige handbag",
+          "text": "हल्के बादामी रंग का हाथ में पकड़ने वाला बैग है। अंदरूनी कपड़ा सफेद और नीली धारियों वाला है। सामने की जेब पर धातु की गोल घंटी लगी है।",
+          "lang": "hi",
+          "station": "Borivali",
+          "date": "2026-12-16",
+          "category": "Handbag",
+          "color": "Beige",
+          "feature": "Round metal bell on front pocket"
+        },
+        "score": 11.915568405808262
+      },
+      {
+        "item": {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "text": "गोल स्टील का खाने का डिब्बा मिला। ऊपर की छोटी कटोरी के किनारे पर दाँत जैसा उभार है और बाहर के ढक्कन पर एक जगह धँसी हुई है।",
+          "lang": "hi",
+          "station": "Dadar",
+          "date": "2026-12-16",
+          "category": "Lunchbox",
+          "color": "Silver",
+          "feature": "Tooth-like protrusion on the inner bowl rim"
+        },
+        "score": 8.837839265555905
+      },
+      {
+        "item": {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "text": "चाँदी रंग की स्टील की पानी की बोतल मिली। उसके ऊपर के पतले हिस्से पर दो बराबर की आड़ी खरोंचें हैं। ढक्कन पर छोटी लाल डोरी लगी है।",
+          "lang": "hi",
+          "station": "Bandra",
+          "date": "2026-12-16",
+          "category": "Bottle",
+          "color": "Silver",
+          "feature": "Two parallel scratches on the neck and red lid cord"
+        },
+        "score": 8.246789786374263
+      },
+      {
+        "item": {
+          "id": "NS-041",
+          "title": "Silver bottle",
+          "text": "स्टील की चाँदी रंग की बोतल है। ढक्कन पर पीली रबड़ की डोरी गाँठ लगाकर बाँधी गई है। बोतल के बीच में गोल पिचका हुआ निशान है।",
+          "lang": "hi",
+          "station": "Borivali",
+          "date": "2026-12-15",
+          "category": "Bottle",
+          "color": "Silver",
+          "feature": "Knotted yellow lid cord and circular dent"
+        },
+        "score": 7.722619151480872
+      },
+      {
+        "item": {
+          "id": "NS-035",
+          "title": "Black headphones",
+          "text": "काले हेडफ़ोन का दायाँ कान वाला हिस्सा ठीक से मुड़ता है। बाएँ हिस्से के जोड़ पर चमकीले हरे रंग का त्रिकोण बनाया गया है। साथ में सफेद तार लिपटा है।",
+          "lang": "hi",
+          "station": "Andheri",
+          "date": "2026-12-15",
+          "category": "Headphones",
+          "color": "Black",
+          "feature": "Bright green triangle on the left hinge"
+        },
+        "score": 7.248324135675675
+      }
+    ],
+    "mode": "keyword",
+    "total": 48,
+    "signal": "review",
+    "elapsedMs": 21
+  }
+}

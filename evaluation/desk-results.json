@@ -1,0 +1,149 @@
+{
+  "completedAt": "2026-12-17T10:01:53.419Z",
+  "corpusHash": "414efddb5e81db759f8e943bc7d708e3db77aa3b734b10de5cb0b173b571dae6",
+  "queriesHash": "b56ad69ca93891f0b834d7eb748b713efc548ea8d81d05a8431486249a2da8af",
+  "system": {
+    "name": "Param 2 Embedding",
+    "model": "param2-embedding",
+    "instruction": null,
+    "queryBatch": 1,
+    "strategy": "rich-language-centered-cosine-v2"
+  },
+  "scope": "Two team-written reports without verified target IDs. No accuracy estimate.",
+  "rows": [
+    {
+      "id": "H01",
+      "lang": "hinglish",
+      "text": "Mera sony ka headphone kho gya hai, wo wired wala hai, colour black hai. Model number : MDR-ZX310AP hai arr microphone bhi hai inbuilt inside headphone.",
+      "category": "Headphones",
+      "unverified": "No record documents the Sony MDR-ZX310AP model number or a built-in microphone.",
+      "keyword": {
+        "top5": [
+          {
+            "id": "NS-024",
+            "category": "Umbrella",
+            "score": 4.77312
+          },
+          {
+            "id": "NS-045",
+            "category": "Handbag",
+            "score": 3.69972
+          },
+          {
+            "id": "NS-048",
+            "category": "Handbag",
+            "score": 3.60647
+          },
+          {
+            "id": "NS-033",
+            "category": "Headphones",
+            "score": 1.53919
+          },
+          {
+            "id": "NS-039",
+            "category": "Bottle",
+            "score": 1.52592
+          }
+        ],
+        "signal": "weak"
+      },
+      "semantic": {
+        "top5": [
+          {
+            "id": "NS-036",
+            "category": "Headphones",
+            "score": 0.3825
+          },
+          {
+            "id": "NS-033",
+            "category": "Headphones",
+            "score": 0.36113
+          },
+          {
+            "id": "NS-035",
+            "category": "Headphones",
+            "score": 0.35663
+          },
+          {
+            "id": "NS-031",
+            "category": "Headphones",
+            "score": 0.35589
+          },
+          {
+            "id": "NS-034",
+            "category": "Headphones",
+            "score": 0.33159
+          }
+        ],
+        "signal": "review"
+      }
+    },
+    {
+      "id": "H02",
+      "lang": "hinglish",
+      "text": "Mera steel ka lunchbox kho gya hai size medium hai arr dhakkan par thode square like patterns bhi bane hue hai.",
+      "category": "Lunchbox",
+      "unverified": "No lunchbox record documents a square pattern on the lid.",
+      "keyword": {
+        "top5": [
+          {
+            "id": "NS-014",
+            "category": "Lunchbox",
+            "score": 6.37652
+          },
+          {
+            "id": "NS-015",
+            "category": "Lunchbox",
+            "score": 4.4869
+          },
+          {
+            "id": "NS-018",
+            "category": "Lunchbox",
+            "score": 4.30878
+          },
+          {
+            "id": "NS-013",
+            "category": "Lunchbox",
+            "score": 4.14208
+          },
+          {
+            "id": "NS-016",
+            "category": "Lunchbox",
+            "score": 4.03316
+          }
+        ],
+        "signal": "weak"
+      },
+      "semantic": {
+        "top5": [
+          {
+            "id": "NS-014",
+            "category": "Lunchbox",
+            "score": 0.46108
+          },
+          {
+            "id": "NS-013",
+            "category": "Lunchbox",
+            "score": 0.39622
+          },
+          {
+            "id": "NS-017",
+            "category": "Lunchbox",
+            "score": 0.39581
+          },
+          {
+            "id": "NS-018",
+            "category": "Lunchbox",
+            "score": 0.38752
+          },
+          {
+            "id": "NS-016",
+            "category": "Lunchbox",
+            "score": 0.38028
+          }
+        ],
+        "signal": "review"
+      }
+    }
+  ]
+}

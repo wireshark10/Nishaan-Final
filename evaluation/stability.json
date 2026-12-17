@@ -1,0 +1,722 @@
+{
+  "completedAt": "2026-12-17T08:33:54.273Z",
+  "note": "Repeat live singleton queries on original test, same fixed register and retrieval settings.",
+  "sameFirst": 48,
+  "top3": 34,
+  "rows": [
+    {
+      "id": "Q07",
+      "expected": [
+        "NS-004"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-004",
+        "NS-002",
+        "NS-046",
+        "NS-006",
+        "NS-048"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q08",
+      "expected": [
+        "NS-007"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-007",
+        "NS-008",
+        "NS-010",
+        "NS-009",
+        "NS-036"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q09",
+      "expected": [
+        "NS-010"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-010",
+        "NS-001",
+        "NS-008",
+        "NS-047",
+        "NS-036"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q10",
+      "expected": [
+        "NS-013"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-013",
+        "NS-017",
+        "NS-018",
+        "NS-037",
+        "NS-014"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q11",
+      "expected": [
+        "NS-002"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-002",
+        "NS-006",
+        "NS-004",
+        "NS-001",
+        "NS-005"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q12",
+      "expected": [
+        "NS-005"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-005",
+        "NS-001",
+        "NS-006",
+        "NS-002",
+        "NS-004"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q13",
+      "expected": [
+        "NS-011"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-011",
+        "NS-017",
+        "NS-015",
+        "NS-021",
+        "NS-016"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q14",
+      "expected": [
+        "NS-014"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-014",
+        "NS-015",
+        "NS-016",
+        "NS-017",
+        "NS-018"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q15",
+      "expected": [
+        "NS-003"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-003",
+        "NS-001",
+        "NS-005",
+        "NS-002",
+        "NS-004"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q16",
+      "expected": [
+        "NS-006"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-006",
+        "NS-047",
+        "NS-010",
+        "NS-004",
+        "NS-046"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q17",
+      "expected": [
+        "NS-009"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-009",
+        "NS-011",
+        "NS-031",
+        "NS-008",
+        "NS-035"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q18",
+      "expected": [
+        "NS-012"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-012",
+        "NS-008",
+        "NS-006",
+        "NS-002",
+        "NS-025"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q19",
+      "expected": [
+        "NS-016"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-017",
+        "NS-016",
+        "NS-014",
+        "NS-015",
+        "NS-013"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "Q20",
+      "expected": [
+        "NS-019"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-019",
+        "NS-020",
+        "NS-022",
+        "NS-023",
+        "NS-024"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q21",
+      "expected": [
+        "NS-025"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-025",
+        "NS-036",
+        "NS-032",
+        "NS-020",
+        "NS-019"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q22",
+      "expected": [
+        "NS-028"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-028",
+        "NS-047",
+        "NS-046",
+        "NS-027",
+        "NS-004"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q23",
+      "expected": [
+        "NS-017"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-017",
+        "NS-016",
+        "NS-014",
+        "NS-015",
+        "NS-018"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q24",
+      "expected": [
+        "NS-020"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-020",
+        "NS-019",
+        "NS-032",
+        "NS-022",
+        "NS-036"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q25",
+      "expected": [
+        "NS-023"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-023",
+        "NS-021",
+        "NS-019",
+        "NS-020",
+        "NS-024"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q26",
+      "expected": [
+        "NS-026"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-026",
+        "NS-025",
+        "NS-039",
+        "NS-038",
+        "NS-037"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q27",
+      "expected": [
+        "NS-018"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-018",
+        "NS-014",
+        "NS-013",
+        "NS-017",
+        "NS-015"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q28",
+      "expected": [
+        "NS-021"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-023",
+        "NS-021",
+        "NS-024",
+        "NS-020",
+        "NS-022"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "Q29",
+      "expected": [
+        "NS-024"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-024",
+        "NS-022",
+        "NS-020",
+        "NS-019",
+        "NS-023"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q30",
+      "expected": [
+        "NS-027"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-028",
+        "NS-027",
+        "NS-026",
+        "NS-030",
+        "NS-044"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "Q31",
+      "expected": [
+        "NS-031"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-031",
+        "NS-034",
+        "NS-033",
+        "NS-035",
+        "NS-032"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q32",
+      "expected": [
+        "NS-034"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-034",
+        "NS-031",
+        "NS-032",
+        "NS-033",
+        "NS-035"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q33",
+      "expected": [
+        "NS-037"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-037",
+        "NS-040",
+        "NS-039",
+        "NS-038",
+        "NS-041"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q34",
+      "expected": [
+        "NS-043"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-043",
+        "NS-030",
+        "NS-047",
+        "NS-048",
+        "NS-046"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q35",
+      "expected": [
+        "NS-032"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-032",
+        "NS-034",
+        "NS-036",
+        "NS-031",
+        "NS-033"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q36",
+      "expected": [
+        "NS-035"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-035",
+        "NS-031",
+        "NS-034",
+        "NS-033",
+        "NS-032"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q37",
+      "expected": [
+        "NS-038"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-038",
+        "NS-040",
+        "NS-041",
+        "NS-037",
+        "NS-042"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q38",
+      "expected": [
+        "NS-044"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-044",
+        "NS-043",
+        "NS-048",
+        "NS-046",
+        "NS-045"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q39",
+      "expected": [
+        "NS-030"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-014",
+        "NS-025",
+        "NS-017",
+        "NS-041",
+        "NS-030"
+      ],
+      "rank": 5
+    },
+    {
+      "id": "Q40",
+      "expected": [
+        "NS-033"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-034",
+        "NS-033",
+        "NS-032",
+        "NS-031",
+        "NS-035"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "Q41",
+      "expected": [
+        "NS-039"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-039",
+        "NS-037",
+        "NS-041",
+        "NS-040",
+        "NS-042"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q42",
+      "expected": [
+        "NS-045"
+      ],
+      "kind": "match",
+      "top5": [
+        "NS-004",
+        "NS-047",
+        "NS-032",
+        "NS-030",
+        "NS-043"
+      ],
+      "rank": 7
+    },
+    {
+      "id": "Q43",
+      "expected": [],
+      "kind": "absent",
+      "top5": [
+        "NS-008",
+        "NS-010",
+        "NS-007",
+        "NS-012",
+        "NS-011"
+      ],
+      "rank": null
+    },
+    {
+      "id": "Q44",
+      "expected": [],
+      "kind": "absent",
+      "top5": [
+        "NS-023",
+        "NS-019",
+        "NS-008",
+        "NS-036",
+        "NS-020"
+      ],
+      "rank": null
+    },
+    {
+      "id": "Q45",
+      "expected": [],
+      "kind": "absent",
+      "top5": [
+        "NS-017",
+        "NS-014",
+        "NS-018",
+        "NS-013",
+        "NS-015"
+      ],
+      "rank": null
+    },
+    {
+      "id": "Q46",
+      "expected": [],
+      "kind": "absent",
+      "top5": [
+        "NS-013",
+        "NS-002",
+        "NS-014",
+        "NS-004",
+        "NS-008"
+      ],
+      "rank": null
+    },
+    {
+      "id": "Q47",
+      "expected": [],
+      "kind": "absent",
+      "top5": [
+        "NS-037",
+        "NS-038",
+        "NS-039",
+        "NS-022",
+        "NS-042"
+      ],
+      "rank": null
+    },
+    {
+      "id": "Q48",
+      "expected": [],
+      "kind": "absent",
+      "top5": [
+        "NS-027",
+        "NS-004",
+        "NS-033",
+        "NS-008",
+        "NS-002"
+      ],
+      "rank": null
+    },
+    {
+      "id": "Q49",
+      "expected": [
+        "NS-016",
+        "NS-017"
+      ],
+      "kind": "ambiguous",
+      "top5": [
+        "NS-016",
+        "NS-017",
+        "NS-014",
+        "NS-013",
+        "NS-015"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q50",
+      "expected": [
+        "NS-021",
+        "NS-023"
+      ],
+      "kind": "ambiguous",
+      "top5": [
+        "NS-023",
+        "NS-019",
+        "NS-021",
+        "NS-022",
+        "NS-020"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q51",
+      "expected": [
+        "NS-027",
+        "NS-028"
+      ],
+      "kind": "ambiguous",
+      "top5": [
+        "NS-027",
+        "NS-004",
+        "NS-028",
+        "NS-047",
+        "NS-025"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q52",
+      "expected": [
+        "NS-033",
+        "NS-034"
+      ],
+      "kind": "ambiguous",
+      "top5": [
+        "NS-033",
+        "NS-034",
+        "NS-031",
+        "NS-032",
+        "NS-036"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "Q53",
+      "expected": [
+        "NS-040",
+        "NS-041"
+      ],
+      "kind": "ambiguous",
+      "top5": [
+        "NS-037",
+        "NS-038",
+        "NS-041",
+        "NS-040",
+        "NS-039"
+      ],
+      "rank": 3
+    },
+    {
+      "id": "Q54",
+      "expected": [
+        "NS-046",
+        "NS-047"
+      ],
+      "kind": "ambiguous",
+      "top5": [
+        "NS-043",
+        "NS-046",
+        "NS-030",
+        "NS-036",
+        "NS-008"
+      ],
+      "rank": 2
+    }
+  ]
+}

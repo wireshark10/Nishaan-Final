@@ -1,0 +1,1569 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e6">
+  <meta name="description" content="Nishaan is a fictional railway lost property desk for multilingual search and in-person verification.">
+  <title>Nishaan — Railway Lost Property Desk</title>
+  <style>:root {
+  color-scheme: light;
+  --paper: #f5f0e6;
+  --surface: #fffdf7;
+  --ink: #222c32;
+  --ink-soft: #535e5d;
+  --dim: #625e54;
+  --border: #d7cebf;
+  --red: #a83124;
+  --red-dark: #84271e;
+  --red-soft: #f7e8df;
+  --teal: #235b53;
+  --teal-dark: #174640;
+  --teal-soft: #e5eee7;
+  --sans: system-ui, "Noto Sans", sans-serif;
+  --serif: Georgia, "Times New Roman", serif;
+  --mono: "Courier New", monospace;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(ellipse at 24% 5%, #fff9ed 0, transparent 59%); }
+button, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+a { color: inherit; }
+button:focus-visible, a:focus-visible, summary:focus-visible, :is(select, textarea):focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 3px;
+}
+[hidden] { display: none !important; }
+.svg-library { position: absolute; width: 0; height: 0; overflow: hidden; }
+.icon { width: 19px; height: 19px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.frame { width: min(1184px, calc(100% - 84px)); margin-inline: auto; }
+
+.topbar { border-top: 4px solid var(--red); border-bottom: 1px solid var(--border); background: #fdf9ef; }
+.topbar-inner { display: flex; align-items: center; min-height: 73px; gap: 21px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.brand-mark { width: 43px; height: 43px; color: var(--red); }
+.brand-name { display: flex; align-items: baseline; gap: 9px; font-family: var(--serif); font-size: 26px; line-height: 1; font-weight: 700; letter-spacing: -.04em; }
+.brand-script { font-family: var(--sans); font-weight: 650; font-size: 15px; letter-spacing: 0; color: var(--red-dark); }
+.topbar-label { border-left: 1px solid var(--border); padding: 5px 0 5px 20px; color: var(--dim); font-family: var(--mono); font-size: 11px; letter-spacing: .095em; font-weight: 700; }
+.mode-status { margin-left: auto; max-width: 100%; display: inline-flex; align-items: center; gap: 8px; color: #694b27; border: 1px solid #ddc6a3; background: #faf0db; border-radius: 99px; padding: 7px 12px; font-size: 12px; font-weight: 650; line-height: 1.3; }
+.mode-status.is-online { color: var(--teal-dark); border-color: #bfcfc4; background: var(--teal-soft); }
+.status-light { width: 7px; height: 7px; border-radius: 50%; background: #a0642c; flex: none; }
+.is-online .status-light { background: var(--teal); }
+
+.masthead { display: flex; justify-content: space-between; align-items: center; gap: 22px; min-height: 215px; padding: 26px 0 30px; }
+.eyebrow { margin: 0; display: flex; align-items: center; gap: 9px; font: 700 11px/1.3 var(--mono); letter-spacing: .14em; color: var(--red-dark); }
+.eyebrow-line { display: inline-block; width: 27px; height: 2px; background: var(--red); }
+h1, h2 { font-family: var(--serif); margin: 0; font-weight: 700; }
+.masthead h1 { font-size: clamp(59px, 7.1vw, 91px); letter-spacing: -.074em; line-height: 1.01; margin: 8px 0 10px; }
+.masthead h1 em { color: var(--red); font-weight: 400; font-style: italic; }
+.masthead-note { margin: 0; color: var(--ink-soft); font-size: 16px; line-height: 1.55; }
+.rail-graphic { width: min(36vw, 404px); flex: none; margin-right: 1px; }
+.rail-graphic svg { display: block; width: 100%; }
+.rail-stamp { font: 700 10px var(--mono); fill: #625540; }
+
+.desk { display: grid; grid-template-columns: minmax(350px, 5fr) minmax(0, 7fr); gap: 26px; align-items: start; }
+.ticket, .register { border: 1px solid var(--border); border-radius: 13px; }
+.ticket { background: var(--surface); box-shadow: 0 5px 0 #e9dfcf; }
+.search-ticket { border-top: 3px solid var(--red); }
+.search-header { display: flex; align-items: center; gap: 13px; padding: 23px 25px 20px; }
+.section-mark { display: grid; place-items: center; width: 44px; height: 44px; flex: none; border-radius: 9px; background: var(--red-soft); color: var(--red-dark); }
+.section-mark .icon { width: 22px; height: 22px; }
+.section-kicker { margin-bottom: 4px; }
+.search-header h2, .register-header h2 { font-size: clamp(26px, 3.2vw, 34px); line-height: 1; letter-spacing: -.05em; }
+#search-form { padding: 0 25px 22px; }
+label, legend { display: block; color: var(--ink); font-size: 13px; font-weight: 650; line-height: 1.35; }
+textarea, select { width: 100%; color: var(--ink); background: #fbf8f0; border: 1px solid #cec4b5; border-radius: 7px; }
+textarea { display: block; margin-top: 7px; padding: 11px 12px; min-height: 104px; resize: vertical; font-size: 14px; line-height: 1.6; }
+textarea::placeholder { color: #71695d; opacity: 1; }
+.sample-row { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; margin: 10px 0 18px; color: var(--dim); }
+.sample-row > span { font-size: 12px; font-weight: 650; margin-right: 3px; }
+.sample-row button { min-height: 30px; padding: 3px 10px; border: 1px solid #d7cec0; border-radius: 99px; color: var(--ink); background: var(--surface); font-size: 12px; line-height: 1.3; font-weight: 650; }
+.sample-row button:hover { color: var(--red-dark); border-color: #c88a7d; background: #fff5ec; }
+.sample-row button:disabled { opacity: .5; }
+.filter-row { display: grid; gap: 11px; grid-template-columns: 1fr 1fr; }
+.filter-row > div { min-width: 0; }
+.select-control { margin-top: 6px; position: relative; }
+.select-control select { appearance: none; height: 41px; padding: 0 29px 0 10px; font-size: 13px; text-overflow: ellipsis; }
+.select-control .icon { pointer-events: none; position: absolute; right: 9px; top: 13px; width: 15px; height: 15px; color: var(--dim); }
+.reporting-desk { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 4px 12px; margin-top: 13px; }
+.reporting-desk .select-control { margin: 0; }
+.reporting-desk .select-control select { height: 34px; }
+.reporting-desk .select-control .icon { top: 10px; }
+.reporting-desk p { grid-column: 1 / -1; margin: 0; color: var(--dim); font-size: 12px; line-height: 1.4; }
+.mode-picker { margin: 17px 0 14px; padding: 0; border: 0; min-inline-size: 0; }
+.mode-picker legend { padding: 0; margin-bottom: 6px; }
+.mode-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px; border: 1px solid #d8cebe; background: #f2ede4; border-radius: 7px; padding: 3px; }
+.mode-options label { position: relative; }
+.mode-options input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
+.mode-options label span { display: block; border: 1px solid transparent; border-radius: 5px; padding: 6px 8px; text-align: center; font-size: 13px; color: var(--ink-soft); cursor: pointer; }
+.mode-options input:checked + span { background: var(--surface); color: var(--teal-dark); border-color: #c9d2c7; box-shadow: 0 1px 2px #252f2714; }
+.mode-options input:disabled + span { color: #746b5f; cursor: default; }
+.mode-options input:focus-visible + span { outline: 3px solid var(--teal); outline-offset: 2px; }
+#engine-help { min-height: 18px; color: var(--dim); font-size: 12px; line-height: 1.5; margin: 6px 0 0; }
+.primary { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding: 9px 13px; border: 1px solid var(--red-dark); border-radius: 7px; background: var(--red); color: #fffaf2; font-size: 14px; font-weight: 700; line-height: 1.3; }
+.primary:not(:disabled):hover { background: var(--red-dark); }
+.primary:disabled { opacity: .7; }
+.search-button { width: 100%; justify-content: space-between; }
+.search-foot { display: flex; align-items: center; gap: 8px; padding: 11px 25px; border-top: 1px dashed #cdbfae; border-radius: 0 0 13px 13px; background: #fcf7ed; color: var(--dim); font-size: 12px; line-height: 1.4; }
+.search-foot .icon { width: 16px; height: 16px; color: var(--teal); }
+
+.register { min-width: 0; padding: 23px 24px 16px; border-top: 3px solid var(--teal); background: #ede8dd; }
+.register-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.register-header .section-kicker { color: var(--teal-dark); }
+.register-title { min-width: 0; }
+.outline { display: inline-flex; align-items: center; gap: 6px; min-height: 37px; padding: 6px 9px; color: var(--teal-dark); background: #f9f8ef; border: 1px solid #b8c5b7; border-radius: 6px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.outline .icon { width: 15px; height: 15px; }
+.outline:not(:disabled):hover { background: var(--teal-soft); border-color: var(--teal); }
+.outline:disabled { opacity: .6; }
+.result-summary { color: var(--dim); min-height: 18px; margin: 12px 0 11px; font-size: 13px; line-height: 1.45; }
+.result-summary.is-error { color: var(--red-dark); }
+.result-list { display: grid; gap: 9px; }
+.result-card { min-width: 0; border: 1px solid #d6ccbc; border-radius: 9px; background: var(--surface); }
+.result-card[open] { border-color: #abbfb1; }
+.result-card summary { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 12px; min-height: 92px; padding: 11px 12px; border-radius: 8px; cursor: pointer; list-style: none; }
+.result-card summary::-webkit-details-marker { display: none; }
+.result-card summary:hover { background: #fbf7ed; }
+.item-mark { display: grid; align-items: center; justify-items: center; width: 47px; height: 49px; border-radius: 7px; background: var(--teal-soft); color: var(--teal-dark); }
+.turn-2 .item-mark { background: #f3e8d1; color: #765721; }
+.turn-3 .item-mark { background: var(--red-soft); color: var(--red-dark); }
+.item-mark .icon { width: 25px; height: 25px; stroke-width: 1.5; }
+.item-content { display: grid; gap: 5px; }
+.item-title { color: var(--ink); font-size: 16px; font-weight: 740; letter-spacing: -.017em; line-height: 1.35; overflow-wrap: anywhere; }
+.item-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; color: var(--dim); font-size: 12px; line-height: 1.35; }
+.item-station { display: inline-flex; align-items: center; gap: 3px; }
+.item-station .icon { height: 13px; width: 13px; }
+.item-meta i { display: block; width: 3px; height: 3px; border-radius: 50%; background: #857965; }
+.item-meta-tag { color: var(--teal-dark); }
+.desk-badge { padding: 2px 5px; border: 1px solid #b3c7b7; border-radius: 4px; background: var(--teal-soft); color: var(--teal-dark); font-size: 11px; font-weight: 700; white-space: nowrap; }
+.desk-badge.is-remote { border-color: #d8bc90; background: #f3e8d1; color: #6d4b17; }
+.item-aside { display: grid; justify-items: end; gap: 7px; color: var(--teal-dark); }
+.item-id { padding: 5px 6px 4px; border: 1px solid #dfd7c9; border-radius: 4px; color: var(--dim); background: #f5f0e7; white-space: nowrap; font: 700 11px/1.05 var(--mono); letter-spacing: .025em; }
+.item-aside .icon { width: 17px; height: 17px; }
+.result-card[open] .item-aside .icon { transform: rotate(180deg); }
+.item-detail { margin: 0 12px; border-top: 1px dashed var(--border); padding: 12px 0 14px; }
+.item-text { margin: 0 0 12px; line-height: 1.6; color: var(--ink); font-size: 14px; overflow-wrap: anywhere; }
+.detail-data { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; margin: 0 0 13px; }
+.detail-data dt, .handoff-body dt { color: var(--dim); font-size: 11px; text-transform: uppercase; letter-spacing: .065em; font-weight: 700; }
+.detail-data dd, .handoff-body dd { margin: 3px 0 0; font-size: 13px; overflow-wrap: anywhere; }
+.verify-note { display: flex; align-items: flex-start; gap: 9px; border-top: 1px dashed #c6bba9; color: var(--ink-soft); margin-top: 13px; padding-top: 11px; }
+.verify-note .icon { margin-top: 1px; color: var(--teal-dark); }
+.verify-note p { margin: 0; font-size: 12px; line-height: 1.55; }
+.verify-note strong { color: var(--teal-dark); }
+.clarification { display: flex; align-items: flex-start; gap: 10px; margin: 0 0 11px; padding: 9px 10px; border: 1px solid #b3c7b7; border-radius: 7px; background: var(--teal-soft); color: var(--teal-dark); font-size: 13px; line-height: 1.4; }
+.clarification p { margin: 3px 0 0; }
+.question-mark { display: grid; place-items: center; width: 23px; height: 23px; flex: none; border-radius: 50%; border: 1px solid #9cb3a5; font-weight: 750; }
+.empty-state { padding: 23px 14px; border: 1px dashed #c8bdab; border-radius: 8px; text-align: center; color: var(--dim); background: #f7f3e9; font-size: 13px; }
+.empty-state .icon { display: block; width: 24px; height: 24px; margin: 0 auto 9px; color: var(--teal); }
+.empty-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 13px; }
+.result-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.text-button { min-height: 37px; padding: 6px 9px; color: var(--red-dark); border: 1px solid transparent; border-radius: 6px; background: transparent; font-size: 12px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.text-button:hover { background: var(--red-soft); }
+#dismiss-button { margin-top: 6px; }
+.comparison { margin-bottom: 10px; border: 1px solid #b8c5b7; border-radius: 7px; background: #f9f8ef; }
+.comparison > summary { padding: 9px 11px; border-radius: 6px; font-size: 13px; font-weight: 700; color: var(--teal-dark); cursor: pointer; }
+.comparison-lists { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 1px 11px 11px; gap: 10px; color: var(--ink-soft); font-size: 12px; }
+.comparison-lists strong { color: var(--ink); }
+.comparison-lists ol { padding-left: 18px; margin: 5px 0 0; }
+.comparison-lists li { margin: 0 0 3px; }
+.comparison-lists p { margin: 5px 0 0; }
+
+.lookalikes { margin: 0 0 11px; padding: 11px 12px; border: 1px solid #a9c2b4; border-left: 3px solid var(--teal); border-radius: 8px; background: #f4f8f0; }
+.lookalikes-heading, .passenger-script-controls, .lookalike-record-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 9px; }
+.lookalikes-heading h3 { margin: 0; color: var(--teal-dark); font-size: 16px; }
+.lookalikes-heading p { margin: 0; color: var(--ink-soft); font-size: 12px; }
+.passenger-script { margin: 9px 0 8px; padding: 8px 9px; border-radius: 6px; background: var(--teal-soft); color: var(--teal-dark); }
+.passenger-script-controls { align-items: center; font-size: 12px; }
+.script-languages { display: flex; flex-wrap: wrap; gap: 4px; }
+.script-languages button { min-height: 26px; padding: 2px 6px; border: 1px solid #9cb3a5; border-radius: 5px; background: var(--surface); color: var(--teal-dark); font-size: 12px; line-height: 1.35; }
+.script-languages button[aria-pressed="true"] { border-color: var(--teal-dark); background: var(--teal-dark); color: var(--surface); }
+.script-languages button:hover { border-color: var(--teal-dark); }
+#passenger-question { margin: 4px 0 0; font-size: 13px; line-height: 1.55; }
+.lookalikes-staff { margin: 0 0 4px; color: var(--ink-soft); font-size: 11px; font-weight: 700; }
+.lookalikes-records { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+.lookalikes-records[data-count="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.lookalike-reveal { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 7px; color: var(--ink-soft); font-size: 12px; }
+.lookalike-record { display: flex; flex-direction: column; align-items: start; gap: 3px; min-width: 0; padding: 6px 8px; border: 1px solid #c7d2c4; border-radius: 6px; background: var(--surface); }
+.lookalike-record-heading { width: 100%; font: 700 12px var(--mono); }
+.lookalike-score { color: var(--teal-dark); }
+.lookalike-record p { margin: 0; color: var(--ink-soft); font-size: 12px; line-height: 1.4; overflow-wrap: anywhere; }
+.lookalike-record .text-button { margin-top: auto; min-height: 26px; padding: 2px 0; color: var(--teal-dark); }
+.lookalike-record .text-button:hover { background: var(--teal-soft); }
+
+.footer { display: flex; justify-content: space-between; gap: 10px; margin-top: 31px; padding: 14px 0 20px; border-top: 1px solid var(--border); color: var(--dim); font-size: 12px; line-height: 1.4; }
+.footer b { color: var(--ink); }
+.footer-dot { padding: 0 4px; color: var(--red); }
+
+dialog { max-width: min(550px, calc(100% - 28px)); width: 100%; padding: 0; border: 1px solid var(--border); border-top: 4px solid var(--red); border-radius: 11px; color: var(--ink); background: var(--surface); box-shadow: 0 18px 65px #16282655; }
+dialog::backdrop { background: #1d2b2bc2; }
+.handoff-header { display: flex; align-items: start; justify-content: space-between; gap: 8px; padding: 20px 23px 18px; border-bottom: 1px dashed #c2b49c; }
+.handoff-header h2 { margin: 5px 0 0; font-size: clamp(28px, 6vw, 41px); letter-spacing: -.055em; line-height: 1.08; }
+.icon-button { display: grid; place-items: center; min-width: 38px; min-height: 38px; border: 1px solid var(--border); border-radius: 7px; color: var(--ink); background: var(--paper); }
+.icon-button:hover { background: var(--red-soft); }
+.handoff-body { padding: 18px 23px 11px; }
+.handoff-reference { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; color: var(--ink-soft); font-size: 13px; font-weight: 700; }
+.handoff-code { display: inline-block; padding: 5px 9px; border: 1px solid var(--border); color: var(--teal-dark); background: var(--teal-soft); border-radius: 4px; font: 700 14px var(--mono); }
+.handoff-body dl { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px 15px; margin: 16px 0; }
+.handoff-body dl > div:first-child { grid-column: 1 / -1; }
+.handoff-body p { font-size: 13px; line-height: 1.55; margin: 0 0 8px; }
+.handoff-body .handoff-route { margin-top: 6px; color: var(--teal-dark); font-weight: 700; }
+.handoff-travel { color: var(--teal-dark); font-weight: 750; }
+.handoff-disclaimer { font-weight: 700; color: var(--red-dark); }
+.handoff-actions { display: flex; justify-content: end; padding: 0 23px 18px; }
+
+@media (max-width: 960px) {
+  .frame { width: calc(100% - 50px); }
+  .desk { gap: 17px; grid-template-columns: minmax(315px, .9fr) minmax(0, 1.1fr); }
+  .search-header, .search-foot { padding-inline: 17px; }
+  #search-form { padding-inline: 17px; }
+  .register { padding-inline: 15px; }
+}
+@media (max-width: 700px) {
+  .frame { width: calc(100% - 32px); }
+  .desk { grid-template-columns: 1fr; gap: 18px; }
+  .masthead { min-height: 172px; gap: 12px; }
+  .masthead h1 { font-size: clamp(50px, 10vw, 69px); }
+  .masthead-note { font-size: 14px; }
+  .rail-graphic { width: 28%; }
+  .topbar-label { display: none; }
+  .footer { margin-top: 22px; }
+}
+@media (max-width: 390px) {
+  .frame { width: calc(100% - 24px); }
+  .topbar-inner { min-height: 65px; gap: 10px; }
+  .brand { gap: 7px; }
+  .brand-mark { width: 34px; height: 34px; }
+  .brand-name { font-size: 22px; gap: 5px; }
+  .brand-script { font-size: 12px; }
+  .mode-status { font-size: 10px; padding: 6px 7px; }
+  .rail-graphic { display: none; }
+  .masthead { padding: 21px 0 25px; min-height: 0; }
+  .lookalikes-records, .lookalikes-records[data-count="3"] { grid-template-columns: 1fr; }
+  .footer { flex-direction: column; }
+}
+@media print {
+  body { background: white; }
+  body:has(dialog[open]) > :not(dialog) { display: none !important; }
+  dialog[open] { position: static; width: 100%; max-width: none; margin: 0; box-shadow: none; color: black; background: white; }
+  dialog::backdrop, .handoff-actions, .handoff-header form { display: none !important; }
+  .handoff-ticket { break-inside: avoid; }
+}
+
+#detail-check {font-size: .89rem;line-height:1.45;margin-bottom:14px;overflow-wrap:anywhere}
+#detail-check summary {color:var(--teal-dark);cursor:pointer;font-weight:650}
+.detail-alert {background:var(--red-soft);color:var(--red-dark);padding:12px 14px;border-left:4px solid var(--red);margin:0 0 10px}
+.word-controls {display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.word-controls button {font-size:.84rem;padding:6px 10px;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.word-controls button[aria-pressed=true] {color:white;background:var(--teal)}
+.word-answer {margin:8px 0;color:var(--ink-soft)}
+.archive-link {margin-right:auto;display:inline-block;color:var(--teal);text-decoration:none;font-size:14px;font-weight:650}
+.archive-link:hover{text-decoration:underline}
+.archive-link span{color:var(--red)}
+#narrow {border-block:1px solid var(--border);padding:10px 0;margin-bottom:12px}
+.choice-header,.choice-line{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.choice-header {justify-content:space-between;font-size:14px}
+.choice-lang{padding:4px 6px;border:1px solid var(--border);background:var(--surface);color:var(--teal-dark);border-radius:6px;font-size:13px}
+.choice-line{margin:8px 0 5px}
+.category-chip{padding:6px 10px;border:1px solid #a1b8b2;background:var(--surface);color:var(--teal-dark);border-radius:6px;font-size:13px;cursor:pointer}
+.category-chip[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+.choice-note{font-size:12px;color:var(--dim);margin:0}
+@media(max-width:700px){.topbar-inner{height:auto;min-height:60px;flex-wrap:wrap;padding-block:10px;gap:9px}.archive-link {order:3;width:100%;font-size:13px}.topbar{height:auto}}
+.archive-title{margin:38px 0 26px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.archive-title h1{font-size:clamp(42px,5vw,73px);letter-spacing:-.055em;margin-top:7px;line-height:1.05}
+.archive-title em{color:var(--red);font-weight:400}
+.archive-title>p{color:var(--teal-dark);font-weight:600;line-height:1.6}
+.history-form{padding:24px}
+.history-form h2,.historical .register h2{font-size:29px;letter-spacing:-.04em;margin:5px 0 15px}
+.history-form select,.history-form textarea{border:1px solid var(--border);width:100%;padding:11px;color:var(--ink);border-radius:7px;background:white;line-height:1.4;font-size:15px}
+.history-form textarea:read-only{background:#f8f3e9}
+.history-form label{display:block;margin:14px 0 6px;font-size:13px;font-weight:650}
+.history-form #help,.archive-metrics p{margin:5px 0 16px;color:var(--dim);font-size:14px;line-height:1.55}
+.history-buttons{display:flex;gap:8px;flex-wrap:wrap}.history-buttons button{flex:1 1 auto;justify-content:center;min-height:42px}
+.archive-metrics{border-top:1px dashed var(--border);padding-top:14px;margin-top:20px;line-height:1.5;font-size:14px}
+.archive-metrics summary{cursor:pointer;font-weight:650;color:var(--teal)}
+.archive-record{border:1px solid var(--border);border-radius:9px;margin:0 0 9px;background:var(--surface)}
+.archive-record summary{padding:15px;cursor:pointer;display:flex;gap:12px;align-items:center;list-style:none}
+.archive-record summary:after{content:'+';font-size:22px;color:var(--teal)}
+.archive-record[open] summary:after{content:'−'}
+.archive-record[open]{border-color:#76a49a}
+.archive-record strong{font:700 21px var(--serif);letter-spacing:-.03em;flex:1}
+.archive-record small{font-size:13px;color:var(--teal-dark);font-weight:600}
+.source-line{display:grid;grid-template-columns:minmax(120px,1fr) 56px minmax(88px,1fr);align-items:center;margin:0 15px;padding:7px 0;border-top:1px dotted var(--border);gap:8px;font-size:13px}
+.source-line b{color:var(--teal-dark)}.source-line span:last-child{font-family:var(--mono);color:var(--dim)}
+.historical .register{min-width:0}
+.historical .footer{font-size:14px;line-height:1.6}
+@media(max-width:700px){.archive-title{margin:24px 0 15px}.archive-title>p{font-size:14px;margin:0}.archive-title br{display:none}.archive-title br:after{content:' '}.history-form{padding:17px}.archive-record summary{flex-wrap:wrap;gap:6px}.archive-record strong{font-size:18px}.source-line{grid-template-columns:minmax(95px,1fr) 38px 1fr;overflow-wrap:anywhere}.archive-record small{max-width:41%}}
+.choice-header .choice-lang{width:auto;max-width:132px;height:auto;appearance:auto}
+.holding-hint{font-size:12px;color:var(--ink-soft);line-height:1.35}
+@media(min-width:961px){.masthead{min-height:158px;padding:15px 0 19px}.masthead h1{font-size:69px}.rail-graphic{max-width:330px}.topbar-inner{min-height:64px}}
+@media(max-width:360px){.topbar-inner{gap:8px}.mode-status{margin-left:0}}
+
+.replay-block {contain:inline-size; margin:0 0 16px; font-size:13px; line-height:1.45}
+.replay-block strong{color:#175749}
+.replay-block select{display:block;width:100%;min-width:0;max-width:100%;margin:6px 0 10px;text-overflow:ellipsis}
+.replay-block summary{cursor:pointer}
+#results-breakdown{margin-top:5px;color:#175149}
+#results-breakdown table{width:100%;border-collapse:collapse;font-size:12px}
+#results-breakdown th,#results-breakdown td{text-align:right;padding:5px 2px;border-bottom:1px solid #d5e2dd}
+#results-breakdown th:first-child{text-align:left}
+#results-breakdown p{font-size:13px;line-height:1.45;margin:8px 0}
+.replay-block .outline{font-size:12px;padding:8px 10px}
+#quick-cases button{border:1px solid var(--border);border-radius:6px;background:white;color:var(--teal);font-weight:600;padding:6px 9px;font-size:12px;cursor:pointer}
+#quick-cases button:hover{background:var(--teal-soft)}
+#quick-cases button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+#quick-cases{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+#custom-search{margin-top:12px}
+#query:read-only{background:#f8f3e9}
+.search-panel,#search-form{min-width:0}
+.sample-row{display:none}
+</style>
+
+
+</head>
+<body>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.9"/><path d="m15 15 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 4.3-7 10-7 10S5 14.3 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><rect x="5" y="6" width="14" height="15" rx="3"/><path d="M10 6V3h4v3M5 14h14m-4 1v2M3 12v6m18-6v6"/></symbol>
+    <symbol id="i-case" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M7 8v11m10-11v11"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4 14v-3a8 8 0 0 1 16 0v3m-16 0h2a2 2 0 0 1 2 2v3H6a2 2 0 0 1-2-2Zm16 0h-2a2 2 0 0 0-2 2v3h2a2 2 0 0 0 2-2Z"/></symbol>
+    <symbol id="i-bottle" viewBox="0 0 24 24"><path d="M9 3h6v4l3 4v8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-8l3-4Zm0 4h6m-9 7h12"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 8V6a2 2 0 0 1 2-2h13v4m2 3V8H5a2 2 0 0 1-2-2v12a2 2 0 0 0 2 2h15v-4m-3-5h4v5h-4a2.5 2.5 0 0 1 0-5Z"/><path d="M17 13.5h.1"/></symbol>
+    <symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 18 0H3Zm9-9V1m0 11v7a2 2 0 0 0 4 0"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 9 5v8l-9 5-9-5V8l9-5Zm-9 5 9 5 9-5m-9 5v8M7.5 5.5l9 5"/></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 6h18v4a2 2 0 1 0 0 4v4H3v-4a2 2 0 1 0 0-4V6Zm12 0v2m0 3v2m0 3v2"/></symbol>
+    <symbol id="i-language" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.4 3.7 5.4 3.7 9s-1 6.6-3.7 9c-2.7-2.4-3.7-5.4-3.7-9s1-6.6 3.7-9Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5m-10 9H4V9h16v8h-3M7 14h10v7H7zm10-3h.5"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <a class="brand" href="#" aria-label="Nishaan home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <rect width="48" height="48" rx="9" fill="currentColor"/>
+          <path d="M14 36V12l20 24V12M20 12l14 17M14 19l14 17" fill="none" stroke="#faf5e9" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="14" cy="10.5" r="2.9" fill="#faf5e9"/><circle cx="34" cy="37.5" r="2.9" fill="#faf5e9"/>
+        </svg>
+        <span class="brand-name">Nishaan<span class="brand-script" lang="hi">निशान</span></span>
+      </a>
+      <a class="archive-link" href="rapid.html">Rapid Metro archive <span>↗</span></a>
+      <span class="mode-status" id="mode-status" role="status"><span class="status-light"></span><span id="mode-status-label">Checking search availability</span></span>
+    </div>
+  </header>
+
+  <main class="frame">
+    <section class="masthead" aria-labelledby="page-title">
+      <div class="masthead-copy">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> STAFF DESK</p>
+        <h1 id="page-title">Lost <em>&amp;</em> Found</h1>
+          <p class="masthead-note">One enquiry across four Mumbai stations · 48 fictional records</p>
+      </div>
+      <div class="rail-graphic" aria-hidden="true">
+        <svg viewBox="0 0 400 140" fill="none">
+          <defs>
+            <pattern id="rail-grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b9aa96" opacity=".5"/></pattern>
+          </defs>
+          <path d="M36 11h359v119H36z" fill="url(#rail-grid)"/>
+          <path d="M13 97h95q21 0 36-15l34-32q15-15 38-15h168" stroke="#c5ae89" stroke-width="2" stroke-dasharray="3 5"/>
+          <path d="M12 87h92q25 0 43-18l29-28q17-17 43-17h166" stroke="#a93226" stroke-width="3"/>
+          <path d="M14 104h99q33 0 53-20l16-16q18-18 45-18h156" stroke="#173f3e" stroke-width="2"/>
+          <circle cx="57" cy="87" r="6.5" fill="#f5f0e6" stroke="#a93226" stroke-width="2.5"/>
+          <circle cx="220" cy="24" r="6.5" fill="#f5f0e6" stroke="#a93226" stroke-width="2.5"/>
+          <circle cx="344" cy="24" r="6.5" fill="#a93226"/>
+          <path d="M57 76v-9M220 14V4m124 30v15" stroke="#a93226" stroke-width="1"/>
+          <rect x="271" y="73" width="108" height="39" rx="3" transform="rotate(-5 271 73)" fill="#f5f0e6" stroke="#756b53" stroke-width="1.1"/>
+          <rect x="276" y="77" width="98" height="31" rx="1" transform="rotate(-5 276 77)" stroke="#756b53" stroke-width=".6" stroke-dasharray="2 2"/>
+          <text x="325" y="94" text-anchor="middle" letter-spacing="2.1" transform="rotate(-5 325 94)" class="rail-stamp">DEMO ROUTE</text>
+        </svg>
+      </div>
+    </section>
+
+    <div class="desk">
+      <section class="ticket search-ticket" aria-labelledby="search-heading">
+        <div class="search-header">
+          <span class="section-mark"><svg class="icon"><use href="#i-search"></use></svg></span>
+          <div>
+            <p class="eyebrow section-kicker">PROPERTY SEARCH</p>
+            <h2 id="search-heading">Describe the item</h2>
+          </div>
+        </div>
+        <form id="search-form">
+          <section class="replay-block" aria-label="Explore the evaluation">
+  <strong>Cross-language · Synthetic top three<br>Param 2 22/24 · BM25 5/24</strong>
+  <details id="results-breakdown">
+    <summary>Compare all results and the volunteer trial</summary>
+    <p>Correct item in the first three, before staff checks. Different languages means the report and the original note used different languages.</p>
+    <table>
+      <thead><tr><th scope="col">Synthetic cases</th><th scope="col">Param 2</th><th scope="col">BM25</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Main · all</th><td>34/36</td><td>17/36</td></tr>
+        <tr><th scope="row">Different languages</th><td>22/24</td><td>5/24</td></tr>
+        <tr><th scope="row">Same language</th><td>12/12</td><td>12/12</td></tr>
+        <tr><th scope="row">Short · all</th><td>43/48</td><td>31/48</td></tr>
+        <tr><th scope="row">Different languages</th><td>31/36</td><td>19/36</td></tr>
+        <tr><th scope="row">Same language</th><td>12/12</td><td>12/12</td></tr>
+      </tbody>
+    </table>
+    <p><b>One Marathi volunteer</b> · Param 2 3/6 · BM25 4/6. Two absent controls were scored separately. All drawings were fictional.</p>
+  </details>
+  <div id="quick-cases"></div>
+  <label id="pick-label" for="replay-picker">Recorded report</label>
+  <select id="replay-picker"><option value="" disabled>Choose a saved case</option></select>
+  <details id="reference"><summary>Reveal expected record</summary><span id="replay-truth"></span></details>
+  <button type="button" id="custom-search" class="outline">Type your own keyword search</button>
+</section><label for="query">Passenger’s description</label>
+          <textarea id="query" name="query" rows="4" maxlength="500" required autocomplete="off" placeholder="A blue bag with a green ribbon tied to the zip…"></textarea>
+          <div class="sample-row">
+            <span>Try a sample</span>
+            <button type="button" data-sample="en" disabled>English</button>
+            <button type="button" data-sample="hi" lang="hi" disabled>हिंदी</button>
+            <button type="button" data-sample="mr" lang="mr" disabled>मराठी</button>
+          </div>
+          <div class="filter-row">
+            <div>
+              <label for="station">Found at</label>
+              <div class="select-control">
+                <select id="station" name="station"><option value="">All stations</option></select>
+                <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+              </div>
+            </div>
+            <div>
+              <label for="category">Category</label>
+              <div class="select-control">
+                <select id="category" name="category"><option value="">All categories</option></select>
+                <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+              </div>
+            </div>
+          </div>
+          <div class="reporting-desk">
+            <label for="reporting-desk">Reporting desk</label>
+            <div class="select-control">
+              <select id="reporting-desk" aria-describedby="reporting-desk-help"><option value="">Any desk</option></select>
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </div>
+            <p id="reporting-desk-help">Desk taking the enquiry. Search results stay the same.</p>
+          </div>
+          <fieldset class="mode-picker" aria-describedby="engine-help">
+            <legend>Search engine</legend>
+            <div class="mode-options">
+              <label>
+                <input type="radio" name="mode" value="semantic" id="semantic-mode" disabled>
+                <span>Param 2</span>
+              </label>
+              <label>
+                <input type="radio" name="mode" value="keyword" id="keyword-mode" checked>
+                <span>Keyword</span>
+              </label>
+            </div>
+            <p id="engine-help">Checking search availability…</p>
+          </fieldset>
+          <button class="primary search-button" id="search-button" type="submit" disabled><span>Search register</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+        </form>
+        <div class="search-foot"><svg class="icon" aria-hidden="true"><use href="#i-language"></use></svg> Offline demo · 136 evaluation reports + 2 human checks + 1 walkthrough. Your input stays on this device.</div>
+      </section>
+
+      <section class="register" aria-labelledby="results-title">
+        <div class="register-header">
+          <div class="register-title">
+            <p class="eyebrow section-kicker">FOUND PROPERTY</p>
+            <h2 id="results-title">Property register</h2>
+          </div>
+          <button id="browse-button" class="outline" type="button" disabled>Browse all<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+        </div>
+        <p id="result-summary" class="result-summary" role="status" tabindex="-1">Loading records…</p>
+        <aside id="coverage" class="detail-alert" role="status" hidden></aside>
+        <div id="narrow" hidden></div>
+        <div id="detail-check" hidden></div>
+        <div id="result-actions" class="result-actions" hidden>
+          <button id="compare-button" class="outline" type="button" hidden></button>
+        </div>
+        <div id="clarification" class="clarification" hidden>
+          <span class="question-mark" aria-hidden="true">?</span>
+          <div><strong>Ask the passenger</strong><p id="clarification-text"></p></div>
+        </div>
+        <details id="comparison" class="comparison" hidden>
+          <summary>Compare both shortlists</summary>
+          <div id="comparison-lists" class="comparison-lists"></div>
+        </details>
+        <section id="lookalikes" class="lookalikes" aria-labelledby="lookalikes-title" hidden>
+          <div class="lookalikes-heading">
+            <h3 id="lookalikes-title">Compare lookalikes</h3>
+            <p id="lookalikes-metric"></p>
+          </div>
+          <div class="passenger-script">
+            <div class="passenger-script-controls">
+              <strong>Ask the passenger</strong>
+              <div class="script-languages" role="group" aria-label="Question language">
+                <button type="button" data-script-language="en" aria-pressed="true">English</button>
+                <button type="button" data-script-language="hi" lang="hi" aria-pressed="false">हिंदी</button>
+                <button type="button" data-script-language="mr" lang="mr" aria-pressed="false">मराठी</button>
+              </div>
+            </div>
+            <p id="passenger-question" aria-live="polite"></p>
+          </div>
+          <p class="lookalikes-staff">Staff reference</p>
+          <div id="lookalikes-records" class="lookalikes-records"></div>
+        </section>
+        <div class="result-list" id="result-list" aria-busy="true"></div>
+        <button id="dismiss-button" class="text-button" type="button" hidden>None of these</button>
+        <div class="verify-note">
+          <svg class="icon" aria-hidden="true"><use href="#i-ticket"></use></svg>
+          <p><strong>Verify in person.</strong> Staff must confirm identifying details before releasing property.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="frame footer">
+    <span><b>Nishaan</b> <span class="footer-dot">/</span> Demonstration desk</span>
+    <span>Fictional records · Unaffiliated with any railway operator</span>
+  </footer>
+
+  <dialog id="verification-dialog" aria-labelledby="ticket-title">
+    <article class="handoff-ticket">
+      <header class="handoff-header">
+        <div>
+          <p class="eyebrow">NISHAAN · STAFF HANDOFF</p>
+          <h2 id="ticket-title">Verification ticket</h2>
+        </div>
+        <form method="dialog">
+          <button class="icon-button" aria-label="Close verification ticket"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+        </form>
+      </header>
+      <div class="handoff-body">
+        <div class="handoff-reference">Record ID <span class="handoff-code" id="ticket-code"></span></div>
+        <p class="handoff-route" id="ticket-route"></p>
+        <dl id="ticket-fields"></dl>
+        <p id="ticket-travel" class="handoff-travel"></p>
+        <p><strong>Manual ownership check.</strong> Staff must ask the passenger to describe a distinguishing feature in person.</p>
+        <p>No claim, transfer, or release has been performed. Keep ownership details private.</p>
+        <p class="handoff-disclaimer">Demonstration only · Fictional property record</p>
+      </div>
+      <footer class="handoff-actions">
+        <button type="button" class="primary" id="print-button"><svg class="icon" aria-hidden="true"><use href="#i-print"></use></svg> Print ticket</button>
+      </footer>
+    </article>
+  </dialog>
+<script>
+'use strict';
+
+var coverageCheck = (() => {
+  // The first column describes the passenger's term. The second contains
+  // compatible structured categories, including names for a future register.
+  const objectTerms = [
+    ['backpack', 'backpack', 'backpacks|rucksack|rucksacks|school bag|hiking bag|pithu bag|बैकपैक|बॅकपॅक|स्कूल बैग|दप्तर|दप्तरात|पाठीवरची पिशवी|पाठीवरच्या पिशवीची'],
+    ['bag', 'backpack handbag', 'bags|बैग|बैगों|बॅग|बॅगेत|बॅगेचा|बॅगेची|बॅगचा|बॅगची|पिशवी|पिशवीची|पिशवीत|thaila|थैला|झोला'],
+    ['suitcase', 'suitcase', 'suitcases|roller case|roller bag|rolling case|rolling bag|spinner case|trolley bag|trolley suitcase|travel case|carry on|carry on bag|briefcase|सूटकेस|सूटकेसचा|सूटकेसची|सुटकेस|सुटकेसची|सुटकेसचा|अटैची|अटॅची|ट्रॉली बैग|ट्रॉली बॅग|attache'],
+    ['lunchbox', 'lunchbox', 'lunchboxes|lunch box|lunch boxes|tiffin|tiffin box|tiffin dabba|food carrier|lunch carrier|dabba|dabbā|टिफिन|टिफ़िन|टिफिन बॉक्स|डबा|डब्याचा|डब्याची|डब्याला|डब्यात|डब्बा|खाने का डब्बा|जेवणाचा डबा'],
+    ['umbrella', 'umbrella', 'umbrellas|brolly|chhatri|chatri|chhata|chata|छाता|छाते|छतरी|छतरीचा|छतरीची|छत्री|छत्रीचा|छत्रीची|छत्रीत|छत्रीला|छतरीला'],
+    ['wallet', 'wallet', 'wallets|billfold|cardholder|card holder|batua|batuwa|बटुआ|बटुए|पाकीट|पाकिटाचा|पाकिटाची|पाकिटात|पाकिटाला'],
+    ['headphones', 'headphones', 'headphone|headset|headsets|हेडफोन|हेडफ़ोन|हेडफोन्स|हेडफोनचा|हेडफोनची|हेडफोनला|हेडफोनच्या|हेडसेट'],
+    ['bottle', 'bottle', 'bottles|water bottle|water bottles|thermos|vacuum flask|water flask|flask|pani ki bottle|पानी की बोतल|पानी की बॉटल|पाण्याची बाटली|बोतल|बोतलें|बॉटल|बॉटलचा|बॉटलची|बाटली|बाटलीत|बाटलीचा|बाटलीची|बाटलीला'],
+    ['handbag', 'handbag', 'handbags|hand bag|shoulder bag|tote bag|tote|हैंडबैग|हँडबॅग|हैंड बैग|हँड बॅग|हाताची पिशवी'],
+    ['purse', 'wallet handbag', 'purses|pouch purse|पर्स|पर्सचा|पर्सची|पर्सला|पर्समध्ये'],
+    ['phone', 'phone', 'phones|smartphone|smartphones|mobile|mobile phone|cell phone|iphone|फोन|फ़ोन|मोबाइल|मोबाईल|मोबाइल फोन|मोबाईल फोन|मोबाईलचा|मोबाइलचा'],
+    ['tablet', 'tablet', 'tablets|ipad|टैबलेट|टॅबलेट|टैब'],
+    ['laptop', 'laptop', 'laptops|notebook computer|लैपटॉप|लॅपटॉप|लॅपटॉपचा'],
+    ['laptop bag', 'laptop-bag', 'laptop case|laptop sleeve|लैपटॉप बैग|लॅपटॉप बॅग'],
+    ['camera', 'camera', 'cameras|digital camera|कैमरा|कॅमेरा|कैमरे'],
+    ['camera case', 'camera-case', 'camera bag|camera pouch|कैमरा बैग|कॅमेरा बॅग'],
+    ['charger', 'charger', 'chargers|phone charger|mobile charger|laptop charger|charging cable|power adapter|चार्जर|फोन चार्जर|मोबाइल चार्जर|चार्जिंग केबल'],
+    ['power bank', 'power-bank', 'powerbank|portable charger|पावर बैंक|पॉवर बँक|पावरबैंक'],
+    ['earbuds', 'earbuds earphones', 'earbud|earphones|earphone|airpods|airpod|wireless buds|ईयरबड|ईयरबड्स|इयरबड्स|ईयरफोन|इयरफोन|एअरपॉड्स'],
+    ['watch', 'watch', 'watches|wristwatch|wrist watch|smartwatch|smart watch|ghadi|ghadiyal|घड़ी|घडी|घड्याळ|घड्याळाचा|घड्याळाची|घड्याळाला'],
+    ['helmet', 'helmet', 'helmets|bicycle helmet|bike helmet|motorcycle helmet|हेलमेट|हेल्मेट|शिरस्त्राण'],
+    ['jacket', 'jacket', 'jackets|coat|coats|blazer|raincoat|rain coat|windbreaker|जैकेट|जॅकेट|जाकीट|कोट|रेनकोट'],
+    ['sweater', 'sweater', 'sweaters|jumper|hoodie|sweatshirt|cardigan|स्वेटर|हुडी'],
+    ['cap', 'hat cap', 'hat|hats|baseball cap|wool hat|beanie|topi|टोपी|टोपीवर|टोपीचा|टोपीची|टोपीला|टोप'],
+    ['scarf', 'scarf', 'scarves|shawl|dupatta|stole|muffler|दुपट्टा|ओढणी|ओढणीचा|स्कार्फ|शाल|मफलर'],
+    ['shirt', 'shirt', 'shirts|t shirt|tee shirt|kurta|कुर्ता|शर्ट|कमीज|क़मीज़|टी शर्ट'],
+    ['shoes', 'shoes', 'shoe|sneakers|trainers|boots|sandals|जूते|जूता|जुते|बूट|चप्पल|सँडल'],
+    ['diary', 'diary', 'diaries|journal|notebook|notepad|डायरी|डायरीत|डायरीमध्ये|नोटबुक|वही|वहीत|वहीची'],
+    ['book', 'book', 'books|textbook|kitab|किताब|किताबें|पुस्तक|पुस्तकात'],
+    ['pen', 'pen', 'pens|pencil|fountain pen|पेन|कलम|पेंसिल|पेन्सिल'],
+    ['belt', 'belt', 'belts|waist belt|kamarband|बेल्ट|कमरबंद|कंबरपट्टा'],
+    ['radio', 'radio', 'radios|transistor radio|रेडियो|रेडिओ|रेडिओच्या'],
+    ['ring', 'ring', 'rings|wedding ring|engagement ring|anguthi|अंगूठी|अंगुठी|अंगठी|अंगठीचा|अंगठीची'],
+    ['necklace', 'necklace', 'necklaces|pendant|माला|गळ्यातली साखळी|नेकलेस|हार|लॉकेट'],
+    ['earring', 'earring', 'earrings|stud earring|बालियां|बाली|झुमका|झुमके|कानातले|कर्णफूल'],
+    ['bracelet', 'bracelet', 'bracelets|bangle|bangles|कंगन|चूड़ी|चूड़ियाँ|बांगडी|ब्रेसलेट'],
+    ['jewellery', 'jewellery jewelry', 'jewelry|jewels|गहने|दागिने|आभूषण'],
+    ['keys', 'keys key', 'key|keyring|key ring|keychain|key chain|car keys|house keys|chabi|chaabi|चाबी|चाबियाँ|चावी|चाव्या|किल्ली|किल्ल्या|किल्लीचा'],
+    ['glasses', 'glasses', 'eyeglasses|spectacles|sunglasses|goggles|reading glasses|chashma|चश्मा|चश्मे|चष्मा|चष्म्याचा|गॉगल'],
+    ['passport', 'passport', 'passports|पासपोर्ट|पारपत्र'],
+    ['identity card', 'identity-card', 'id card|aadhaar card|aadhar card|pan card|driver license|driving licence|driving license|आईडी कार्ड|आधार कार्ड|पहचान पत्र|ओळखपत्र'],
+    ['ticket', 'ticket', 'tickets|train ticket|travel pass|rail pass|तिकीट|टिकट|तिकिट'],
+    ['doll', 'doll', 'dolls|toy|teddy bear|teddy|गुड़िया|गुडिया|बाहुली|खिलौना|खेळणे|टेडी'],
+    ['sports racket', 'racket', 'racket|racquet|badminton racket|tennis racket|बॅडमिंटन रॅकेट|रैकेट|रॅकेट'],
+    ['cricket bat', 'bat', 'cricket bat|बल्ला|क्रिकेट बैट|क्रिकेट बॅट'],
+    ['walking stick', 'walking-stick', 'walking cane|cane|छड़ी|काठी'],
+    ['medicines', 'medicine', 'medicine|pill box|medicine box|medicine pouch|दवा|दवाइयाँ|औषध|औषधं'],
+    ['document folder', 'document-folder', 'folder|document pouch|file folder|दस्तावेज़ की फाइल|फोल्डर|फोल्डरचा'],
+  ];
+
+  // The optional third column is a broader shade that the structured color
+  // can satisfy. Specific query shades still require the specific shade.
+  const colorTerms = [
+    ['black', 'jet black|kaala|kaali|kaale|kala|kali|kale|काला|काली|काले|काळा|काळी|काळे|काळ्या'],
+    ['white', 'off white|safed|pandhra|pandhri|pandhre|सफेद|सफ़ेद|पांढरा|पांढरी|पांढरे|पांढऱ्या|पांढर्‍या'],
+    ['grey', 'gray|sleti|slate grey|slate gray|सलेटी|धूसर|राखाडी|करडा|करडी|करडे|करड्या'],
+    ['charcoal', 'charcoal grey|charcoal gray|गडद राखाडी', 'grey'],
+    ['blue', 'neela|neeli|neele|nila|nili|neel|नीला|नीली|नीले|नील|निळा|निळी|निळे|निळ्या'],
+    ['navy', 'navy blue|dark blue|नेवी ब्लू|गहरा नीला|गहरी नीली|गहरे नीले|गडद निळा|गडद निळी|गडद निळे|गडद निळ्या', 'blue'],
+    ['light blue', 'sky blue|aasmani|आसमानी|आकाशी|फिकट निळा|फिकट निळी|फिकट निळे|फिकट निळ्या', 'blue'],
+    ['green', 'hara|hari|hare|hirva|hirvi|hirve|हरा|हरी|हरे|हिरवा|हिरवी|हिरवे|हिरव्या'],
+    ['red', 'laal|lal|लाल|तांबडा|तांबडी|तांबडे|तांबड्या'],
+    ['yellow', 'peela|peeli|peele|pila|pili|pivla|pivli|पीला|पीली|पीले|पिवळा|पिवळी|पिवळे|पिवळ्या'],
+    ['orange', 'narangi|keshari|नारंगी|संतरी|केशरी'],
+    ['purple', 'violet|baingani|jambhla|jambhli|बैंगनी|जांभळा|जांभळी|जांभळे|जांभळ्या'],
+    ['pink', 'gulabi|गुलाबी'],
+    ['brown', 'bhaura|bhura|bhuri|tapkiri|भूरा|भूरी|भूरे|कत्थई|तपकिरी|तपकीरी'],
+    ['tan', 'हल्का भूरा|फिकट तपकिरी', 'brown'],
+    ['beige', 'बेज|फिकट बदामी'],
+    ['cream', 'ivory|क्रीम'],
+    ['silver', 'silvery|chandi|chanderi|सिल्वर|चांदी|चाँदी|चांदीचा|चांदीची|चंदेरी|रुपेरी'],
+    ['gold', 'golden|sunahra|sunahri|सोनेरी|सुनहरा|सुनहरी|सुनहरे'],
+    ['maroon', 'burgundy|मैरून|मरून|गडद लाल|गहरा लाल', 'red'],
+    ['turquoise', 'teal|firozi|फ़िरोज़ी|फिरोजी'],
+  ];
+
+  const tokens = text => String(text ?? '').normalize('NFKC').toLowerCase()
+    .normalize('NFD').replace(/[\u093c\u200c\u200d]/gu, '').normalize('NFC')
+    .match(/[\p{L}\p{M}\p{N}]+|[.!?,;:।॥]/gu) ?? [];
+
+  function indexTerms(rows) {
+    const index = new Map();
+    for (const [term, aliases, value] of rows) {
+      for (const name of [term, ...aliases.split('|')].filter(Boolean)) {
+        const words = tokens(name);
+        const list = index.get(words[0]) ?? [];
+        list.push({ term, words, value });
+        index.set(words[0], list);
+      }
+    }
+    for (const list of index.values()) list.sort((a, b) => b.words.length - a.words.length);
+    return index;
+  }
+
+  const objects = indexTerms(objectTerms.map(([term, categories, aliases]) => [term, aliases, categories.split(' ')]));
+  const colors = indexTerms(colorTerms);
+  const beforeColor = new Set(tokens(
+    'color colour colored coloured small large medium big tiny old new leather cotton canvas nylon metal plastic folding rigid hard soft shell hardshell softshell ribbed zippered two wheeled four roller rolling wheeled expandable carry on wired wireless travel hiking steel stainless body base main dark light bright ' +
+    'rang ka ki ke wala wali wale chota choti bada badi purana purani chamde ka kagaz ' +
+    'रंग की का के वाली वाला वाले छोटा छोटी छोटे बड़ा बड़ी पुराने पुराना पुरानी कपड़े चमड़े ' +
+    'रंगाचा रंगाची रंगाचे रंगाच्या रंगात छोटा छोटी छोटे मोठा मोठी मोठे जुनं जुना जुनी गडद फिकट हल्का हलकी'
+  ));
+  const afterObject = new Set(tokens(
+    'is was color colour body base main its ka ki ke rang hai tha thi tha रंग का की के है था थी रंगाचा रंगाची रंगाचे रंगाच्या रंगात आहे होतं होती होता'
+  ));
+  const afterColor = new Set(tokens(
+    '. ! ? , ; : । ॥ is was with and hai tha thi has whose aur par lekin hai है था थी थी और पर जिसमें उसमें आहे होती होता होतं आणि त्यावर त्याला ज्यावर आहे'
+  ));
+  const negation = new Set(tokens('no not never nahi nahin nako नही नहीं नाही नव्हती नव्हता नको नसलेला नसलेली'));
+  const conjunction = new Set(tokens('and or aur ya और या किंवा आणि व'));
+  const accentNouns = new Set(tokens(
+    'handle grip strap straps lid cap sticker patch ribbon cord tie tassel thread zip zipper lining sleeve loop thread seam cable wire cover buttons button lock buckle clip clasp pocket band trim edge stripe stripes label ' +
+    'handle dhakkan patta fita feeta dor tag ' +
+    'हैंडल हँडल फीता फीत पट्टा पट्टियाँ पट्टी ढक्कन झाकण झाकणावर तार केबल धागा दोरी कड़ी कडी खिसा खिशात चेन साखळी स्टिकर लेबल बकल'
+  ));
+
+  function mentions(words, index) {
+    const result = [];
+    for (let start = 0; start < words.length; start++) {
+      const entry = index.get(words[start])?.find(({ words: phrase }) =>
+        phrase.every((word, offset) => word === words[start + offset]));
+      if (entry) {
+        const end = start + entry.words.length;
+        result.push({ term: entry.term, value: entry.value, start, end });
+        start = end - 1;
+      }
+    }
+    return result;
+  }
+
+  function isNegated(words, start, end) {
+    return words.slice(Math.max(0, start - 2), start).some(word => negation.has(word)) || negation.has(words[end]);
+  }
+
+  function mainColor(words, object, colorMentions) {
+    // A color must modify the object directly or follow a short color
+    // predicate. Colors elsewhere in a sentence can describe accessories.
+    const matches = colorMentions.filter(color => {
+      if (isNegated(words, color.start, color.end)) return false;
+      if (color.end <= object.start) {
+        const gap = words.slice(color.end, object.start);
+        return gap.length <= 5 && gap.every(word => beforeColor.has(word)) && !accentNouns.has(words[object.end]);
+      }
+      if (color.start >= object.end) {
+        const gap = words.slice(object.end, color.start);
+        return gap.length <= 5 && gap.every(word => afterObject.has(word)) &&
+          (color.end === words.length || afterColor.has(words[color.end]));
+      }
+      return false;
+    });
+    if (matches.length !== 1) return null;
+    const [match] = matches;
+    // A conjunction adjacent to another color can describe either alternatives
+    // or a multicolor body, which the one-color register cannot resolve.
+    if (colorMentions.some(color => (
+      color.end + 1 === match.start && conjunction.has(words[color.end]) ||
+      match.end + 1 === color.start && conjunction.has(words[match.end])
+    ))) return null;
+    return match.term;
+  }
+
+  function hasColor(item, requested) {
+    const words = tokens(item.color);
+    return mentions(words, colors).some(({ term, value, start, end }) =>
+      start === 0 && end === words.length && (term === requested || value === requested));
+  }
+
+  return function coverageCheck(query, records, inventory) {
+    if (!inventory?.length) return null;
+    const words = tokens(query);
+    const namedObjects = mentions(words, objects).filter(object =>
+      !isNegated(words, object.start, object.end) &&
+      // A bare cap can be a hat or a component of a bottle.
+      !(object.term === 'cap' && object.end - object.start === 1 && words[object.start] === 'cap' &&
+        (accentNouns.has(words[object.start - 1]) || mentions(words, objects).some(other => other.term === 'bottle'))));
+    const [object] = namedObjects;
+    if (!object || namedObjects.some(other => other.term !== object.term)) return null;
+
+    const isCategory = item => object.value.includes(tokens(item.category).join('-'));
+    const candidates = (records ?? []).filter(isCategory);
+    const registered = inventory.filter(isCategory);
+    if (registered.length === 0) {
+      return {
+        kind: 'category',
+        message: `The register has no listed entries for “${object.term}”. Verify the item type with the passenger and check the desk log.`,
+      };
+    }
+
+    const colorMentions = mentions(words, colors);
+    const requested = [...new Set(namedObjects.map(mention => mainColor(words, mention, colorMentions)).filter(Boolean))];
+    if (requested.length !== 1 || candidates.some(item => hasColor(item, requested[0]))) return null;
+
+    const source = registered.some(item => hasColor(item, requested[0])) ? 'shortlist' : 'register';
+    return {
+      kind: 'color',
+      message: `No “${object.term}” in this ${source} lists ${requested[0]} as its main color. Verify the body color and identifying details with the passenger.`,
+    };
+  };
+})();
+
+'use strict';
+
+const searchForm = document.querySelector('#search-form');
+const queryInput = document.querySelector('#query');
+const stationSelect = document.querySelector('#station');
+const reportingDesk = document.querySelector('#reporting-desk');
+const categorySelect = document.querySelector('#category');
+const semanticMode = document.querySelector('#semantic-mode');
+const keywordMode = document.querySelector('#keyword-mode');
+const searchButton = document.querySelector('#search-button');
+const browseButton = document.querySelector('#browse-button');
+const resultsTitle = document.querySelector('#results-title');
+const resultSummary = document.querySelector('#result-summary');
+const resultList = document.querySelector('#result-list');
+const resultActions = document.querySelector('#result-actions');
+const clarification = document.querySelector('#clarification');
+const lookalikes = document.querySelector('#lookalikes');
+const passengerQuestion = document.querySelector('#passenger-question');
+const languageButtons = [...document.querySelectorAll('[data-script-language]')];
+const comparison = document.querySelector('#comparison');
+const comparisonLists = document.querySelector('#comparison-lists');
+const compareButton = document.querySelector('#compare-button');
+const dismissButton = document.querySelector('#dismiss-button');
+const ticketDialog = document.querySelector('#verification-dialog');
+
+const languageNames = {
+  en: 'English',
+  hi: 'Hindi',
+  mr: 'Marathi',
+};
+const bagQuestion = {
+  en: 'Where on the bag was anything tied or repaired, if at all? What did that part look like?',
+  hi: 'बैग पर अगर कहीं कुछ बँधा था या उसकी मरम्मत हुई थी, तो वह जगह कहाँ थी और कैसी दिखती थी?',
+  mr: 'पिशवीवर कुठे काही बांधलेलं होतं किंवा दुरुस्त केलेली जागा होती का? असल्यास तो भाग कुठे होता आणि कसा दिसत होता?',
+};
+const verificationQuestions = new Map([
+  ['Backpack', bagQuestion],
+  ['Handbag', bagQuestion],
+  ['Suitcase', {
+    en: 'What stood out about the suitcase handles, wheels, or surface?',
+    hi: 'सूटकेस के हैंडल, पहियों या बाहरी सतह पर क्या खास बात थी?',
+    mr: 'सूटकेसच्या हँडलवर, चाकांवर किंवा बाहेरच्या पृष्ठभागावर काही खास दिसत होतं का?',
+  }],
+  ['Lunchbox', {
+    en: 'How many tiers did your lunchbox have, and how did it close?',
+    hi: 'आपके टिफ़िन में एक के ऊपर एक कितने डिब्बे थे, और वह कैसे बंद होता था?',
+    mr: 'तुमच्या डब्याला किती थर होते आणि तो कसा बंद होत होता?',
+  }],
+  ['Umbrella', {
+    en: 'How did you fasten the strap around your folded umbrella, if it had one?',
+    hi: 'अगर आपकी छतरी में पट्टी थी, तो छतरी मोड़ने के बाद आप उसे कैसे बाँधते थे?',
+    mr: 'छत्रीला पट्टा होता का? असल्यास, छत्री मिटल्यावर तो कसा लावायचा?',
+  }],
+  ['Wallet', {
+    en: 'What did the inside of your wallet look like, and how did the coin pocket close if it had one?',
+    hi: 'आपका बटुआ अंदर से कैसा दिखता था? अगर उसमें सिक्कों की जेब थी, तो वह कैसे बंद होती थी?',
+    mr: 'तुमचं पाकीट आतून कसं दिसत होतं? त्यात नाण्यांचा कप्पा असेल, तर तो कसा बंद करायचात?',
+  }],
+  ['Headphones', {
+    en: 'What did the left and right ear cushions look like? Which side, if any, had a cover?',
+    hi: 'हेडफ़ोन के बाएँ और दाएँ कुशन कैसे दिखते थे? अगर किसी पर कवर था, तो किस तरफ़?',
+    mr: 'हेडफोनचे डावे आणि उजवे कुशन कसे दिसत होते? कव्हर असल्यास ते कोणत्या बाजूला होतं?',
+  }],
+  ['Bottle', {
+    en: 'What did the bottle cap look like, and was there anything attached to it?',
+    hi: 'बोतल का ढक्कन कैसा दिखता था, और क्या उस पर कुछ लगा हुआ था?',
+    mr: 'बाटलीचं झाकण कसं दिसत होतं आणि त्याला काही जोडलेलं होतं का?',
+  }],
+]);
+const generalVerificationQuestion = {
+  en: 'What detail would help you tell your item apart from a similar one?',
+  hi: 'ऐसी कौन-सी खास बात है जिससे आप अपनी चीज़ को वैसी ही दूसरी चीज़ से अलग पहचान सकेंगे?',
+  mr: 'तुमची वस्तू तशाच दुसऱ्या वस्तूपासून ओळखायला कोणती खूण उपयोगी पडेल?',
+};
+const searchSamples = {
+  semantic: {
+    hi: 'मेरे बैग की चेन टूट गई थी, उसकी जगह हरा फीता बाँधा था।',
+    en: "I lost a small roller case. One wheel had already fallen off and there's a yellow triangle by the grip.",
+    mr: 'हरवलेलं पाकीट चामड्याचं आहे. पुढच्या बाजूला दाबून उमटवलेली पानाची छोटी आकृती आहे.',
+  },
+  keyword: {
+    en: 'Navy backpack with a small brass bell',
+    hi: 'सलेटी सूटकेस, पहिया गायब, तिकोना स्टिकर',
+    mr: 'निळी पाठीवरची पिशवी, हिरव्या रंगाची फीत',
+  },
+};
+const itemIcons = new Map([
+  ['Backpack', 'bag'],
+  ['Suitcase', 'case'],
+  ['Lunchbox', 'box'],
+  ['Umbrella', 'umbrella'],
+  ['Wallet', 'wallet'],
+  ['Headphones', 'headphones'],
+  ['Bottle', 'bottle'],
+  ['Handbag', 'bag'],
+]);
+const modeLabels = { semantic: 'Param 2', keyword: 'Keyword' };
+const dateFormatter = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+let configured = false;
+let items = [];
+let request = null;
+let lastSearch = null;
+let comparedLists = new Map();
+let questionLanguage = 'en';
+let currentQuestion = null;
+
+function make(tag, className, content) {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  if (content !== undefined) element.textContent = content;
+  return element;
+}
+
+function icon(name) {
+  const namespace = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(namespace, 'svg');
+  const use = document.createElementNS(namespace, 'use');
+  svg.setAttribute('class', 'icon');
+  svg.setAttribute('aria-hidden', 'true');
+  use.setAttribute('href', `#i-${name}`);
+  svg.append(use);
+  return svg;
+}
+
+function foundDate(item) {
+  const date = new Date(item.date);
+  return Number.isNaN(date.valueOf()) ? item.date : dateFormatter.format(date);
+}
+
+function dataField(label, value) {
+  const field = make('div');
+  field.append(make('dt', '', label), make('dd', '', value));
+  return field;
+}
+
+function showTicket(item) {
+  const desk = reportingDesk.value;
+  document.querySelector('#ticket-code').textContent = item.id;
+  const route = document.querySelector('#ticket-route');
+  route.textContent = desk === item.station ? 'Same-desk verification' : 'Cross-station handoff';
+  route.hidden = !desk;
+  document.querySelector('#ticket-fields').replaceChildren(
+    dataField('Date logged', foundDate(item)),
+    dataField('Desk of enquiry', desk || 'Unspecified'),
+    dataField('Holding desk', item.station),
+  );
+  document.querySelector('#ticket-travel').textContent = `Verify with ${item.station} desk before travel.`;
+  ticketDialog.showModal();
+}
+
+function updateDeskBadge(badge) {
+  const desk = reportingDesk.value;
+  const isRemote = desk !== badge.dataset.holdingDesk;
+  badge.hidden = !desk;
+  badge.classList.toggle('is-remote', isRemote);
+  badge.textContent = desk ? (isRemote ? 'Remote desk' : 'Same desk') : '';
+}
+
+function resultCard(item, index) {
+  const card = make('details', `result-card turn-${index % 3 + 1}`);
+  const summary = make('summary');
+  const mark = make('span', 'item-mark');
+  mark.append(icon(itemIcons.get(item.category) ?? 'box'));
+  const content = make('span', 'item-content');
+  const meta = make('span', 'item-meta');
+  const station = make('span', 'item-station');
+  station.append(icon('pin'), make('span', '', item.station));
+  const separator = make('i');
+  separator.setAttribute('aria-hidden', 'true');
+  meta.append(station, separator, make('span', 'item-meta-tag', languageNames[item.lang] ?? item.lang));
+  const deskBadge = make('span', 'desk-badge');
+  deskBadge.dataset.holdingDesk = item.station;
+  updateDeskBadge(deskBadge);
+  meta.append(deskBadge);
+  content.append(make('span', 'item-title', item.title), meta);
+  const aside = make('span', 'item-aside');
+  aside.append(make('span', 'item-id', item.id), icon('chevron'));
+  summary.append(mark, content, aside);
+
+  const detail = make('div', 'item-detail');
+  const description = make('p', 'item-text', item.text);
+  description.lang = item.lang;
+  const fields = make('dl', 'detail-data');
+  fields.append(dataField('Category', item.category), dataField('Color', item.color), dataField('Date logged', foundDate(item)));
+  const identifier = make('p', 'item-text', item.feature);
+  const identifierLabel = make('strong', '', 'Distinguishing detail. ');
+  identifier.prepend(identifierLabel);
+  const handoffButton = make('button', 'outline', 'Open verification ticket');
+  handoffButton.type = 'button';
+  handoffButton.prepend(icon('ticket'));
+  handoffButton.addEventListener('click', () => showTicket(item));
+  detail.append(description, fields, identifier, handoffButton);
+  card.append(summary, detail);
+  return card;
+}
+
+function emptyState(message) {
+  const empty = make('div', 'empty-state', message);
+  empty.prepend(icon('search'));
+  return empty;
+}
+
+function renderRecords(records) {
+  const cards = records.map(resultCard);
+  resultList.replaceChildren(...cards);
+  return cards;
+}
+
+function report(text, error = false) {
+  resultSummary.textContent = text;
+  resultSummary.classList.toggle('is-error', error);
+}
+
+function clearTools() {
+  document.querySelector('#coverage').hidden = true;
+  document.querySelector('#narrow').hidden = true;
+  document.querySelector('#detail-check').hidden = true;
+  clarification.hidden = true;
+  lookalikes.hidden = true;
+  document.querySelector('.lookalike-reveal')?.remove();
+  resultActions.hidden = true;
+  compareButton.hidden = true;
+  dismissButton.hidden = true;
+  comparison.hidden = true;
+  comparison.open = false;
+}
+
+function refineButton() {
+  const button = make('button', 'outline', 'Refine search');
+  button.type = 'button';
+  button.addEventListener('click', () => queryInput.focus());
+  return button;
+}
+
+function showNoMatch(message) {
+  const state = emptyState(message);
+  const controls = make('div', 'empty-actions');
+  const browse = make('button', 'outline', 'Browse all records');
+  browse.type = 'button';
+  browse.disabled = items.length === 0;
+  browse.addEventListener('click', () => showRegister(true, true));
+  controls.append(refineButton(), browse);
+  state.append(controls);
+  resultList.replaceChildren(state);
+}
+
+function stopSearch() {
+  request?.abort();
+  request = null;
+  resultList.setAttribute('aria-busy', 'false');
+  searchButton.disabled = false;
+  searchButton.querySelector('span').textContent = 'Search register';
+}
+
+function showRegister(all, moveFocus = false) {
+  stopSearch();
+  clearTools();
+  lastSearch = null;
+  comparedLists.clear();
+  resultsTitle.textContent = 'Property register';
+  const exampleIds = ['NS-003', 'NS-011', 'NS-019'];
+  const preview = exampleIds.map(id => items.find(item => item.id === id)).filter(Boolean);
+  const records = all ? items : [...new Set([...preview, ...items])].slice(0, 3);
+  browseButton.disabled = !items.length || all;
+  report(records.length
+    ? `${all ? records.length : `${records.length} of ${items.length}`} fictional records`
+    : 'The register is empty.');
+  renderRecords(records);
+  if (!records.length) resultList.replaceChildren(emptyState('No property records available.'));
+  if (moveFocus) resultSummary.focus({ preventScroll: !matchMedia('(max-width: 700px)').matches });
+}
+
+function clarify(records) {
+  const [first, second] = records;
+  if (!second) return;
+  let question;
+  if (first.category !== second.category) {
+    question = 'What kind of item was it? Ask the passenger to describe its shape or purpose.';
+  } else if (first.color !== second.color) {
+    question = 'What was the main color of the item?';
+  }
+  if (question) {
+    document.querySelector('#clarification-text').textContent = question;
+    clarification.hidden = false;
+  }
+}
+
+function showPassengerQuestion() {
+  passengerQuestion.lang = questionLanguage;
+  passengerQuestion.textContent = currentQuestion[questionLanguage];
+  for (const button of languageButtons) {
+    button.setAttribute('aria-pressed', String(button.dataset.scriptLanguage === questionLanguage));
+  }
+}
+
+function showLookalikes(matches, mode, cards) {
+  const [first] = matches;
+  if (!first) return false;
+  const category = first.item.category;
+  let indices = matches.slice(0, 3).map((match, index) => index)
+    .filter(index => matches[index].item.category === category);
+  if (indices.length < 2) {
+    const challengerIndex = matches.slice(0, 5).findIndex((match, index) =>
+      index > 0 && match.item.category === category);
+    if (challengerIndex < 0) return false;
+    indices = [0, challengerIndex];
+  }
+
+  const scoreLabel = mode === 'semantic' ? 'Cosine similarity' : 'BM25 score';
+  document.querySelector('#lookalikes-metric').textContent = `${category} · ${scoreLabel}`;
+  currentQuestion = verificationQuestions.get(category) ?? generalVerificationQuestion;
+  showPassengerQuestion();
+
+  const featureLines = [];
+  const entries = indices.map(index => {
+    const { item, score } = matches[index];
+    const entry = make('div', 'lookalike-record');
+    const heading = make('div', 'lookalike-record-heading');
+    heading.append(
+      make('strong', '', item.id),
+      make('span', 'lookalike-score', Number.isFinite(score) ? score.toFixed(4) : 'Score unavailable'),
+    );
+    const open = make('button', 'text-button', 'View record');
+    open.type = 'button';
+    open.setAttribute('aria-label', `View record ${item.id}`);
+    open.addEventListener('click', () => {
+      const card = cards[index];
+      card.open = true;
+      card.querySelector('summary').focus();
+    });
+    const feature = make('p', 'lookalike-feature', item.feature);
+    feature.hidden = true;
+    featureLines.push(feature);
+    entry.append(heading, make('span','holding-hint',item.station+' · '+item.title), feature, open);
+    return entry;
+  });
+  const reveal = make('div', 'lookalike-reveal');
+  const revealButton = make('button', 'outline', 'Show distinguishing details');
+  revealButton.type = 'button';
+  revealButton.addEventListener('click', () => {
+    for (const line of featureLines) line.hidden = false;
+    reveal.hidden = true;
+    featureLines[0].tabIndex = -1;
+    featureLines[0].focus();
+  });
+  reveal.append(revealButton, make('span', '', 'Ask the passenger the question first.'));
+  const records = document.querySelector('#lookalikes-records');
+  records.dataset.count = String(entries.length);
+  records.replaceChildren(...entries);
+  records.after(reveal);
+  lookalikes.hidden = false;
+  return true;
+}
+
+
+for (const button of languageButtons) {
+  button.addEventListener('click', () => {
+    questionLanguage = button.dataset.scriptLanguage;
+    const picker=document.querySelector('#narrow:not([hidden]) select');
+    if(picker) {picker.value=questionLanguage;picker.dispatchEvent(new Event('change'));}
+    else showPassengerQuestion();
+  });
+}
+
+function compareShortlists(mode) {
+  if (!configured) return;
+  const alternate = mode === 'semantic' ? 'keyword' : 'semantic';
+  compareButton.textContent = `Try ${modeLabels[alternate]}`;
+  updateCompareButton();
+  compareButton.hidden = false;
+  resultActions.hidden = false;
+  if (comparedLists.size < 2) return;
+
+  const columns = Object.keys(modeLabels).map(key => {
+    const column = make('div');
+    const records = comparedLists.get(key);
+    column.append(make('strong', '', modeLabels[key]));
+    if (!records.length) {
+      column.append(make('p', '', 'No records'));
+      return column;
+    }
+    const list = make('ol');
+    for (const item of records) list.append(make('li', '', `${item.id} · ${item.title}`));
+    column.append(list);
+    return column;
+  });
+  comparisonLists.replaceChildren(...columns);
+  comparison.hidden = false;
+  comparison.open = true;
+}
+
+function formValues() {
+  const values = { query: queryInput.value.trim() };
+  if (stationSelect.value) values.station = stationSelect.value;
+  if (categorySelect.value) values.category = categorySelect.value;
+  return values;
+}
+
+function hasSameFilters(first, second) {
+  return first && second
+    && first.query === second.query
+    && first.station === second.station
+    && first.category === second.category;
+}
+
+function updateCompareButton() {
+  compareButton.disabled = !hasSameFilters(lastSearch, formValues());
+}
+
+// This is a literal reading aid for staff. It never filters or changes a ranking.
+function checkDetails(query,records) {
+  const panel=document.querySelector('#detail-check');
+  const words=text=>(text.normalize('NFC').toLowerCase().match(/[\p{L}\p{M}\p{N}]+(?:[-/][\p{L}\p{M}\p{N}]+)*/gu) || []);
+  const terms=[...new Set(words(query))];
+  const notes=records.map(item=>new Set(words([item.title,item.feature,item.text].join(' '))));
+  const hits=term=>records.filter((_,i)=>notes[i].has(term)).map(record=>record.id);
+  const warnings=[];
+  for(const term of terms) {
+    if(term.length>=5 && /[a-z]/.test(term) && /[0-9]/.test(term) && !hits(term).length)
+      warnings.push('No shortlisted record mentions '+term.toUpperCase()+' exactly.');
+  }
+  for(const [claim,other] of [['wired','wireless'],['wireless','wired']]){
+    if(terms.includes(claim) && !terms.includes(other) && notes[0].has(other) && !notes[0].has(claim))
+      warnings.push('Your report says “'+claim+'”. The first record ('+records[0].id+') says “'+other+'”.');
+  }
+  panel.replaceChildren();
+  panel.hidden=!terms.length;
+  if(warnings.length) panel.append(make('p','detail-alert',warnings.join(' ')+' Check with the holding desk.'));
+  const details=make('details');
+  details.append(make('summary','','Check a word against the shortlist'));
+  const controls=make('div','word-controls');
+  const answer=make('p','word-answer','Select a word to check exact wording. Other languages and spellings can differ.');
+  answer.setAttribute('aria-live','polite');
+  for(const term of terms){
+    const chip=make('button','outline',term);
+    chip.type='button';
+    chip.setAttribute('aria-pressed','false');
+    chip.addEventListener('click',()=>{
+      for(const button of controls.children) button.setAttribute('aria-pressed',String(button===chip));
+      const ids=hits(term);
+      answer.textContent=ids.length
+        ? '“'+term+'” appears in '+ids.join(', ')+'. Read each note in context and verify in person.'
+        : 'No exact “'+term+'” in these records. Check for another language or spelling, then ask staff to inspect the item.';
+    });
+    controls.append(chip);
+  }
+  details.append(controls,answer);
+  panel.append(details);
+}
+
+// Optional, user-directed filtering of the visible results. Scores and full-rank metrics stay intact.
+const categoryLabels = {
+  Backpack:['दप्तर','पिट्ठू बैग'], Suitcase:['सुटकेस','सूटकेस'], Lunchbox:['डबा','टिफ़िन'],
+  Wallet:['पाकीट','बटुआ'], Umbrella:['छत्री','छाता'], Bottle:['बाटली','बोतल'],
+  Headphones:['हेडफोन','हेडफ़ोन'],Handbag:['पर्स','हैंडबैग']
+};
+function narrowResults(matches,mode) {
+  const panel=document.querySelector('#narrow');
+  const all=matches.map(x=>x.item);
+  const choices=[...new Set(all.map(i=>i.category))].sort();
+  panel.replaceChildren();
+  if(choices.length<2) return;
+  panel.hidden=false;
+  const line=make('div','choice-line');
+  const explanation=make('p','choice-note');
+  const question=make('strong','','Confirm item type');
+  function renderLabels() {
+    const lang=questionLanguage;
+    question.textContent=lang==='mr'?'वस्तू कोणती होती?':lang==='hi'?'कौन सी चीज़ खोई थी?':'Confirm item type';
+    for(const chip of line.children){
+      const category=chip.dataset.type;
+      const local=categoryLabels[category]?.[lang==='hi'?1:0];
+      chip.textContent=category ? (lang==='en'?category:local+' · '+category) : lang==='mr'?'सर्व':lang==='hi'?'सभी':'All';
+    }
+  }
+  for(const type of ['',...choices]){
+    const chip=make('button','category-chip');
+    chip.type='button';chip.dataset.type=type;chip.setAttribute('aria-pressed',String(type===''));
+    chip.addEventListener('click',()=>{
+      for(const btn of line.children) btn.setAttribute('aria-pressed',String(btn===chip));
+      const chosen=matches.filter(x=>!type || x.item.category===type);
+      clarification.hidden=lookalikes.hidden=true;
+      document.querySelector('.lookalike-reveal')?.remove();
+      const cards=renderRecords(chosen.map(m=>m.item));
+      if(!showLookalikes(chosen,mode,cards)) clarify(chosen.map(m=>m.item));
+      if(type && chosen.length===1){
+        currentQuestion=verificationQuestions.get(type) ?? generalVerificationQuestion;
+        clarification.hidden=false;
+        document.querySelector('#clarification-text').textContent=currentQuestion[questionLanguage];
+      }
+      explanation.textContent=type ? 'Showing '+chosen.length+' of '+all.length+' original leads. Full-list warnings and word checks still apply.' : 'All original leads in ranked order.';
+    });
+    line.append(chip);
+  }
+  const locale=make('select','choice-lang');
+  locale.setAttribute('aria-label','Shortlist language');
+  locale.append(new Option('मराठी','mr'),new Option('हिंदी','hi'),new Option('English','en'));
+  locale.value=questionLanguage;
+  locale.addEventListener('change',()=>{
+    questionLanguage=locale.value;
+    renderLabels();
+    if(!lookalikes.hidden) showPassengerQuestion();
+    if(!clarification.hidden && currentQuestion && line.querySelector('[aria-pressed=true]').dataset.type)
+      document.querySelector('#clarification-text').textContent=currentQuestion[questionLanguage];
+  });
+  const head=make('div','choice-header');
+  head.append(question,locale);
+  explanation.textContent='Choose a category within these '+all.length+' leads. The original order stays the same.';
+  panel.append(head,line,explanation);
+  renderLabels();
+}
+
+function showShortlist(matches, records, mode) {
+  const alertBox = document.querySelector('#coverage');
+  const coverage = coverageCheck(lastSearch.query,records,items);
+  alertBox.hidden = !coverage;
+  alertBox.textContent = coverage?.message || '';
+  resultsTitle.textContent = 'Search shortlist';
+  report(`${modeLabels[mode]} · ${records.length} possible ${records.length === 1 ? 'record' : 'records'} · The item may be absent. Verify independently.`);
+  if (records.length) {
+    checkDetails(lastSearch.query,records);
+    narrowResults(matches, mode);
+    const cards = renderRecords(records);
+    if (!showLookalikes(matches, mode, cards)) clarify(records);
+  } else {
+    showNoMatch('Try another identifying detail or browse the register.');
+  }
+  dismissButton.hidden = !records.length;
+  compareShortlists(mode);
+}
+
+async function search(values, mode, focusResults = true) {
+  request?.abort();
+  const activeRequest = new AbortController();
+  if (queryInput.lang==='mr' || queryInput.lang==='hi') questionLanguage=queryInput.lang;
+  request = activeRequest;
+  if (!hasSameFilters(lastSearch, values)) comparedLists = new Map();
+  lastSearch = { ...values, mode };
+  clearTools();
+  browseButton.disabled = !items.length;
+  searchButton.disabled = true;
+  searchButton.querySelector('span').textContent = 'Searching…';
+  resultsTitle.textContent = 'Search shortlist';
+  report(`Searching with ${modeLabels[mode]}…`);
+  resultList.setAttribute('aria-busy', 'true');
+  resultList.replaceChildren();
+  try {
+    const response = await localRequest('/api/search', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ...values, mode }),
+      signal: activeRequest.signal,
+    });
+    if (request !== activeRequest) return;
+    const payload = await response.json();
+    if (request !== activeRequest) return;
+    if (!response.ok || !Array.isArray(payload.results) || !Object.hasOwn(modeLabels, payload.mode)) throw new Error('Search unavailable');
+    const records = payload.results.map(result => result.item);
+    comparedLists.set(payload.mode, records);
+    showShortlist(payload.results, records, payload.mode);
+    if (payload.signal === 'review' && records.length) {
+      if(document.querySelector('#coverage').hidden) report('Possible matches only — none confirmed. Check a detail the passenger states before releasing anything.');
+      else {resultsTitle.textContent='Check the description';report('The shortlist may be misleading. Ask for another detail before proceeding.',true);}
+    } else if (payload.signal === 'weak') {
+      resultsTitle.textContent = 'No strong match';
+      report('Weak evidence. The item may be absent. Ask for another detail before using the leads below.', true);
+    } else if (payload.signal === 'unrated') {
+      report(modeLabels[payload.mode] + ' · Unverified leads. The item may be absent.');
+    }
+  } catch {
+    if (request !== activeRequest) return;
+    report(mode === 'semantic' ? 'Param 2 could not complete this search.' : 'Keyword search could not be completed.', true);
+    showNoMatch(mode === 'semantic' ? 'Try Keyword, refine the description, or browse the register.' : 'Try searching again or browse the register.');
+    compareShortlists(mode);
+  } finally {
+    if (request === activeRequest) {
+      stopSearch();
+      if (focusResults && !ticketDialog.open) resultSummary.focus({ preventScroll: !matchMedia('(max-width: 700px)').matches });
+    }
+  }
+}
+
+function addFilterOptions(select, property) {
+  const options = [...new Set(items.map(item => item[property]))].sort((a, b) => a.localeCompare(b));
+  select.append(...options.map(value => new Option(value, value)));
+}
+
+async function initialize() {
+  try {
+    const response = await localRequest('/api/info');
+    const info = await response.json();
+    if (!response.ok || !Array.isArray(info.items)) throw new Error('Register unavailable');
+    items = info.items;
+    configured = info.configured === true;
+    addFilterOptions(stationSelect, 'station');
+    addFilterOptions(reportingDesk, 'station');
+    addFilterOptions(categorySelect, 'category');
+    semanticMode.disabled = !configured;
+    semanticMode.checked = configured;
+    keywordMode.checked = !configured;
+    document.querySelector('#mode-status').classList.toggle('is-online', configured);
+    document.querySelector('#mode-status-label').textContent = configured ? 'Param 2 configured' : 'Keyword preview • Param 2 offline';
+    document.querySelector('#engine-help').textContent = configured
+      ? 'Switch engines to compare the same description.'
+      : 'Keyword preview matches terms in the original text.';
+    for (const button of document.querySelectorAll('[data-sample]')) button.disabled = false;
+    showRegister(false);
+  } catch {
+    resultList.setAttribute('aria-busy', 'false');
+    document.querySelector('#mode-status-label').textContent = 'Register unavailable';
+    document.querySelector('#engine-help').textContent = 'Search is unavailable while the register is offline.';
+    report('The property register could not load.', true);
+    const state = emptyState('Retry loading the register.');
+    const retryWrap = make('div', 'empty-actions');
+    const retry = make('button', 'outline', 'Retry');
+    retry.type = 'button';
+    retry.addEventListener('click', initialize, { once: true });
+    retryWrap.append(retry);
+    state.append(retryWrap);
+    resultList.replaceChildren(state);
+  }
+}
+
+queryInput.addEventListener('input', () => {
+  queryInput.setCustomValidity('');
+  queryInput.removeAttribute('lang');
+  updateCompareButton();
+});
+stationSelect.addEventListener('change', updateCompareButton);
+reportingDesk.addEventListener('change', () => {
+  for (const badge of resultList.querySelectorAll('.desk-badge')) updateDeskBadge(badge);
+});
+categorySelect.addEventListener('change', updateCompareButton);
+searchForm.addEventListener('submit', event => {
+  event.preventDefault();
+  const values = formValues();
+  if (!values.query) {
+    queryInput.setCustomValidity('Enter a description to search.');
+    queryInput.reportValidity();
+    return;
+  }
+  search(values, semanticMode.checked ? 'semantic' : 'keyword');
+});
+
+for (const button of document.querySelectorAll('[data-sample]')) {
+  button.addEventListener('click', () => {
+    const language = button.dataset.sample;
+    queryInput.setCustomValidity('');
+    questionLanguage=language;
+    queryInput.value = searchSamples[semanticMode.checked ? 'semantic' : 'keyword'][language];
+    queryInput.lang = language;
+    stationSelect.value = '';
+    categorySelect.value = '';
+    updateCompareButton();
+    queryInput.focus();
+  });
+}
+
+for (const radio of [semanticMode, keywordMode]) {
+  radio.addEventListener('change', () => {
+    const values = formValues();
+    if (hasSameFilters(lastSearch, values)) search(values, radio.value, false);
+  });
+}
+
+compareButton.addEventListener('click', () => {
+  const { mode, ...values } = lastSearch;
+  const next = mode === 'semantic' ? keywordMode : semanticMode;
+  next.checked = true;
+  search(values, next.value);
+});
+
+browseButton.addEventListener('click', () => showRegister(true, true));
+dismissButton.addEventListener('click', () => {
+  stopSearch();
+  clearTools();
+  lastSearch = null;
+  comparedLists.clear();
+  report('Shortlist cleared.');
+  showNoMatch('Ask the passenger for another identifying detail or browse the register.');
+  resultSummary.focus({ preventScroll: true });
+});
+document.querySelector('#print-button').addEventListener('click', () => window.print());
+
+
+const inventory = [{"id":"NS-001","title":"Navy backpack","text":"गडद निळी पाठीवरची पिशवी जमा झाली. मुख्य कप्प्याच्या साखळीची ओढणी तुटली आहे. साखळी ओढता यावी म्हणून त्याच जागी हिरव्या रंगाची फीत बांधलेली आहे.","lang":"mr","station":"Dadar","date":"2026-12-16","category":"Backpack","color":"Navy","feature":"Green ribbon replaces the broken main zip pull"},{"id":"NS-002","title":"Navy backpack","text":"गहरे नीले रंग का स्कूल बैग मिला। ऊपर की ज़िप ठीक है। बगल की पानी वाली जेब पर हरे कपड़े का चौकोर टुकड़ा सिलकर छेद बंद किया गया है।","lang":"hi","station":"Dadar","date":"2026-12-16","category":"Backpack","color":"Navy","feature":"Square green patch over a tear in the bottle pocket"},{"id":"NS-003","title":"Navy backpack","text":"A dark navy backpack with two compartments. A small brass bell hangs from the front zip. The stitching at the base of the left shoulder strap has come loose.","lang":"en","station":"Bandra","date":"2026-12-16","category":"Backpack","color":"Navy","feature":"Brass bell on the front zip"},{"id":"NS-004","title":"Navy backpack","text":"गडद निळे दप्तर मिळाले. पुढच्या खिशाची साखळी ओढायला केशरी फीत बांधली आहे. आत वही ठेवायच्या कप्प्याला करड्या रंगाचे अस्तर आहे.","lang":"mr","station":"Dadar","date":"2026-12-15","category":"Backpack","color":"Navy","feature":"Orange ribbon on the front zip"},{"id":"NS-005","title":"Navy backpack","text":"गहरे नीले रंग का पीठू बैग जमा हुआ। दाएँ कंधे वाली पट्टी पर हरे रंग का फीता बँधा है। बैग की दोनों ज़िपों पर धातु की अपनी पकड़ लगी है।","lang":"hi","station":"Andheri","date":"2026-12-16","category":"Backpack","color":"Navy","feature":"Green ribbon tied to the right shoulder strap"},{"id":"NS-006","title":"Blue backpack","text":"A bright blue backpack with a torn main zip tab and a grey shoelace knotted through the slider in its place. The bag has a reflective band just above the base.","lang":"en","station":"Borivali","date":"2026-12-17","category":"Backpack","color":"Blue","feature":"Grey shoelace replaces the main zip tab"},{"id":"NS-007","title":"Grey suitcase","text":"करड्या रंगाची छोटी चाकांची सुटकेस मिळाली. वरच्या हाताळणीला लाल कापडाची गुंडाळी आहे. एका कोपऱ्यावर पांढऱ्या रंगाची रेघ आहे.","lang":"mr","station":"Andheri","date":"2026-12-15","category":"Suitcase","color":"Grey","feature":"Red cloth wrapped around the top handle"},{"id":"NS-008","title":"Grey suitcase","text":"सलेटी रंग का छोटा सूटकेस मिला। उसका एक पहिया गायब है और ऊपर के हत्थे के पास पीले रंग का तिकोना स्टिकर चिपका है।","lang":"hi","station":"Borivali","date":"2026-12-15","category":"Suitcase","color":"Grey","feature":"Missing wheel and yellow triangular sticker"},{"id":"NS-009","title":"Grey suitcase","text":"Small grey wheeled suitcase with a hard shell. One corner has a crescent-shaped dent, and the telescoping handle has a loop of black cord around it.","lang":"en","station":"Bandra","date":"2026-12-17","category":"Suitcase","color":"Grey","feature":"Crescent-shaped dent on a corner"},{"id":"NS-010","title":"Grey suitcase","text":"कठीण आवरणाची करडी सुटकेस. बाहेर निघणाऱ्या दांड्याचे बटण बसत नाही. बाजूच्या हाताळणीला निळ्या लोकरीचा छोटा गोंडा लावलेला आहे.","lang":"mr","station":"Dadar","date":"2026-12-15","category":"Suitcase","color":"Grey","feature":"Blue wool tassel on the side handle"},{"id":"NS-011","title":"Grey suitcase","text":"चार पहियों वाला सलेटी सूटकेस है। खोलने की कुंडियों के बीच एक गोल चाँदी जैसा स्टिकर है, जिस पर उभरा हुआ सितारा बना है।","lang":"hi","station":"Borivali","date":"2026-12-17","category":"Suitcase","color":"Grey","feature":"Round silver sticker with a raised star"},{"id":"NS-012","title":"Charcoal suitcase","text":"Charcoal cabin suitcase with a hard shell and four wheels. The lower edge has a shallow burn mark shaped like a long oval. A piece of clear tape covers the mark.","lang":"en","station":"Andheri","date":"2026-12-16","category":"Suitcase","color":"Charcoal","feature":"Long oval burn mark under clear tape"},{"id":"NS-013","title":"Steel lunchbox","text":"गोल पोलादी डबा आहे. झाकणावर निळ्या रंगाचा छोटा मासा रंगवला आहे. आत दोन डबे एकावर एक बसतात.","lang":"mr","station":"Bandra","date":"2026-12-17","category":"Lunchbox","color":"Silver","feature":"Small blue fish painted on the lid"},{"id":"NS-014","title":"Steel lunchbox","text":"गोल स्टील का खाने का डिब्बा मिला। ऊपर की छोटी कटोरी के किनारे पर दाँत जैसा उभार है और बाहर के ढक्कन पर एक जगह धँसी हुई है।","lang":"hi","station":"Dadar","date":"2026-12-16","category":"Lunchbox","color":"Silver","feature":"Tooth-like protrusion on the inner bowl rim"},{"id":"NS-015","title":"Steel lunchbox","text":"A round stainless steel lunch carrier with three stacked tiers. One side clasp was replaced with a bent piece of copper wire.","lang":"en","station":"Andheri","date":"2026-12-16","category":"Lunchbox","color":"Silver","feature":"Bent copper wire used as a side clasp"},{"id":"NS-016","title":"Steel lunchbox","text":"गोल पोलादी डब्याच्या झाकणावर तीन जांभळे ठिपके आहेत. दोन डबे एकमेकांत बसतात. खालच्या डब्याची कड किंचित वाकली आहे.","lang":"mr","station":"Borivali","date":"2026-12-15","category":"Lunchbox","color":"Silver","feature":"Three purple dots on the lid, two tiers"},{"id":"NS-017","title":"Steel lunchbox","text":"गोल स्टील का टिफिन है। ऊपर तीन बैंगनी बिंदु बने हैं। भीतर तीन खाने एक दूसरे पर रखे जाते हैं और नीचे वाले खाने में अलग से एक छोटी चम्मच फँसती है।","lang":"hi","station":"Andheri","date":"2026-12-17","category":"Lunchbox","color":"Silver","feature":"Three purple dots on the lid, three tiers with spoon slot"},{"id":"NS-018","title":"Steel lunchbox","text":"A round steel food container with a flat lid. A short length of blue rubber tubing covers the metal carry handle. There is only one food compartment.","lang":"en","station":"Bandra","date":"2026-12-15","category":"Lunchbox","color":"Silver","feature":"Blue rubber tubing on the carry handle"},{"id":"NS-019","title":"Black folding umbrella","text":"काळी घडीची छत्री मिळाली. मुठीच्या टोकाला पिवळ्या दोरीचे मनगटी कडे आहे. छत्रीचे एक टोक हाताने बांधून ठेवले आहे.","lang":"mr","station":"Dadar","date":"2026-12-17","category":"Umbrella","color":"Black","feature":"Yellow cord wrist loop on the handle"},{"id":"NS-020","title":"Black folding umbrella","text":"काले रंग की छोटी छतरी है। बीच की एक तीली पर तार लपेटकर जोड़ बनाया गया है और उस जगह पर सफेद धागे की गाँठ भी है।","lang":"hi","station":"Borivali","date":"2026-12-16","category":"Umbrella","color":"Black","feature":"Wire splice and white thread knot on one rib"},{"id":"NS-021","title":"Black folding umbrella","text":"Folding black umbrella with a blue star sticker on the end of its handle. The fabric wrap has a press stud, and a white thread is stitched around the canopy edge.","lang":"en","station":"Andheri","date":"2026-12-16","category":"Umbrella","color":"Black","feature":"Blue star sticker and press-stud wrap"},{"id":"NS-022","title":"Black folding umbrella","text":"काळ्या घडीच्या छत्रीच्या कापडावर तळाशी लाल रंगाचा त्रिकोणी तुकडा शिवला आहे. मूठ साधी असून तिच्या टोकाला दोरी नाही.","lang":"mr","station":"Bandra","date":"2026-12-15","category":"Umbrella","color":"Black","feature":"Triangular red patch sewn near canopy edge"},{"id":"NS-023","title":"Black folding umbrella","text":"काली तह वाली छतरी मिली। काले हत्थे के सिरे पर नीले सितारे का स्टिकर है। इसे लपेटकर रखने वाली पट्टी काँटे और फंदे से चिपकती है।","lang":"hi","station":"Dadar","date":"2026-12-15","category":"Umbrella","color":"Black","feature":"Blue star sticker and hook-and-loop wrap"},{"id":"NS-024","title":"Black folding umbrella","text":"A compact black umbrella that closes into a matching sleeve. A narrow strip of metallic silver tape runs down the inside of one panel from the tip to the hem.","lang":"en","station":"Borivali","date":"2026-12-17","category":"Umbrella","color":"Black","feature":"Silver tape down the inside of one canopy panel"},{"id":"NS-025","title":"Brown wallet","text":"तपकिरी रंगाचे घडीचे पाकीट. डाव्या कोपऱ्याचे शिवण निघाल्याने ते जाड पांढऱ्या धाग्याने पुन्हा शिवले आहे. नाण्यांचा कप्पा आतल्या बाजूला आहे.","lang":"mr","station":"Andheri","date":"2026-12-15","category":"Wallet","color":"Brown","feature":"Left corner repaired with thick white thread"},{"id":"NS-026","title":"Brown wallet","text":"भूरे रंग का दो तह वाला बटुआ है। बाहर नीचे दाईं ओर बारिश की बूँद जैसा गहरा निशान है। सिक्कों की जेब भीतर की ओर खुलती है।","lang":"hi","station":"Dadar","date":"2026-12-16","category":"Wallet","color":"Brown","feature":"Dark raindrop-shaped mark on lower right"},{"id":"NS-027","title":"Brown wallet","text":"Brown folding wallet with a green fabric lining. The coin pouch closes with a round snap. A thin scuff follows the fold on the outside.","lang":"en","station":"Bandra","date":"2026-12-17","category":"Wallet","color":"Brown","feature":"Green lining and a snap coin pouch"},{"id":"NS-028","title":"Brown wallet","text":"तपकिरी घडीच्या पाकिटाला हिरवे अस्तर आहे. नाण्यांचा कप्पा साखळीने बंद होतो. साखळीच्या टोकाला लहान काळे कडे आहे.","lang":"mr","station":"Dadar","date":"2026-12-15","category":"Wallet","color":"Brown","feature":"Green lining and zipped coin pouch"},{"id":"NS-029","title":"Brown wallet","text":"भूरे चमड़े का बटुआ है। सामने एक छोटा पत्ता दबाकर उकेरा गया है। किनारों पर हल्के भूरे रंग की सिलाई है।","lang":"hi","station":"Borivali","date":"2026-12-16","category":"Wallet","color":"Brown","feature":"Small embossed leaf on the front"},{"id":"NS-030","title":"Tan wallet","text":"A tan folding wallet with a worn elastic closure. A small hole punched through the top corner has a brass eyelet around its rim.","lang":"en","station":"Andheri","date":"2026-12-17","category":"Wallet","color":"Tan","feature":"Brass eyelet through the top corner"},{"id":"NS-031","title":"Black headphones","text":"कान झाकणारे काळे हेडफोन जमा झाले. डाव्या कानाच्या बाहेरच्या गोल भागावर पांढऱ्या रंगात अर्धचंद्र काढला आहे. डोक्यावरच्या पट्टीची गादी सुटलेली आहे.","lang":"mr","station":"Bandra","date":"2026-12-15","category":"Headphones","color":"Black","feature":"White crescent drawn on left earcup"},{"id":"NS-032","title":"Black headphones","text":"काले रंग के बड़े हेडफ़ोन मिले। सिर पर आने वाली पट्टी का बीच वाला टूटा हिस्सा बैंगनी कपड़े की पट्टी से लपेटा गया है, जिस पर दो सफेद धारियाँ हैं।","lang":"hi","station":"Andheri","date":"2026-12-17","category":"Headphones","color":"Black","feature":"Purple striped cloth wrapped around headband break"},{"id":"NS-033","title":"Black headphones","text":"Black over-ear headphones with a chequered fabric cover on the right cushion. The left cushion has its original plain cover.","lang":"en","station":"Borivali","date":"2026-12-16","category":"Headphones","color":"Black","feature":"Chequered cover on right ear cushion only"},{"id":"NS-034","title":"Black headphones","text":"काळे हेडफोन जमा झाले. उजव्या कानावर बसणाऱ्या गादीवर चौकटींचे कापडी आवरण आहे. डावीकडच्या गादीलाही तसलेच आवरण आहे.","lang":"mr","station":"Dadar","date":"2026-12-16","category":"Headphones","color":"Black","feature":"Chequered covers on both ear cushions"},{"id":"NS-035","title":"Black headphones","text":"काले हेडफ़ोन का दायाँ कान वाला हिस्सा ठीक से मुड़ता है। बाएँ हिस्से के जोड़ पर चमकीले हरे रंग का त्रिकोण बनाया गया है। साथ में सफेद तार लिपटा है।","lang":"hi","station":"Andheri","date":"2026-12-15","category":"Headphones","color":"Black","feature":"Bright green triangle on the left hinge"},{"id":"NS-036","title":"Black headphones","text":"Black wireless headphones with a small red cable tie threaded through the cracked right hinge. A plain grey cloth pouch came with them.","lang":"en","station":"Bandra","date":"2026-12-17","category":"Headphones","color":"Black","feature":"Red cable tie through cracked right hinge"},{"id":"NS-037","title":"Silver bottle","text":"पाणी पिण्याची चंदेरी पोलादी बाटली मिळाली. झाकणावर निळ्या रंगाचे रबरी कडे आहे. तळाच्या बाहेरच्या बाजूला हाताने काढलेला काळा बाण आहे.","lang":"mr","station":"Borivali","date":"2026-12-17","category":"Bottle","color":"Silver","feature":"Black arrow underneath, blue rubber lid loop"},{"id":"NS-038","title":"Silver bottle","text":"चाँदी रंग की स्टील की पानी की बोतल मिली। उसके ऊपर के पतले हिस्से पर दो बराबर की आड़ी खरोंचें हैं। ढक्कन पर छोटी लाल डोरी लगी है।","lang":"hi","station":"Bandra","date":"2026-12-16","category":"Bottle","color":"Silver","feature":"Two parallel scratches on the neck and red lid cord"},{"id":"NS-039","title":"Silver bottle","text":"Silver stainless steel water bottle with a sky-blue cap. A small black arrow is painted underneath the base, near the outer edge.","lang":"en","station":"Dadar","date":"2026-12-15","category":"Bottle","color":"Silver","feature":"Black arrow underneath, solid blue cap"},{"id":"NS-040","title":"Silver bottle","text":"चंदेरी पोलादी बाटलीच्या झाकणाला पिवळ्या रबरी दोरीची छोटी गाठ आहे. बाटलीच्या अंगावर कुठलीही खूण नाही. खालचा तळ गोल आहे.","lang":"mr","station":"Andheri","date":"2026-12-16","category":"Bottle","color":"Silver","feature":"Knotted yellow rubber loop on the cap"},{"id":"NS-041","title":"Silver bottle","text":"स्टील की चाँदी रंग की बोतल है। ढक्कन पर पीली रबड़ की डोरी गाँठ लगाकर बाँधी गई है। बोतल के बीच में गोल पिचका हुआ निशान है।","lang":"hi","station":"Borivali","date":"2026-12-15","category":"Bottle","color":"Silver","feature":"Knotted yellow lid cord and circular dent"},{"id":"NS-042","title":"Silver bottle","text":"Tall silver steel bottle with a textured black screw cap. The neck has one deep scratch that runs vertically from the threads to the shoulder.","lang":"en","station":"Bandra","date":"2026-12-17","category":"Bottle","color":"Silver","feature":"One vertical neck scratch and black cap"},{"id":"NS-043","title":"Beige handbag","text":"फिकट बदामी रंगाची हातपिशवी जमा झाली. मुठीच्या एका टोकाला लाकडाचे चौकोनी मणी आहेत. आतले अस्तर लहान निळ्या ठिपक्यांचे आहे.","lang":"mr","station":"Andheri","date":"2026-12-17","category":"Handbag","color":"Beige","feature":"Square wooden beads on the handle"},{"id":"NS-044","title":"Beige handbag","text":"हल्के बादामी रंग का हाथ में पकड़ने वाला बैग है। अंदरूनी कपड़ा सफेद और नीली धारियों वाला है। सामने की जेब पर धातु की गोल घंटी लगी है।","lang":"hi","station":"Borivali","date":"2026-12-16","category":"Handbag","color":"Beige","feature":"Round metal bell on front pocket"},{"id":"NS-045","title":"Beige handbag","text":"A beige handbag with one short handle and a detachable strap. A dark blue crescent is embroidered on the inside of the flap.","lang":"en","station":"Dadar","date":"2026-12-15","category":"Handbag","color":"Beige","feature":"Dark blue crescent inside the flap"},{"id":"NS-046","title":"Beige handbag","text":"फिकट बदामी हातपिशवीच्या बाहेरच्या खिशाच्या साखळीला जांभळा गोंडा बांधला आहे. पट्ट्याच्या कडेला पांढरे टाके दिसतात.","lang":"mr","station":"Bandra","date":"2026-12-16","category":"Handbag","color":"Beige","feature":"Purple tassel on outer pocket zip"},{"id":"NS-047","title":"Beige handbag","text":"हल्के बादामी रंग का हैंडबैग मिला। भीतर की जेब की ज़िप पर बैंगनी ऊन का लटकन है। कंधे की पट्टी पर दो छोटे छेद साथ-साथ हैं।","lang":"hi","station":"Dadar","date":"2026-12-17","category":"Handbag","color":"Beige","feature":"Purple wool tassel on inner pocket zip"},{"id":"NS-048","title":"Beige handbag","text":"Beige handbag with a striped lining and a wide fabric strap. A single round wooden bead hangs from the pull on the inside pocket.","lang":"en","station":"Borivali","date":"2026-12-15","category":"Handbag","color":"Beige","feature":"One round wooden bead on inside pocket zip"}];
+const saved = [{"id":"D01","text":"मैंने अपना डिब्बा लोकल में छोड़ दिया। उसके ढक्कन पर हाथ से बनी नीली मछली है।","kind":"demo","lang":"hi","expected":["NS-013"],"signal":"review","top5":[{"id":"NS-013","score":0.4058816515052982},{"id":"NS-018","score":0.19565960160525472},{"id":"NS-014","score":0.17302447227480872},{"id":"NS-002","score":0.15191597634149812},{"id":"NS-015","score":0.14820830287719702}]},{"id":"H01","text":"Mera sony ka headphone kho gya hai, wo wired wala hai, colour black hai. Model number : MDR-ZX310AP hai arr microphone bhi hai inbuilt inside headphone.","kind":"desk","lang":"hinglish","expected":[],"signal":"review","top5":[{"id":"NS-036","category":"Headphones","score":0.3825},{"id":"NS-033","category":"Headphones","score":0.36113},{"id":"NS-035","category":"Headphones","score":0.35663},{"id":"NS-031","category":"Headphones","score":0.35589},{"id":"NS-034","category":"Headphones","score":0.33159}]},{"id":"H02","text":"Mera steel ka lunchbox kho gya hai size medium hai arr dhakkan par thode square like patterns bhi bane hue hai.","kind":"desk","lang":"hinglish","expected":[],"signal":"review","top5":[{"id":"NS-014","category":"Lunchbox","score":0.46108},{"id":"NS-013","category":"Lunchbox","score":0.39622},{"id":"NS-017","category":"Lunchbox","score":0.39581},{"id":"NS-018","category":"Lunchbox","score":0.38752},{"id":"NS-016","category":"Lunchbox","score":0.38028}]},{"id":"Q01","text":"मेरे बैग की चेन टूट गई थी, उसकी जगह हरा फीता बाँधा था।","kind":"match","lang":"hi","expected":["NS-001"],"signal":"review","top5":[{"id":"NS-001","title":"Navy backpack","score":0.32943},{"id":"NS-006","title":"Blue backpack","score":0.26892},{"id":"NS-002","title":"Navy backpack","score":0.24496},{"id":"NS-036","title":"Black headphones","score":0.23789},{"id":"NS-008","title":"Grey suitcase","score":0.23517}]},{"id":"Q02","text":"I lost a small roller case. One wheel had already fallen off and there's a yellow triangle by the grip.","kind":"match","lang":"en","expected":["NS-008"],"signal":"review","top5":[{"id":"NS-008","title":"Grey suitcase","score":0.51538},{"id":"NS-009","title":"Grey suitcase","score":0.23968},{"id":"NS-007","title":"Grey suitcase","score":0.15419},{"id":"NS-036","title":"Black headphones","score":0.14664},{"id":"NS-012","title":"Charcoal suitcase","score":0.1243}]},{"id":"Q03","text":"माझ्या तीन मजली डब्याची कडी तुटली होती. बंद करण्यासाठी तिथे तांब्याची तार वाकवून लावली होती.","kind":"match","lang":"mr","expected":["NS-015"],"signal":"review","top5":[{"id":"NS-015","title":"Steel lunchbox","score":0.29569},{"id":"NS-017","title":"Steel lunchbox","score":0.18653},{"id":"NS-036","title":"Black headphones","score":0.18496},{"id":"NS-016","title":"Steel lunchbox","score":0.15715},{"id":"NS-038","title":"Silver bottle","score":0.14421}]},{"id":"Q04","text":"My umbrella has a piece of red cloth sewn over a tear toward the bottom. The piece is cut like a triangle.","kind":"match","lang":"en","expected":["NS-022"],"signal":"review","top5":[{"id":"NS-022","title":"Black folding umbrella","score":0.5738},{"id":"NS-020","title":"Black folding umbrella","score":0.33611},{"id":"NS-019","title":"Black folding umbrella","score":0.32416},{"id":"NS-021","title":"Black folding umbrella","score":0.31851},{"id":"NS-024","title":"Black folding umbrella","score":0.25626}]},{"id":"Q05","text":"हरवलेलं पाकीट चामड्याचं आहे. पुढच्या बाजूला दाबून उमटवलेली पानाची छोटी आकृती आहे.","kind":"match","lang":"mr","expected":["NS-029"],"signal":"review","top5":[{"id":"NS-029","title":"Brown wallet","score":0.24943},{"id":"NS-026","title":"Brown wallet","score":0.18833},{"id":"NS-012","title":"Charcoal suitcase","score":0.14225},{"id":"NS-028","title":"Brown wallet","score":0.13584},{"id":"NS-027","title":"Brown wallet","score":0.13528}]},{"id":"Q06","text":"बिना तार वाले हेडफ़ोन का दायाँ जोड़ चटक गया था। मैंने दरार के पास से लाल प्लास्टिक की पट्टी डालकर उसे कस दिया था।","kind":"match","lang":"hi","expected":["NS-036"],"signal":"review","top5":[{"id":"NS-036","title":"Black headphones","score":0.51094},{"id":"NS-031","title":"Black headphones","score":0.36272},{"id":"NS-032","title":"Black headphones","score":0.33927},{"id":"NS-034","title":"Black headphones","score":0.30014},{"id":"NS-035","title":"Black headphones","score":0.29142}]},{"id":"C01","text":"पाठीवरच्या गडद निळ्या पिशवीची साखळी तुटली म्हणून मी ओढायला हिरवी फीत लावली होती.","kind":"match","lang":"mr","expected":["NS-001"],"signal":"review","top5":[{"id":"NS-001","title":"Navy backpack","score":0.25405},{"id":"NS-036","title":"Black headphones","score":0.24273},{"id":"NS-004","title":"Navy backpack","score":0.20225},{"id":"NS-032","title":"Black headphones","score":0.18429},{"id":"NS-002","title":"Navy backpack","score":0.173}]},{"id":"C02","text":"मेरे सलेटी सूटकेस का एक पहिया निकल गया था। हैंडल के पास पीला तिकोना स्टिकर था।","kind":"match","lang":"hi","expected":["NS-008"],"signal":"review","top5":[{"id":"NS-008","title":"Grey suitcase","score":0.56067},{"id":"NS-007","title":"Grey suitcase","score":0.29008},{"id":"NS-011","title":"Grey suitcase","score":0.26008},{"id":"NS-009","title":"Grey suitcase","score":0.24304},{"id":"NS-010","title":"Grey suitcase","score":0.23101}]},{"id":"C03","text":"My steel food carrier has three tiers. I fixed a clasp with some copper wire.","kind":"match","lang":"en","expected":["NS-015"],"signal":"review","top5":[{"id":"NS-015","title":"Steel lunchbox","score":0.60946},{"id":"NS-017","title":"Steel lunchbox","score":0.3345},{"id":"NS-018","title":"Steel lunchbox","score":0.29085},{"id":"NS-016","title":"Steel lunchbox","score":0.28235},{"id":"NS-014","title":"Steel lunchbox","score":0.26611}]},{"id":"C04","text":"माझ्या काळ्या छत्रीला खालच्या बाजूला लाल त्रिकोणी कापड शिवले आहे.","kind":"match","lang":"mr","expected":["NS-022"],"signal":"review","top5":[{"id":"NS-022","title":"Black folding umbrella","score":0.44553},{"id":"NS-019","title":"Black folding umbrella","score":0.30375},{"id":"NS-020","title":"Black folding umbrella","score":0.26288},{"id":"NS-033","title":"Black headphones","score":0.18914},{"id":"NS-023","title":"Black folding umbrella","score":0.16771}]},{"id":"C05","text":"मेरे चमड़े के बटुए पर सामने की तरफ एक छोटा पत्ता उकेरा हुआ है।","kind":"match","lang":"hi","expected":["NS-029"],"signal":"review","top5":[{"id":"NS-029","title":"Brown wallet","score":0.38596},{"id":"NS-030","title":"Tan wallet","score":0.17747},{"id":"NS-043","title":"Beige handbag","score":0.15115},{"id":"NS-048","title":"Beige handbag","score":0.13862},{"id":"NS-046","title":"Beige handbag","score":0.12758}]},{"id":"C06","text":"I fixed a crack in the right hinge of my headphones with a red cable tie.","kind":"match","lang":"en","expected":["NS-036"],"signal":"review","top5":[{"id":"NS-036","title":"Black headphones","score":0.60427},{"id":"NS-031","title":"Black headphones","score":0.35814},{"id":"NS-032","title":"Black headphones","score":0.3509},{"id":"NS-035","title":"Black headphones","score":0.31639},{"id":"NS-034","title":"Black headphones","score":0.26908}]},{"id":"C07","text":"Small leather camera case with two gold locks and a long braided sling.","kind":"absent","lang":"en","expected":[],"signal":"weak","top5":[{"id":"NS-047","title":"Beige handbag","score":0.11667},{"id":"NS-028","title":"Brown wallet","score":0.10842},{"id":"NS-029","title":"Brown wallet","score":0.10175},{"id":"NS-011","title":"Grey suitcase","score":0.09581},{"id":"NS-044","title":"Beige handbag","score":0.09332}]},{"id":"C08","text":"A purple suitcase with my initials painted along the side and a broken lock.","kind":"absent","lang":"en","expected":[],"signal":"review","top5":[{"id":"NS-008","title":"Grey suitcase","score":0.41343},{"id":"NS-012","title":"Charcoal suitcase","score":0.27649},{"id":"NS-007","title":"Grey suitcase","score":0.25663},{"id":"NS-010","title":"Grey suitcase","score":0.24311},{"id":"NS-011","title":"Grey suitcase","score":0.22186}]},{"id":"C09","text":"I lost a red bicycle helmet with a black chin strap.","kind":"absent","lang":"en","expected":[],"signal":"review","top5":[{"id":"NS-008","title":"Grey suitcase","score":0.31443},{"id":"NS-036","title":"Black headphones","score":0.25847},{"id":"NS-032","title":"Black headphones","score":0.2286},{"id":"NS-031","title":"Black headphones","score":0.16879},{"id":"NS-033","title":"Black headphones","score":0.1525}]},{"id":"C10","text":"My cream cotton jacket had a badge shaped like a kite.","kind":"absent","lang":"en","expected":[],"signal":"weak","top5":[{"id":"NS-004","title":"Navy backpack","score":0.17041},{"id":"NS-012","title":"Charcoal suitcase","score":0.12894},{"id":"NS-023","title":"Black folding umbrella","score":0.10458},{"id":"NS-032","title":"Black headphones","score":0.0898},{"id":"NS-021","title":"Black folding umbrella","score":0.07367}]},{"id":"C11","text":"सफेद कपड़े की टोपी पर सामने नीली चिड़िया की कढ़ाई है।","kind":"absent","lang":"hi","expected":[],"signal":"weak","top5":[{"id":"NS-032","title":"Black headphones","score":0.18223},{"id":"NS-039","title":"Silver bottle","score":0.18061},{"id":"NS-033","title":"Black headphones","score":0.1644},{"id":"NS-031","title":"Black headphones","score":0.14755},{"id":"NS-022","title":"Black folding umbrella","score":0.12984}]},{"id":"C12","text":"मेरे पीले बैग की दोनों पट्टियों पर गुलाबी फूल बने हैं।","kind":"absent","lang":"hi","expected":[],"signal":"weak","top5":[{"id":"NS-047","title":"Beige handbag","score":0.18618},{"id":"NS-046","title":"Beige handbag","score":0.18235},{"id":"NS-004","title":"Navy backpack","score":0.14884},{"id":"NS-006","title":"Blue backpack","score":0.13214},{"id":"NS-002","title":"Navy backpack","score":0.12996}]},{"id":"C13","text":"मेरी छोटी हरी डायरी में लाल धागे का बुकमार्क था।","kind":"absent","lang":"hi","expected":[],"signal":"weak","top5":[{"id":"NS-007","title":"Grey suitcase","score":0.14389},{"id":"NS-036","title":"Black headphones","score":0.11451},{"id":"NS-029","title":"Brown wallet","score":0.11063},{"id":"NS-038","title":"Silver bottle","score":0.10837},{"id":"NS-004","title":"Navy backpack","score":0.10241}]},{"id":"C14","text":"मेरा चमड़े का बेल्ट खो गया है। बकल पर पीतल का घोड़ा है।","kind":"absent","lang":"hi","expected":[],"signal":"weak","top5":[{"id":"NS-030","title":"Tan wallet","score":0.19382},{"id":"NS-008","title":"Grey suitcase","score":0.18754},{"id":"NS-003","title":"Navy backpack","score":0.11637},{"id":"NS-038","title":"Silver bottle","score":0.09487},{"id":"NS-015","title":"Steel lunchbox","score":0.09303}]},{"id":"C15","text":"मी लाल छत्री विसरले. दांड्यावर काळ्या शाईने नाव लिहिलं आहे.","kind":"absent","lang":"mr","expected":[],"signal":"weak","top5":[{"id":"NS-022","title":"Black folding umbrella","score":0.22539},{"id":"NS-019","title":"Black folding umbrella","score":0.22478},{"id":"NS-020","title":"Black folding umbrella","score":0.14337},{"id":"NS-023","title":"Black folding umbrella","score":0.11927},{"id":"NS-031","title":"Black headphones","score":0.11611}]},{"id":"C16","text":"निळ्या रंगाचा छोटा रेडिओ राहिला. त्याच्या एका बाजूला भेग आहे.","kind":"absent","lang":"mr","expected":[],"signal":"review","top5":[{"id":"NS-031","title":"Black headphones","score":0.2596},{"id":"NS-036","title":"Black headphones","score":0.2392},{"id":"NS-034","title":"Black headphones","score":0.21784},{"id":"NS-035","title":"Black headphones","score":0.21721},{"id":"NS-033","title":"Black headphones","score":0.18683}]},{"id":"C17","text":"गाडीमध्ये माझी चांदीची अंगठी पडली. त्यावर हिरवा खडा आहे.","kind":"absent","lang":"mr","expected":[],"signal":"weak","top5":[{"id":"NS-008","title":"Grey suitcase","score":0.1893},{"id":"NS-011","title":"Grey suitcase","score":0.13461},{"id":"NS-012","title":"Charcoal suitcase","score":0.10692},{"id":"NS-009","title":"Grey suitcase","score":0.09454},{"id":"NS-030","title":"Tan wallet","score":0.07972}]},{"id":"C18","text":"माझ्या घड्याळाला तपकिरी पट्टा आणि सोनेरी काटे होते.","kind":"absent","lang":"mr","expected":[],"signal":"weak","top5":[{"id":"NS-030","title":"Tan wallet","score":0.1915},{"id":"NS-025","title":"Brown wallet","score":0.14697},{"id":"NS-038","title":"Silver bottle","score":0.13074},{"id":"NS-032","title":"Black headphones","score":0.12213},{"id":"NS-036","title":"Black headphones","score":0.11909}]},{"id":"Q07","text":"The zip on my schoolbag's outer pouch has a strip of orange material that I use to open it.","kind":"match","lang":"en","expected":["NS-004"],"signal":"review","top5":[{"id":"NS-004","title":"Navy backpack","score":0.32042},{"id":"NS-002","title":"Navy backpack","score":0.28514},{"id":"NS-046","title":"Beige handbag","score":0.21236},{"id":"NS-006","title":"Blue backpack","score":0.17557},{"id":"NS-048","title":"Beige handbag","score":0.16118}]},{"id":"Q08","text":"We left a little grey roller case behind. Its upper grip is padded with a piece of scarlet fabric.","kind":"match","lang":"en","expected":["NS-007"],"signal":"review","top5":[{"id":"NS-007","title":"Grey suitcase","score":0.42107},{"id":"NS-008","title":"Grey suitcase","score":0.26505},{"id":"NS-010","title":"Grey suitcase","score":0.23594},{"id":"NS-009","title":"Grey suitcase","score":0.1804},{"id":"NS-036","title":"Black headphones","score":0.15326}]},{"id":"Q09","text":"There's a blue yarn pompom on the side grip of my grey hard case, and the release button on the pull-out grip is stuck.","kind":"match","lang":"en","expected":["NS-010"],"signal":"review","top5":[{"id":"NS-010","title":"Grey suitcase","score":0.32226},{"id":"NS-001","title":"Navy backpack","score":0.23656},{"id":"NS-008","title":"Grey suitcase","score":0.23293},{"id":"NS-047","title":"Beige handbag","score":0.15637},{"id":"NS-036","title":"Black headphones","score":0.15391}]},{"id":"Q10","text":"Mine is the round metal food tin with a hand-painted little blue fish on top.","kind":"match","lang":"en","expected":["NS-013"],"signal":"review","top5":[{"id":"NS-013","title":"Steel lunchbox","score":0.52105},{"id":"NS-017","title":"Steel lunchbox","score":0.29305},{"id":"NS-018","title":"Steel lunchbox","score":0.29063},{"id":"NS-037","title":"Silver bottle","score":0.25787},{"id":"NS-014","title":"Steel lunchbox","score":0.22137}]},{"id":"Q11","text":"I sewed a green square over a hole in the side sleeve that holds my drink. That's on my dark blue schoolbag.","kind":"match","lang":"en","expected":["NS-002"],"signal":"review","top5":[{"id":"NS-002","title":"Navy backpack","score":0.45935},{"id":"NS-006","title":"Blue backpack","score":0.21894},{"id":"NS-004","title":"Navy backpack","score":0.2042},{"id":"NS-001","title":"Navy backpack","score":0.17407},{"id":"NS-005","title":"Navy backpack","score":0.1647}]},{"id":"Q12","text":"Look for a green strip tied around the right strap on my deep blue rucksack. Both zip tabs should be intact.","kind":"match","lang":"en","expected":["NS-005"],"signal":"review","top5":[{"id":"NS-005","title":"Navy backpack","score":0.3394},{"id":"NS-001","title":"Navy backpack","score":0.33386},{"id":"NS-006","title":"Blue backpack","score":0.30573},{"id":"NS-002","title":"Navy backpack","score":0.29373},{"id":"NS-004","title":"Navy backpack","score":0.22921}]},{"id":"Q13","text":"I put a circular metallic decal with a star you can feel between the latches on my grey spinner.","kind":"match","lang":"en","expected":["NS-011"],"signal":"weak","top5":[{"id":"NS-011","title":"Grey suitcase","score":0.20552},{"id":"NS-017","title":"Steel lunchbox","score":0.12045},{"id":"NS-015","title":"Steel lunchbox","score":0.11344},{"id":"NS-021","title":"Black folding umbrella","score":0.11121},{"id":"NS-016","title":"Steel lunchbox","score":0.11032}]},{"id":"Q14","text":"My round metal lunch tin has a little bowl at the top with a bit sticking up like a tooth. The outer lid is dented too.","kind":"match","lang":"en","expected":["NS-014"],"signal":"review","top5":[{"id":"NS-014","title":"Steel lunchbox","score":0.64267},{"id":"NS-015","title":"Steel lunchbox","score":0.37795},{"id":"NS-016","title":"Steel lunchbox","score":0.36042},{"id":"NS-017","title":"Steel lunchbox","score":0.35673},{"id":"NS-018","title":"Steel lunchbox","score":0.34579}]},{"id":"Q15","text":"The navy rucksack jingles when moved. There is a brass chime on its front pocket, and the left strap is fraying at the seam.","kind":"match","lang":"en","expected":["NS-003"],"signal":"review","top5":[{"id":"NS-003","title":"Navy backpack","score":0.51481},{"id":"NS-001","title":"Navy backpack","score":0.41022},{"id":"NS-005","title":"Navy backpack","score":0.26993},{"id":"NS-002","title":"Navy backpack","score":0.19919},{"id":"NS-004","title":"Navy backpack","score":0.19038}]},{"id":"Q16","text":"My bright blue bag has a piece of grey footwear lace where you pull the big compartment open. There's a strip that catches the light near the bottom.","kind":"match","lang":"en","expected":["NS-006"],"signal":"review","top5":[{"id":"NS-006","title":"Blue backpack","score":0.32913},{"id":"NS-047","title":"Beige handbag","score":0.21012},{"id":"NS-010","title":"Grey suitcase","score":0.19001},{"id":"NS-004","title":"Navy backpack","score":0.1799},{"id":"NS-046","title":"Beige handbag","score":0.14444}]},{"id":"Q17","text":"The little grey case has a hollow like a sliver of moon on one corner and some black string on the extending grip.","kind":"match","lang":"en","expected":["NS-009"],"signal":"review","top5":[{"id":"NS-009","title":"Grey suitcase","score":0.30125},{"id":"NS-011","title":"Grey suitcase","score":0.18231},{"id":"NS-031","title":"Black headphones","score":0.16643},{"id":"NS-008","title":"Grey suitcase","score":0.14064},{"id":"NS-035","title":"Black headphones","score":0.1287}]},{"id":"Q18","text":"My dark grey roller bag has an elongated oval scorch near the base. I stuck transparent tape over it.","kind":"match","lang":"en","expected":["NS-012"],"signal":"review","top5":[{"id":"NS-012","title":"Charcoal suitcase","score":0.29644},{"id":"NS-008","title":"Grey suitcase","score":0.18192},{"id":"NS-006","title":"Blue backpack","score":0.17003},{"id":"NS-002","title":"Navy backpack","score":0.15086},{"id":"NS-025","title":"Brown wallet","score":0.14153}]},{"id":"Q19","text":"मेरे गोल टिफिन में दो डिब्बे हैं। ऊपर जामुनी रंग की तीन बिंदियाँ हैं और नीचे वाले डिब्बे का किनारा मुड़ गया था।","kind":"match","lang":"hi","expected":["NS-016"],"signal":"review","top5":[{"id":"NS-017","title":"Steel lunchbox","score":0.4236},{"id":"NS-016","title":"Steel lunchbox","score":0.35602},{"id":"NS-014","title":"Steel lunchbox","score":0.21362},{"id":"NS-015","title":"Steel lunchbox","score":0.168},{"id":"NS-013","title":"Steel lunchbox","score":0.15445}]},{"id":"Q20","text":"मेरी छोटी काली छतरी के हत्थे से पीले धागे का फंदा लटका है। मैं हाथ उसी फंदे में डालकर छतरी पकड़ता हूँ।","kind":"match","lang":"hi","expected":["NS-019"],"signal":"review","top5":[{"id":"NS-019","title":"Black folding umbrella","score":0.43716},{"id":"NS-020","title":"Black folding umbrella","score":0.38037},{"id":"NS-022","title":"Black folding umbrella","score":0.27572},{"id":"NS-023","title":"Black folding umbrella","score":0.25754},{"id":"NS-024","title":"Black folding umbrella","score":0.22969}]},{"id":"Q21","text":"भूरे पर्स का बायाँ कोना उधड़ गया था। वहाँ मैंने मोटे सफेद धागे से टाँके लगाए थे।","kind":"match","lang":"hi","expected":["NS-025"],"signal":"review","top5":[{"id":"NS-025","title":"Brown wallet","score":0.3168},{"id":"NS-036","title":"Black headphones","score":0.18575},{"id":"NS-032","title":"Black headphones","score":0.18506},{"id":"NS-020","title":"Black folding umbrella","score":0.16992},{"id":"NS-019","title":"Black folding umbrella","score":0.13299}]},{"id":"Q22","text":"मेरे भूरे बटुए का अंदर का कपड़ा हरा है। छुट्टे रखने वाली जेब चेन से बंद होती है और चेन में एक काला छल्ला लगा है।","kind":"match","lang":"hi","expected":["NS-028"],"signal":"weak","top5":[{"id":"NS-028","title":"Brown wallet","score":0.22174},{"id":"NS-047","title":"Beige handbag","score":0.22147},{"id":"NS-046","title":"Beige handbag","score":0.20605},{"id":"NS-027","title":"Brown wallet","score":0.19675},{"id":"NS-004","title":"Navy backpack","score":0.18423}]},{"id":"Q23","text":"खाने वाले डिब्बे की सबसे निचली तह में चम्मच अटकाने की जगह है। कुल तीन तहें हैं और सबसे ऊपर जामुनी रंग के तीन निशान हैं।","kind":"match","lang":"hi","expected":["NS-017"],"signal":"review","top5":[{"id":"NS-017","title":"Steel lunchbox","score":0.5368},{"id":"NS-016","title":"Steel lunchbox","score":0.42187},{"id":"NS-014","title":"Steel lunchbox","score":0.2677},{"id":"NS-015","title":"Steel lunchbox","score":0.24586},{"id":"NS-018","title":"Steel lunchbox","score":0.23688}]},{"id":"Q24","text":"मेरी काली छतरी की एक कमानी टूट गई थी। उस जोड़ पर धातु का तार घुमाया था और सफेद सूत भी बाँधा था।","kind":"match","lang":"hi","expected":["NS-020"],"signal":"review","top5":[{"id":"NS-020","title":"Black folding umbrella","score":0.36501},{"id":"NS-019","title":"Black folding umbrella","score":0.30894},{"id":"NS-032","title":"Black headphones","score":0.22241},{"id":"NS-022","title":"Black folding umbrella","score":0.21056},{"id":"NS-036","title":"Black headphones","score":0.20138}]},{"id":"Q25","text":"मेरी मोड़ने वाली काली छतरी पर नीला तारा है। उसे बंद रखने वाली पट्टी दबाने से चिपक जाती है। खींचने पर झर्र की आवाज़ आती है।","kind":"match","lang":"hi","expected":["NS-023"],"signal":"review","top5":[{"id":"NS-023","title":"Black folding umbrella","score":0.32925},{"id":"NS-021","title":"Black folding umbrella","score":0.26314},{"id":"NS-019","title":"Black folding umbrella","score":0.21852},{"id":"NS-020","title":"Black folding umbrella","score":0.21504},{"id":"NS-024","title":"Black folding umbrella","score":0.20768}]},{"id":"Q26","text":"बटुए पर नीचे दाहिनी तरफ पानी की एक बूँद के आकार का दाग है। सिक्के रखने की जगह अंदर की तरफ है।","kind":"match","lang":"hi","expected":["NS-026"],"signal":"review","top5":[{"id":"NS-026","title":"Brown wallet","score":0.4942},{"id":"NS-025","title":"Brown wallet","score":0.26964},{"id":"NS-039","title":"Silver bottle","score":0.23702},{"id":"NS-038","title":"Silver bottle","score":0.23401},{"id":"NS-037","title":"Silver bottle","score":0.22549}]},{"id":"Q27","text":"मेरे स्टील के खाने वाले डब्बे की पकड़ पर नीले रंग की रबड़ की नली चढ़ी है। अंदर बस एक ही खाना है।","kind":"match","lang":"hi","expected":["NS-018"],"signal":"review","top5":[{"id":"NS-018","title":"Steel lunchbox","score":0.44293},{"id":"NS-014","title":"Steel lunchbox","score":0.39385},{"id":"NS-013","title":"Steel lunchbox","score":0.36955},{"id":"NS-017","title":"Steel lunchbox","score":0.35143},{"id":"NS-015","title":"Steel lunchbox","score":0.28144}]},{"id":"Q28","text":"काली छतरी के हैंडल के नीचे छोटा नीला तारा है। इसे समेटकर रखने वाली पट्टी बटन दबाने से बंद होती है।","kind":"match","lang":"hi","expected":["NS-021"],"signal":"review","top5":[{"id":"NS-023","title":"Black folding umbrella","score":0.368},{"id":"NS-021","title":"Black folding umbrella","score":0.32064},{"id":"NS-024","title":"Black folding umbrella","score":0.30193},{"id":"NS-020","title":"Black folding umbrella","score":0.27479},{"id":"NS-022","title":"Black folding umbrella","score":0.24638}]},{"id":"Q29","text":"छोटी काली छतरी के अंदर चाँदी जैसी चमकीली पट्टी चिपकी है। ऊपर से कपड़े के निचले किनारे तक जाती है।","kind":"match","lang":"hi","expected":["NS-024"],"signal":"review","top5":[{"id":"NS-024","title":"Black folding umbrella","score":0.38283},{"id":"NS-022","title":"Black folding umbrella","score":0.32322},{"id":"NS-020","title":"Black folding umbrella","score":0.31422},{"id":"NS-019","title":"Black folding umbrella","score":0.17457},{"id":"NS-023","title":"Black folding umbrella","score":0.17079}]},{"id":"Q30","text":"भूरे पर्स के अंदर हरे रंग का कपड़ा है। खुले पैसे की जेब टिक की आवाज़ करने वाले गोल बटन से बंद होती है।","kind":"match","lang":"hi","expected":["NS-027"],"signal":"review","top5":[{"id":"NS-028","title":"Brown wallet","score":0.40903},{"id":"NS-027","title":"Brown wallet","score":0.36288},{"id":"NS-026","title":"Brown wallet","score":0.25112},{"id":"NS-030","title":"Tan wallet","score":0.21181},{"id":"NS-044","title":"Beige handbag","score":0.19396}]},{"id":"Q31","text":"माझ्या काळ्या हेडफोनच्या डाव्या बाजूला बाहेरून चंद्रकोर रंगवलेली आहे. डोक्यावर टेकणारा मऊ भागही निघाला आहे.","kind":"match","lang":"mr","expected":["NS-031"],"signal":"review","top5":[{"id":"NS-031","title":"Black headphones","score":0.5972},{"id":"NS-034","title":"Black headphones","score":0.50343},{"id":"NS-033","title":"Black headphones","score":0.46869},{"id":"NS-035","title":"Black headphones","score":0.3997},{"id":"NS-032","title":"Black headphones","score":0.38823}]},{"id":"Q32","text":"माझ्या हेडफोनच्या कानाला लागणाऱ्या दोन्ही बाजूंवर चौकोनी नक्षीचे कापड चढवले आहे.","kind":"match","lang":"mr","expected":["NS-034"],"signal":"review","top5":[{"id":"NS-034","title":"Black headphones","score":0.51009},{"id":"NS-031","title":"Black headphones","score":0.46631},{"id":"NS-032","title":"Black headphones","score":0.43417},{"id":"NS-033","title":"Black headphones","score":0.41731},{"id":"NS-035","title":"Black headphones","score":0.36081}]},{"id":"Q33","text":"पोलादाच्या बाटलीच्या खालून पाहिलं तर काळ्या रंगाची बाणाची खूण दिसते. बाटली बोटात अडकवायला झाकणावर निळं रबरी वर्तुळ आहे.","kind":"match","lang":"mr","expected":["NS-037"],"signal":"review","top5":[{"id":"NS-037","title":"Silver bottle","score":0.34316},{"id":"NS-040","title":"Silver bottle","score":0.24816},{"id":"NS-039","title":"Silver bottle","score":0.23342},{"id":"NS-038","title":"Silver bottle","score":0.21169},{"id":"NS-041","title":"Silver bottle","score":0.19227}]},{"id":"Q34","text":"माझ्या फिकट बदामी पर्सच्या मुठीजवळ लाकडाचे चौकोनी मणी आहेत. आतल्या कापडावर निळे टिपके आहेत.","kind":"match","lang":"mr","expected":["NS-043"],"signal":"review","top5":[{"id":"NS-043","title":"Beige handbag","score":0.34592},{"id":"NS-030","title":"Tan wallet","score":0.19783},{"id":"NS-047","title":"Beige handbag","score":0.18226},{"id":"NS-048","title":"Beige handbag","score":0.15549},{"id":"NS-046","title":"Beige handbag","score":0.14658}]},{"id":"Q35","text":"हेडफोनची वरची कमान मध्यभागी तुटली होती. तिथे दोन पांढरे पट्टे असलेली जांभळी कापडी पट्टी गुंडाळली आहे.","kind":"match","lang":"mr","expected":["NS-032"],"signal":"review","top5":[{"id":"NS-032","title":"Black headphones","score":0.57036},{"id":"NS-034","title":"Black headphones","score":0.49581},{"id":"NS-036","title":"Black headphones","score":0.48219},{"id":"NS-031","title":"Black headphones","score":0.45994},{"id":"NS-033","title":"Black headphones","score":0.38186}]},{"id":"Q36","text":"काळ्या हेडफोनच्या डावीकडच्या घडीच्या सांध्यावर उठून दिसणारी हिरवी त्रिकोणी खूण आहे. त्यासोबत पांढरी तार आहे.","kind":"match","lang":"mr","expected":["NS-035"],"signal":"review","top5":[{"id":"NS-035","title":"Black headphones","score":0.69576},{"id":"NS-031","title":"Black headphones","score":0.57936},{"id":"NS-034","title":"Black headphones","score":0.42602},{"id":"NS-033","title":"Black headphones","score":0.3814},{"id":"NS-032","title":"Black headphones","score":0.37601}]},{"id":"Q37","text":"माझ्या चंदेरी बाटलीच्या मानेवर एकाखाली एक दोन आडव्या रेघा पडल्या आहेत. झाकणाला लाल दोरी आहे.","kind":"match","lang":"mr","expected":["NS-038"],"signal":"review","top5":[{"id":"NS-038","title":"Silver bottle","score":0.33979},{"id":"NS-040","title":"Silver bottle","score":0.19898},{"id":"NS-041","title":"Silver bottle","score":0.15438},{"id":"NS-037","title":"Silver bottle","score":0.13778},{"id":"NS-042","title":"Silver bottle","score":0.13513}]},{"id":"Q38","text":"हातात धरायच्या बदामी पिशवीच्या पुढच्या खिशाला छोटी गोल धातूची घंटी आहे. आतलं अस्तर निळ्या आणि पांढऱ्या पट्ट्यांचं आहे.","kind":"match","lang":"mr","expected":["NS-044"],"signal":"review","top5":[{"id":"NS-044","title":"Beige handbag","score":0.33051},{"id":"NS-043","title":"Beige handbag","score":0.21385},{"id":"NS-048","title":"Beige handbag","score":0.13271},{"id":"NS-046","title":"Beige handbag","score":0.12084},{"id":"NS-045","title":"Beige handbag","score":0.09962}]},{"id":"Q39","text":"फिकट तपकिरी पाकिटाच्या वरच्या कोपऱ्यात छिद्र आहे. त्या छिद्राच्या कडेवर पितळेची गोल कडी बसवली आहे.","kind":"match","lang":"mr","expected":["NS-030"],"signal":"weak","top5":[{"id":"NS-014","title":"Steel lunchbox","score":0.22448},{"id":"NS-025","title":"Brown wallet","score":0.19993},{"id":"NS-017","title":"Steel lunchbox","score":0.18888},{"id":"NS-041","title":"Silver bottle","score":0.15443},{"id":"NS-030","title":"Tan wallet","score":0.14592}]},{"id":"Q40","text":"काळ्या हेडफोनच्या उजव्या कानाजवळच्या गादीवरच चौकडीचं कापड आहे. दुसऱ्या बाजूचं कापड साधं आहे.","kind":"match","lang":"mr","expected":["NS-033"],"signal":"review","top5":[{"id":"NS-034","title":"Black headphones","score":0.68261},{"id":"NS-033","title":"Black headphones","score":0.59313},{"id":"NS-032","title":"Black headphones","score":0.53788},{"id":"NS-031","title":"Black headphones","score":0.51225},{"id":"NS-035","title":"Black headphones","score":0.47409}]},{"id":"Q41","text":"बाटलीच्या बुडाखाली काळा बाण रंगवला आहे. स्टीलच्या त्या बाटलीचं पूर्ण झाकण आकाशी रंगाचं आहे.","kind":"match","lang":"mr","expected":["NS-039"],"signal":"review","top5":[{"id":"NS-039","title":"Silver bottle","score":0.34896},{"id":"NS-037","title":"Silver bottle","score":0.32593},{"id":"NS-041","title":"Silver bottle","score":0.27621},{"id":"NS-040","title":"Silver bottle","score":0.24418},{"id":"NS-042","title":"Silver bottle","score":0.23548}]},{"id":"Q42","text":"माझ्या बदामी हातपिशवीचं झाकण उघडलं की आत निळी चंद्रकोर भरतकामात दिसते. खांद्याचा पट्टा वेगळा करता येतो.","kind":"match","lang":"mr","expected":["NS-045"],"signal":"weak","top5":[{"id":"NS-004","title":"Navy backpack","score":0.1538},{"id":"NS-047","title":"Beige handbag","score":0.13058},{"id":"NS-032","title":"Black headphones","score":0.10878},{"id":"NS-030","title":"Tan wallet","score":0.10606},{"id":"NS-043","title":"Beige handbag","score":0.1}]},{"id":"Q43","text":"Has anyone handed in a burgundy hard-shell suitcase with a white rabbit sticker and a missing side handle?","kind":"absent","lang":"en","expected":[],"signal":"review","top5":[{"id":"NS-008","title":"Grey suitcase","score":0.47798},{"id":"NS-010","title":"Grey suitcase","score":0.31217},{"id":"NS-007","title":"Grey suitcase","score":0.30648},{"id":"NS-012","title":"Charcoal suitcase","score":0.26451},{"id":"NS-011","title":"Grey suitcase","score":0.24265}]},{"id":"Q44","text":"I left a folding walking stick with a cork grip and a black rubber foot.","kind":"absent","lang":"en","expected":[],"signal":"review","top5":[{"id":"NS-023","title":"Black folding umbrella","score":0.25402},{"id":"NS-019","title":"Black folding umbrella","score":0.23582},{"id":"NS-008","title":"Grey suitcase","score":0.16465},{"id":"NS-036","title":"Black headphones","score":0.15335},{"id":"NS-020","title":"Black folding umbrella","score":0.13657}]},{"id":"Q45","text":"मेरे स्टील के टिफिन का ढक्कन चौकोर है और उस पर लाल रंग का हाथी बना है।","kind":"absent","lang":"hi","expected":[],"signal":"review","top5":[{"id":"NS-017","title":"Steel lunchbox","score":0.37585},{"id":"NS-014","title":"Steel lunchbox","score":0.31217},{"id":"NS-018","title":"Steel lunchbox","score":0.28841},{"id":"NS-013","title":"Steel lunchbox","score":0.28047},{"id":"NS-015","title":"Steel lunchbox","score":0.24604}]},{"id":"Q46","text":"मेरा धूप का चश्मा कड़े नीले डिब्बे में था। डिब्बे पर सफेद रंग की लहर बनी है।","kind":"absent","lang":"hi","expected":[],"signal":"weak","top5":[{"id":"NS-013","title":"Steel lunchbox","score":0.14395},{"id":"NS-002","title":"Navy backpack","score":0.10812},{"id":"NS-014","title":"Steel lunchbox","score":0.10421},{"id":"NS-004","title":"Navy backpack","score":0.10347},{"id":"NS-008","title":"Grey suitcase","score":0.09761}]},{"id":"Q47","text":"माझी जांभळी पाण्याची बाटली हरवली. तिच्या तळाशी बांबूचं गोल आवरण आहे आणि झाकणाला दोन काळ्या कड्या आहेत.","kind":"absent","lang":"mr","expected":[],"signal":"review","top5":[{"id":"NS-037","title":"Silver bottle","score":0.25799},{"id":"NS-038","title":"Silver bottle","score":0.21014},{"id":"NS-039","title":"Silver bottle","score":0.13686},{"id":"NS-022","title":"Black folding umbrella","score":0.11856},{"id":"NS-042","title":"Silver bottle","score":0.1115}]},{"id":"Q48","text":"माझं हिरव्या कव्हरचं पुस्तक राहिलं. मध्ये नारिंगी रंगाची पानखूण होती.","kind":"absent","lang":"mr","expected":[],"signal":"weak","top5":[{"id":"NS-027","title":"Brown wallet","score":0.18308},{"id":"NS-004","title":"Navy backpack","score":0.15546},{"id":"NS-033","title":"Black headphones","score":0.13031},{"id":"NS-008","title":"Grey suitcase","score":0.12329},{"id":"NS-002","title":"Navy backpack","score":0.11361}]},{"id":"Q49","text":"I remember three purple dots on the lid of my round steel lunchbox.","kind":"ambiguous","lang":"en","expected":["NS-016","NS-017"],"signal":"review","top5":[{"id":"NS-016","title":"Steel lunchbox","score":0.6275},{"id":"NS-017","title":"Steel lunchbox","score":0.62735},{"id":"NS-014","title":"Steel lunchbox","score":0.36278},{"id":"NS-013","title":"Steel lunchbox","score":0.36081},{"id":"NS-015","title":"Steel lunchbox","score":0.35179}]},{"id":"Q50","text":"मेरी काली तह होने वाली छतरी के हत्थे के सिरे पर नीले तारे की निशानी थी।","kind":"ambiguous","lang":"hi","expected":["NS-021","NS-023"],"signal":"review","top5":[{"id":"NS-023","title":"Black folding umbrella","score":0.35812},{"id":"NS-019","title":"Black folding umbrella","score":0.24911},{"id":"NS-021","title":"Black folding umbrella","score":0.23086},{"id":"NS-022","title":"Black folding umbrella","score":0.22595},{"id":"NS-020","title":"Black folding umbrella","score":0.14668}]},{"id":"Q51","text":"माझं घडीचं पाकीट तपकिरी आहे आणि आत हिरवं कापड लावलेलं आहे.","kind":"ambiguous","lang":"mr","expected":["NS-027","NS-028"],"signal":"weak","top5":[{"id":"NS-027","title":"Brown wallet","score":0.23574},{"id":"NS-004","title":"Navy backpack","score":0.21675},{"id":"NS-028","title":"Brown wallet","score":0.20682},{"id":"NS-047","title":"Beige handbag","score":0.18343},{"id":"NS-025","title":"Brown wallet","score":0.1732}]},{"id":"Q52","text":"I lost black headphones with a checkerboard pattern over the right ear pad.","kind":"ambiguous","lang":"en","expected":["NS-033","NS-034"],"signal":"review","top5":[{"id":"NS-033","title":"Black headphones","score":0.56596},{"id":"NS-034","title":"Black headphones","score":0.54009},{"id":"NS-031","title":"Black headphones","score":0.53811},{"id":"NS-032","title":"Black headphones","score":0.49654},{"id":"NS-036","title":"Black headphones","score":0.48637}]},{"id":"Q53","text":"मेरी सिल्वर रंग की पानी की बोतल के ढक्कन पर पीली रबड़ की डोरी गाँठ लगाकर बाँधी थी।","kind":"ambiguous","lang":"hi","expected":["NS-040","NS-041"],"signal":"review","top5":[{"id":"NS-037","title":"Silver bottle","score":0.3734},{"id":"NS-038","title":"Silver bottle","score":0.37272},{"id":"NS-041","title":"Silver bottle","score":0.36016},{"id":"NS-040","title":"Silver bottle","score":0.35201},{"id":"NS-039","title":"Silver bottle","score":0.29381}]},{"id":"Q54","text":"माझ्या फिकट बदामी हातपिशवीच्या एका खिशाच्या साखळीला जांभळा गोंडा आहे.","kind":"ambiguous","lang":"mr","expected":["NS-046","NS-047"],"signal":"weak","top5":[{"id":"NS-043","title":"Beige handbag","score":0.19229},{"id":"NS-046","title":"Beige handbag","score":0.17538},{"id":"NS-030","title":"Tan wallet","score":0.17409},{"id":"NS-036","title":"Black headphones","score":0.13131},{"id":"NS-008","title":"Grey suitcase","score":0.11014}]},{"id":"S01","text":"मेरा बैग छूट गया, बड़ी चेन हरे रिबन से खींचनी पड़ती है।","kind":"match","lang":"hi","expected":["NS-001"],"signal":"review","top5":[{"id":"NS-001","title":"Navy backpack","score":0.29415},{"id":"NS-008","title":"Grey suitcase","score":0.24247},{"id":"NS-006","title":"Blue backpack","score":0.21669},{"id":"NS-010","title":"Grey suitcase","score":0.18303},{"id":"NS-004","title":"Navy backpack","score":0.17464}]},{"id":"S02","text":"दप्तर राहिलंय, बाटलीच्या खिशावर हिरवं चौकोनी कापड लावलंय.","kind":"match","lang":"mr","expected":["NS-002"],"signal":"weak","top5":[{"id":"NS-025","title":"Brown wallet","score":0.20601},{"id":"NS-004","title":"Navy backpack","score":0.19567},{"id":"NS-027","title":"Brown wallet","score":0.15206},{"id":"NS-002","title":"Navy backpack","score":0.1515},{"id":"NS-007","title":"Grey suitcase","score":0.11777}]},{"id":"S03","text":"I left my rucksack behind, the front zipper jingles because there's a little brass bell.","kind":"match","lang":"en","expected":["NS-003"],"signal":"review","top5":[{"id":"NS-003","title":"Navy backpack","score":0.30945},{"id":"NS-004","title":"Navy backpack","score":0.19133},{"id":"NS-006","title":"Blue backpack","score":0.18396},{"id":"NS-001","title":"Navy backpack","score":0.17479},{"id":"NS-036","title":"Black headphones","score":0.17031}]},{"id":"S04","text":"Mera blue backpack reh gaya, saamne wali zip pe orange ribbon hai.","kind":"match","lang":"hinglish","expected":["NS-004"],"signal":"review","top5":[{"id":"NS-004","title":"Navy backpack","score":0.53259},{"id":"NS-005","title":"Navy backpack","score":0.37183},{"id":"NS-006","title":"Blue backpack","score":0.36564},{"id":"NS-002","title":"Navy backpack","score":0.31912},{"id":"NS-001","title":"Navy backpack","score":0.28911}]},{"id":"S05","text":"बैग नहीं मिल रहा, दाहिने कंधे की पट्टी पर हरा रिबन है।","kind":"match","lang":"hi","expected":["NS-005"],"signal":"review","top5":[{"id":"NS-005","title":"Navy backpack","score":0.37989},{"id":"NS-001","title":"Navy backpack","score":0.30876},{"id":"NS-008","title":"Grey suitcase","score":0.30278},{"id":"NS-006","title":"Blue backpack","score":0.29804},{"id":"NS-002","title":"Navy backpack","score":0.18959}]},{"id":"S06","text":"माझी बॅग राहिली, मोठं झिप उघडायला करडी बुटाची लेस बांधलीय.","kind":"match","lang":"mr","expected":["NS-006"],"signal":"weak","top5":[{"id":"NS-002","title":"Navy backpack","score":0.21643},{"id":"NS-004","title":"Navy backpack","score":0.20582},{"id":"NS-047","title":"Beige handbag","score":0.19455},{"id":"NS-006","title":"Blue backpack","score":0.1815},{"id":"NS-036","title":"Black headphones","score":0.15176}]},{"id":"S07","text":"Has a grey roller case turned up? There's red fabric wound round the top grip.","kind":"match","lang":"en","expected":["NS-007"],"signal":"review","top5":[{"id":"NS-007","title":"Grey suitcase","score":0.38984},{"id":"NS-008","title":"Grey suitcase","score":0.26627},{"id":"NS-036","title":"Black headphones","score":0.16407},{"id":"NS-009","title":"Grey suitcase","score":0.15551},{"id":"NS-011","title":"Grey suitcase","score":0.13523}]},{"id":"S08","text":"Grey suitcase reh gaya, ek wheel nahi hai aur peela triangle sticker laga hai.","kind":"match","lang":"hinglish","expected":["NS-008"],"signal":"review","top5":[{"id":"NS-008","title":"Grey suitcase","score":0.61583},{"id":"NS-011","title":"Grey suitcase","score":0.44109},{"id":"NS-009","title":"Grey suitcase","score":0.3868},{"id":"NS-010","title":"Grey suitcase","score":0.3743},{"id":"NS-007","title":"Grey suitcase","score":0.35706}]},{"id":"S09","text":"मेरा सूटकेस छूट गया, कोने पर चाँद की तरह पिचका निशान है।","kind":"match","lang":"hi","expected":["NS-009"],"signal":"review","top5":[{"id":"NS-008","title":"Grey suitcase","score":0.37466},{"id":"NS-012","title":"Charcoal suitcase","score":0.31677},{"id":"NS-009","title":"Grey suitcase","score":0.23439},{"id":"NS-011","title":"Grey suitcase","score":0.22826},{"id":"NS-010","title":"Grey suitcase","score":0.18023}]},{"id":"S10","text":"माझी सुटकेस हरवली, बाजूच्या हँडलला निळ्या लोकरीचा झुबका आहे.","kind":"match","lang":"mr","expected":["NS-010"],"signal":"review","top5":[{"id":"NS-008","title":"Grey suitcase","score":0.35837},{"id":"NS-010","title":"Grey suitcase","score":0.33481},{"id":"NS-001","title":"Navy backpack","score":0.21503},{"id":"NS-002","title":"Navy backpack","score":0.21276},{"id":"NS-004","title":"Navy backpack","score":0.21147}]},{"id":"S11","text":"I lost a rolling case with a silver sticker you can feel the star on.","kind":"match","lang":"en","expected":["NS-011"],"signal":"review","top5":[{"id":"NS-011","title":"Grey suitcase","score":0.33603},{"id":"NS-008","title":"Grey suitcase","score":0.27532},{"id":"NS-012","title":"Charcoal suitcase","score":0.13066},{"id":"NS-015","title":"Steel lunchbox","score":0.08275},{"id":"NS-021","title":"Black folding umbrella","score":0.08155}]},{"id":"S12","text":"Suitcase reh gaya, neeche tape ke andar anda jaisa jala daag hai.","kind":"match","lang":"hinglish","expected":["NS-012"],"signal":"review","top5":[{"id":"NS-012","title":"Charcoal suitcase","score":0.2963},{"id":"NS-010","title":"Grey suitcase","score":0.22971},{"id":"NS-008","title":"Grey suitcase","score":0.20766},{"id":"NS-007","title":"Grey suitcase","score":0.19601},{"id":"NS-009","title":"Grey suitcase","score":0.16482}]},{"id":"S13","text":"मेरा स्टील का टिफिन छूट गया, ढक्कन पर नीली मछली बनी है।","kind":"match","lang":"hi","expected":["NS-013"],"signal":"review","top5":[{"id":"NS-013","title":"Steel lunchbox","score":0.39808},{"id":"NS-014","title":"Steel lunchbox","score":0.33438},{"id":"NS-017","title":"Steel lunchbox","score":0.32947},{"id":"NS-018","title":"Steel lunchbox","score":0.2833},{"id":"NS-015","title":"Steel lunchbox","score":0.23713}]},{"id":"S14","text":"जेवणाचा डबा राहिलाय, आतल्या वाटीच्या कडेवर दातासारखं काहीतरी उभं आहे.","kind":"match","lang":"mr","expected":["NS-014"],"signal":"review","top5":[{"id":"NS-014","title":"Steel lunchbox","score":0.38896},{"id":"NS-015","title":"Steel lunchbox","score":0.15651},{"id":"NS-017","title":"Steel lunchbox","score":0.15521},{"id":"NS-009","title":"Grey suitcase","score":0.13035},{"id":"NS-025","title":"Brown wallet","score":0.11948}]},{"id":"S15","text":"I left my tiffin behind, one latch is just a bit of copper wire.","kind":"match","lang":"en","expected":["NS-015"],"signal":"review","top5":[{"id":"NS-015","title":"Steel lunchbox","score":0.41029},{"id":"NS-014","title":"Steel lunchbox","score":0.28225},{"id":"NS-017","title":"Steel lunchbox","score":0.25304},{"id":"NS-018","title":"Steel lunchbox","score":0.2325},{"id":"NS-013","title":"Steel lunchbox","score":0.16444}]},{"id":"S16","text":"Steel tiffin reh gaya, lid pe purple dots aur do dabbe hain.","kind":"match","lang":"hinglish","expected":["NS-016"],"signal":"review","top5":[{"id":"NS-016","title":"Steel lunchbox","score":0.56232},{"id":"NS-017","title":"Steel lunchbox","score":0.55795},{"id":"NS-013","title":"Steel lunchbox","score":0.34057},{"id":"NS-014","title":"Steel lunchbox","score":0.32275},{"id":"NS-041","title":"Silver bottle","score":0.31368}]},{"id":"S17","text":"टिफिन छूट गया, ऊपर बैंगनी निशान हैं और नीचे चम्मच अटकती है।","kind":"match","lang":"hi","expected":["NS-017"],"signal":"review","top5":[{"id":"NS-017","title":"Steel lunchbox","score":0.36738},{"id":"NS-014","title":"Steel lunchbox","score":0.26887},{"id":"NS-016","title":"Steel lunchbox","score":0.22026},{"id":"NS-008","title":"Grey suitcase","score":0.18198},{"id":"NS-013","title":"Steel lunchbox","score":0.15214}]},{"id":"S18","text":"स्टीलचा डबा कुठे मिळाला का? हँडलवर निळी रबरी नळी चढवलीय.","kind":"match","lang":"mr","expected":["NS-018"],"signal":"weak","top5":[{"id":"NS-015","title":"Steel lunchbox","score":0.21966},{"id":"NS-037","title":"Silver bottle","score":0.217},{"id":"NS-038","title":"Silver bottle","score":0.19244},{"id":"NS-018","title":"Steel lunchbox","score":0.18834},{"id":"NS-041","title":"Silver bottle","score":0.18529}]},{"id":"S19","text":"Has anyone seen a folding brolly with a yellow string loop at the grip?","kind":"match","lang":"en","expected":["NS-019"],"signal":"review","top5":[{"id":"NS-019","title":"Black folding umbrella","score":0.29128},{"id":"NS-020","title":"Black folding umbrella","score":0.1924},{"id":"NS-021","title":"Black folding umbrella","score":0.17313},{"id":"NS-023","title":"Black folding umbrella","score":0.10423},{"id":"NS-022","title":"Black folding umbrella","score":0.08982}]},{"id":"S20","text":"Kaali umbrella chhoot gayi, ek rib pe taar aur safed dhaaga bandha hai.","kind":"match","lang":"hinglish","expected":["NS-020"],"signal":"review","top5":[{"id":"NS-020","title":"Black folding umbrella","score":0.5039},{"id":"NS-019","title":"Black folding umbrella","score":0.46721},{"id":"NS-022","title":"Black folding umbrella","score":0.41393},{"id":"NS-024","title":"Black folding umbrella","score":0.34775},{"id":"NS-023","title":"Black folding umbrella","score":0.33187}]},{"id":"S21","text":"काली छतरी छूट गई, नीला तारा है और लपेटने वाली पट्टी बटन से बंद होती है।","kind":"match","lang":"hi","expected":["NS-021"],"signal":"review","top5":[{"id":"NS-023","title":"Black folding umbrella","score":0.41686},{"id":"NS-021","title":"Black folding umbrella","score":0.30436},{"id":"NS-022","title":"Black folding umbrella","score":0.24448},{"id":"NS-020","title":"Black folding umbrella","score":0.2377},{"id":"NS-024","title":"Black folding umbrella","score":0.22691}]},{"id":"S22","text":"छत्री विसरलो, कडेपाशी लाल त्रिकोण शिवलेला आहे.","kind":"match","lang":"mr","expected":["NS-022"],"signal":"review","top5":[{"id":"NS-022","title":"Black folding umbrella","score":0.38202},{"id":"NS-019","title":"Black folding umbrella","score":0.15385},{"id":"NS-008","title":"Grey suitcase","score":0.13996},{"id":"NS-038","title":"Silver bottle","score":0.12415},{"id":"NS-025","title":"Brown wallet","score":0.12041}]},{"id":"S23","text":"I lost my umbrella with the blue star and the wrap that sticks like Velcro.","kind":"match","lang":"en","expected":["NS-023"],"signal":"review","top5":[{"id":"NS-023","title":"Black folding umbrella","score":0.41353},{"id":"NS-021","title":"Black folding umbrella","score":0.34566},{"id":"NS-019","title":"Black folding umbrella","score":0.27381},{"id":"NS-001","title":"Navy backpack","score":0.1971},{"id":"NS-008","title":"Grey suitcase","score":0.18567}]},{"id":"S24","text":"Black umbrella reh gayi, ek panel ke andar chamakdar tape ki line hai.","kind":"match","lang":"hinglish","expected":["NS-024"],"signal":"review","top5":[{"id":"NS-024","title":"Black folding umbrella","score":0.4769},{"id":"NS-020","title":"Black folding umbrella","score":0.32992},{"id":"NS-023","title":"Black folding umbrella","score":0.29872},{"id":"NS-022","title":"Black folding umbrella","score":0.2901},{"id":"NS-034","title":"Black headphones","score":0.27162}]},{"id":"S25","text":"मेरा भूरा बटुआ छूट गया, बायाँ कोना मोटे सफेद धागे से सिला है।","kind":"match","lang":"hi","expected":["NS-025"],"signal":"review","top5":[{"id":"NS-025","title":"Brown wallet","score":0.45115},{"id":"NS-026","title":"Brown wallet","score":0.23716},{"id":"NS-030","title":"Tan wallet","score":0.21294},{"id":"NS-029","title":"Brown wallet","score":0.18158},{"id":"NS-027","title":"Brown wallet","score":0.16701}]},{"id":"S26","text":"पाकीट राहिलंय, बाहेर उजवीकडे खाली पावसाच्या थेंबासारखा काळसर डाग आहे.","kind":"match","lang":"mr","expected":["NS-026"],"signal":"review","top5":[{"id":"NS-026","title":"Brown wallet","score":0.33966},{"id":"NS-012","title":"Charcoal suitcase","score":0.16667},{"id":"NS-022","title":"Black folding umbrella","score":0.15008},{"id":"NS-025","title":"Brown wallet","score":0.14902},{"id":"NS-034","title":"Black headphones","score":0.09725}]},{"id":"S27","text":"Has anyone handed in a brown wallet with green inside and a popper for coins?","kind":"match","lang":"en","expected":["NS-027"],"signal":"review","top5":[{"id":"NS-027","title":"Brown wallet","score":0.50349},{"id":"NS-028","title":"Brown wallet","score":0.41174},{"id":"NS-025","title":"Brown wallet","score":0.32807},{"id":"NS-026","title":"Brown wallet","score":0.31679},{"id":"NS-030","title":"Tan wallet","score":0.26929}]},{"id":"S28","text":"Brown wallet chhoot gaya, andar hara kapda hai aur coins ki zip wali pocket hai.","kind":"match","lang":"hinglish","expected":["NS-028"],"signal":"review","top5":[{"id":"NS-028","title":"Brown wallet","score":0.60242},{"id":"NS-027","title":"Brown wallet","score":0.57714},{"id":"NS-025","title":"Brown wallet","score":0.49864},{"id":"NS-026","title":"Brown wallet","score":0.48977},{"id":"NS-029","title":"Brown wallet","score":0.40388}]},{"id":"S29","text":"मेरा बटुआ छूट गया, सामने चमड़े में पत्ते की छाप बनी है।","kind":"match","lang":"hi","expected":["NS-029"],"signal":"review","top5":[{"id":"NS-029","title":"Brown wallet","score":0.27304},{"id":"NS-030","title":"Tan wallet","score":0.25554},{"id":"NS-025","title":"Brown wallet","score":0.22279},{"id":"NS-026","title":"Brown wallet","score":0.19847},{"id":"NS-008","title":"Grey suitcase","score":0.15411}]},{"id":"S30","text":"पाकीट हरवलंय, वरच्या कोपऱ्यातल्या भोकाला पितळेची कडी आहे.","kind":"match","lang":"mr","expected":["NS-030"],"signal":"review","top5":[{"id":"NS-014","title":"Steel lunchbox","score":0.28715},{"id":"NS-015","title":"Steel lunchbox","score":0.27789},{"id":"NS-025","title":"Brown wallet","score":0.23584},{"id":"NS-017","title":"Steel lunchbox","score":0.21473},{"id":"NS-030","title":"Tan wallet","score":0.19373}]},{"id":"S31","text":"I left my headphones behind, there's a little white half moon on the left side.","kind":"match","lang":"en","expected":["NS-031"],"signal":"review","top5":[{"id":"NS-031","title":"Black headphones","score":0.57684},{"id":"NS-035","title":"Black headphones","score":0.33725},{"id":"NS-036","title":"Black headphones","score":0.32721},{"id":"NS-033","title":"Black headphones","score":0.30066},{"id":"NS-034","title":"Black headphones","score":0.29639}]},{"id":"S32","text":"Headphones chhoot gaye, upar tooti band pe purple dhari wala kapda lapeta hai.","kind":"match","lang":"hinglish","expected":["NS-032"],"signal":"review","top5":[{"id":"NS-032","title":"Black headphones","score":0.61681},{"id":"NS-036","title":"Black headphones","score":0.46831},{"id":"NS-031","title":"Black headphones","score":0.46808},{"id":"NS-034","title":"Black headphones","score":0.45363},{"id":"NS-033","title":"Black headphones","score":0.44042}]},{"id":"S33","text":"मेरे हेडफोन छूट गए, सिर्फ दाएँ कुशन पर चौखाने वाला खोल चढ़ा है।","kind":"match","lang":"hi","expected":["NS-033"],"signal":"review","top5":[{"id":"NS-036","title":"Black headphones","score":0.4639},{"id":"NS-031","title":"Black headphones","score":0.43888},{"id":"NS-034","title":"Black headphones","score":0.43483},{"id":"NS-033","title":"Black headphones","score":0.41343},{"id":"NS-032","title":"Black headphones","score":0.33149}]},{"id":"S34","text":"हेडफोन राहिलेत, दोन्ही कानांच्या गाद्यांना चौकटीचं कापड चढवलंय.","kind":"match","lang":"mr","expected":["NS-034"],"signal":"review","top5":[{"id":"NS-034","title":"Black headphones","score":0.6019},{"id":"NS-032","title":"Black headphones","score":0.50725},{"id":"NS-033","title":"Black headphones","score":0.46015},{"id":"NS-031","title":"Black headphones","score":0.44655},{"id":"NS-036","title":"Black headphones","score":0.42558}]},{"id":"S35","text":"My headphones have a neon green triangle right where the left earpiece folds.","kind":"match","lang":"en","expected":["NS-035"],"signal":"review","top5":[{"id":"NS-035","title":"Black headphones","score":0.69961},{"id":"NS-031","title":"Black headphones","score":0.49941},{"id":"NS-033","title":"Black headphones","score":0.42253},{"id":"NS-034","title":"Black headphones","score":0.39316},{"id":"NS-036","title":"Black headphones","score":0.36839}]},{"id":"S36","text":"Mere headphones reh gaye, right hinge pe laal zip tie daali hui hai.","kind":"match","lang":"hinglish","expected":["NS-036"],"signal":"review","top5":[{"id":"NS-036","title":"Black headphones","score":0.57904},{"id":"NS-035","title":"Black headphones","score":0.41353},{"id":"NS-031","title":"Black headphones","score":0.38427},{"id":"NS-033","title":"Black headphones","score":0.36814},{"id":"NS-034","title":"Black headphones","score":0.35983}]},{"id":"S37","text":"मेरी बोतल छूट गई, नीचे काला तीर और ढक्कन पर नीला रबड़ का छल्ला है।","kind":"match","lang":"hi","expected":["NS-037"],"signal":"review","top5":[{"id":"NS-037","title":"Silver bottle","score":0.40862},{"id":"NS-042","title":"Silver bottle","score":0.3554},{"id":"NS-039","title":"Silver bottle","score":0.31759},{"id":"NS-038","title":"Silver bottle","score":0.29238},{"id":"NS-040","title":"Silver bottle","score":0.27293}]},{"id":"S38","text":"पाण्याची बाटली राहिली, मानेवर दोन आडवे ओरखडे आणि झाकणाला लाल दोरी आहे.","kind":"match","lang":"mr","expected":["NS-038"],"signal":"review","top5":[{"id":"NS-038","title":"Silver bottle","score":0.42098},{"id":"NS-039","title":"Silver bottle","score":0.30752},{"id":"NS-037","title":"Silver bottle","score":0.29948},{"id":"NS-040","title":"Silver bottle","score":0.18902},{"id":"NS-022","title":"Black folding umbrella","score":0.17475}]},{"id":"S39","text":"My bottle has a pale blue lid and a black arrow drawn on the bottom.","kind":"match","lang":"en","expected":["NS-039"],"signal":"review","top5":[{"id":"NS-039","title":"Silver bottle","score":0.59338},{"id":"NS-037","title":"Silver bottle","score":0.54748},{"id":"NS-042","title":"Silver bottle","score":0.38362},{"id":"NS-040","title":"Silver bottle","score":0.31666},{"id":"NS-038","title":"Silver bottle","score":0.26922}]},{"id":"S40","text":"Steel bottle reh gayi, cap pe peela rubber band ganth wala, body ekdum plain.","kind":"match","lang":"hinglish","expected":["NS-040"],"signal":"review","top5":[{"id":"NS-040","title":"Silver bottle","score":0.40737},{"id":"NS-041","title":"Silver bottle","score":0.33071},{"id":"NS-042","title":"Silver bottle","score":0.32678},{"id":"NS-038","title":"Silver bottle","score":0.29855},{"id":"NS-039","title":"Silver bottle","score":0.28509}]},{"id":"S41","text":"बोतल छूट गई, ढक्कन पर पीली डोरी है और बीच में गोल गड्ढा है।","kind":"match","lang":"hi","expected":["NS-041"],"signal":"review","top5":[{"id":"NS-040","title":"Silver bottle","score":0.44326},{"id":"NS-041","title":"Silver bottle","score":0.39565},{"id":"NS-038","title":"Silver bottle","score":0.36347},{"id":"NS-042","title":"Silver bottle","score":0.32377},{"id":"NS-037","title":"Silver bottle","score":0.28758}]},{"id":"S42","text":"स्टीलची बाटली राहिली, काळं झाकण आहे आणि मानेवर उभा खोल ओरखडा आहे.","kind":"match","lang":"mr","expected":["NS-042"],"signal":"review","top5":[{"id":"NS-042","title":"Silver bottle","score":0.32367},{"id":"NS-039","title":"Silver bottle","score":0.3021},{"id":"NS-041","title":"Silver bottle","score":0.28131},{"id":"NS-037","title":"Silver bottle","score":0.28066},{"id":"NS-038","title":"Silver bottle","score":0.26734}]},{"id":"S43","text":"I left my handbag behind, there are wooden cube beads at the handle attachment.","kind":"match","lang":"en","expected":["NS-043"],"signal":"review","top5":[{"id":"NS-043","title":"Beige handbag","score":0.40408},{"id":"NS-048","title":"Beige handbag","score":0.27174},{"id":"NS-047","title":"Beige handbag","score":0.22639},{"id":"NS-008","title":"Grey suitcase","score":0.18609},{"id":"NS-044","title":"Beige handbag","score":0.17217}]},{"id":"S44","text":"Beige handbag reh gaya, saamne pocket pe gol si metal ghanti hai.","kind":"match","lang":"hinglish","expected":["NS-044"],"signal":"review","top5":[{"id":"NS-044","title":"Beige handbag","score":0.51814},{"id":"NS-048","title":"Beige handbag","score":0.36374},{"id":"NS-046","title":"Beige handbag","score":0.33641},{"id":"NS-043","title":"Beige handbag","score":0.32593},{"id":"NS-047","title":"Beige handbag","score":0.31507}]},{"id":"S45","text":"मेरा हैंडबैग छूट गया, फ्लैप के अंदर गहरे नीले धागे से आधा चाँद बना है।","kind":"match","lang":"hi","expected":["NS-045"],"signal":"review","top5":[{"id":"NS-045","title":"Beige handbag","score":0.27016},{"id":"NS-001","title":"Navy backpack","score":0.2208},{"id":"NS-002","title":"Navy backpack","score":0.21935},{"id":"NS-047","title":"Beige handbag","score":0.21363},{"id":"NS-004","title":"Navy backpack","score":0.20058}]},{"id":"S46","text":"पर्स राहिली, बाहेरच्या खिशाच्या झिपला जांभळा झुबका लटकतोय.","kind":"match","lang":"mr","expected":["NS-046"],"signal":"weak","top5":[{"id":"NS-046","title":"Beige handbag","score":0.21047},{"id":"NS-030","title":"Tan wallet","score":0.18635},{"id":"NS-025","title":"Brown wallet","score":0.17911},{"id":"NS-047","title":"Beige handbag","score":0.11593},{"id":"NS-026","title":"Brown wallet","score":0.10995}]},{"id":"S47","text":"My handbag vanished, the zip inside has a little bunch of purple yarn dangling off it.","kind":"match","lang":"en","expected":["NS-047"],"signal":"review","top5":[{"id":"NS-047","title":"Beige handbag","score":0.38602},{"id":"NS-008","title":"Grey suitcase","score":0.29519},{"id":"NS-046","title":"Beige handbag","score":0.29374},{"id":"NS-048","title":"Beige handbag","score":0.23651},{"id":"NS-001","title":"Navy backpack","score":0.22065}]},{"id":"S48","text":"Handbag chhoot gaya, andar pocket ki zip pe ek gol lakdi ka bead latakta hai.","kind":"match","lang":"hinglish","expected":["NS-048"],"signal":"review","top5":[{"id":"NS-048","title":"Beige handbag","score":0.28236},{"id":"NS-047","title":"Beige handbag","score":0.27308},{"id":"NS-046","title":"Beige handbag","score":0.25741},{"id":"NS-036","title":"Black headphones","score":0.16071},{"id":"NS-043","title":"Beige handbag","score":0.15401}]},{"id":"L01","text":"என் அடர் நீலப் பையின் ஜிப் பிடி உடைந்ததால் அதில் பச்சை ரிப்பன் கட்டியிருந்தேன்.","kind":"match","lang":"ta","expected":["NS-001"],"signal":"review","top5":[{"id":"NS-001","title":"Navy backpack","score":0.33169},{"id":"NS-002","title":"Navy backpack","score":0.3172},{"id":"NS-006","title":"Blue backpack","score":0.21558},{"id":"NS-004","title":"Navy backpack","score":0.20414},{"id":"NS-036","title":"Black headphones","score":0.16096}]},{"id":"L02","text":"என் சாம்பல் நிறப் பெட்டியில் ஒரு சக்கரம் இல்லை. மஞ்சள் முக்கோண ஸ்டிக்கர் ஒட்டியிருக்கும்.","kind":"match","lang":"ta","expected":["NS-008"],"signal":"review","top5":[{"id":"NS-008","title":"Grey suitcase","score":0.36629},{"id":"NS-012","title":"Charcoal suitcase","score":0.14178},{"id":"NS-017","title":"Steel lunchbox","score":0.13818},{"id":"NS-011","title":"Grey suitcase","score":0.13416},{"id":"NS-016","title":"Steel lunchbox","score":0.11968}]},{"id":"L03","text":"என் சாப்பாட்டு டப்பாவின் பக்கக் கொக்கிக்குப் பதிலாக செம்புக் கம்பியை வளைத்து மாட்டியிருந்தேன்.","kind":"match","lang":"ta","expected":["NS-015"],"signal":"review","top5":[{"id":"NS-015","title":"Steel lunchbox","score":0.39618},{"id":"NS-014","title":"Steel lunchbox","score":0.32258},{"id":"NS-018","title":"Steel lunchbox","score":0.21454},{"id":"NS-017","title":"Steel lunchbox","score":0.18247},{"id":"NS-038","title":"Silver bottle","score":0.17043}]},{"id":"L04","text":"என் கருப்புக் குடையின் ஓரத்தில் முக்கோணமாகச் சிவப்புத் துணி வைத்துத் தைத்திருந்தேன்.","kind":"match","lang":"ta","expected":["NS-022"],"signal":"weak","top5":[{"id":"NS-022","title":"Black folding umbrella","score":0.17865},{"id":"NS-036","title":"Black headphones","score":0.16824},{"id":"NS-025","title":"Brown wallet","score":0.15074},{"id":"NS-007","title":"Grey suitcase","score":0.14965},{"id":"NS-034","title":"Black headphones","score":0.14426}]},{"id":"L05","text":"আমার গাঢ় নীল ব্যাগের ডান কাঁধের ফিতায় একটা সবুজ ফিতে বাঁধা ছিল।","kind":"match","lang":"bn","expected":["NS-005"],"signal":"review","top5":[{"id":"NS-005","title":"Navy backpack","score":0.40974},{"id":"NS-004","title":"Navy backpack","score":0.32131},{"id":"NS-002","title":"Navy backpack","score":0.27895},{"id":"NS-006","title":"Blue backpack","score":0.23029},{"id":"NS-001","title":"Navy backpack","score":0.21097}]},{"id":"L06","text":"আমার ধূসর সুটকেসে গোল রুপোলি স্টিকার আছে। হাত দিলে তারার ছাপটা উঁচু বোঝা যায়।","kind":"match","lang":"bn","expected":["NS-011"],"signal":"review","top5":[{"id":"NS-011","title":"Grey suitcase","score":0.33591},{"id":"NS-008","title":"Grey suitcase","score":0.20007},{"id":"NS-007","title":"Grey suitcase","score":0.17847},{"id":"NS-012","title":"Charcoal suitcase","score":0.15693},{"id":"NS-010","title":"Grey suitcase","score":0.11751}]},{"id":"L07","text":"আমার ভাঁজ করা কালো ছাতার হাতলে কবজিতে পরার জন্য হলুদ দড়ির ফাঁস ছিল।","kind":"match","lang":"bn","expected":["NS-019"],"signal":"review","top5":[{"id":"NS-019","title":"Black folding umbrella","score":0.29277},{"id":"NS-032","title":"Black headphones","score":0.23398},{"id":"NS-036","title":"Black headphones","score":0.21285},{"id":"NS-020","title":"Black folding umbrella","score":0.19114},{"id":"NS-023","title":"Black folding umbrella","score":0.14272}]},{"id":"L08","text":"আমার হেডফোনের শুধু ডান কানের প্যাডে ছককাটা কাপড়ের ঢাকা আছে।","kind":"match","lang":"bn","expected":["NS-033"],"signal":"review","top5":[{"id":"NS-034","title":"Black headphones","score":0.53213},{"id":"NS-033","title":"Black headphones","score":0.48379},{"id":"NS-031","title":"Black headphones","score":0.44371},{"id":"NS-036","title":"Black headphones","score":0.41452},{"id":"NS-032","title":"Black headphones","score":0.39851}]},{"id":"L09","text":"મારા સ્ટીલના ડબ્બાના ઢાંકણા પર નાની વાદળી માછલી દોરેલી છે.","kind":"match","lang":"gu","expected":["NS-013"],"signal":"review","top5":[{"id":"NS-013","title":"Steel lunchbox","score":0.49958},{"id":"NS-039","title":"Silver bottle","score":0.22036},{"id":"NS-017","title":"Steel lunchbox","score":0.19399},{"id":"NS-041","title":"Silver bottle","score":0.18653},{"id":"NS-014","title":"Steel lunchbox","score":0.16824}]},{"id":"L10","text":"મારા ભૂરા પાકીટના જમણા ખૂણે નીચે પાણીના ટીપા જેવું ઘેરું નિશાન છે.","kind":"match","lang":"gu","expected":["NS-026"],"signal":"review","top5":[{"id":"NS-026","title":"Brown wallet","score":0.33188},{"id":"NS-039","title":"Silver bottle","score":0.19193},{"id":"NS-037","title":"Silver bottle","score":0.16339},{"id":"NS-012","title":"Charcoal suitcase","score":0.16031},{"id":"NS-025","title":"Brown wallet","score":0.10779}]},{"id":"L11","text":"મારા હેડફોનનો જમણો સાંધો તૂટી ગયો હતો એટલે લાલ પ્લાસ્ટિકની પટ્ટીથી બાંધ્યો હતો.","kind":"match","lang":"gu","expected":["NS-036"],"signal":"review","top5":[{"id":"NS-036","title":"Black headphones","score":0.47376},{"id":"NS-032","title":"Black headphones","score":0.35702},{"id":"NS-031","title":"Black headphones","score":0.31366},{"id":"NS-034","title":"Black headphones","score":0.28481},{"id":"NS-033","title":"Black headphones","score":0.24536}]},{"id":"L12","text":"મારી આછા બદામી રંગની હેન્ડબેગના હાથા પર લાકડાના ચોરસ મણકા છે.","kind":"match","lang":"gu","expected":["NS-043"],"signal":"review","top5":[{"id":"NS-043","title":"Beige handbag","score":0.41617},{"id":"NS-048","title":"Beige handbag","score":0.28336},{"id":"NS-046","title":"Beige handbag","score":0.26542},{"id":"NS-047","title":"Beige handbag","score":0.26315},{"id":"NS-045","title":"Beige handbag","score":0.24806}]},{"id":"L13","text":"నా నల్ల గొడుగు లోపల ఒక వైపు వెండి రంగు టేపు పొడవుగా అంటించి ఉంది.","kind":"match","lang":"te","expected":["NS-024"],"signal":"weak","top5":[{"id":"NS-024","title":"Black folding umbrella","score":0.17285},{"id":"NS-020","title":"Black folding umbrella","score":0.15922},{"id":"NS-025","title":"Brown wallet","score":0.13693},{"id":"NS-034","title":"Black headphones","score":0.12465},{"id":"NS-019","title":"Black folding umbrella","score":0.11501}]},{"id":"L14","text":"నా గోధుమ రంగు పర్సు లోపల ఆకుపచ్చ గుడ్డ ఉంటుంది. చిల్లర పెట్టే జేబుకి జిప్ ఉంది.","kind":"match","lang":"te","expected":["NS-028"],"signal":"review","top5":[{"id":"NS-028","title":"Brown wallet","score":0.28981},{"id":"NS-027","title":"Brown wallet","score":0.28584},{"id":"NS-008","title":"Grey suitcase","score":0.16118},{"id":"NS-004","title":"Navy backpack","score":0.14957},{"id":"NS-007","title":"Grey suitcase","score":0.13126}]},{"id":"L15","text":"నా స్టీల్ సీసా మెడ దగ్గర రెండు సమాంతర గీతలు ఉన్నాయి. మూతకి ఎర్ర తాడు కట్టి ఉంది.","kind":"match","lang":"te","expected":["NS-038"],"signal":"review","top5":[{"id":"NS-038","title":"Silver bottle","score":0.37817},{"id":"NS-042","title":"Silver bottle","score":0.29496},{"id":"NS-041","title":"Silver bottle","score":0.24605},{"id":"NS-040","title":"Silver bottle","score":0.19069},{"id":"NS-014","title":"Steel lunchbox","score":0.18346}]},{"id":"L16","text":"నా లేత గోధుమ రంగు చేతి సంచిలో లోపలి జేబు జిప్‌కి ఊదా రంగు ఉన్ని కుచ్చు ఉంది.","kind":"match","lang":"te","expected":["NS-047"],"signal":"review","top5":[{"id":"NS-047","title":"Beige handbag","score":0.38091},{"id":"NS-046","title":"Beige handbag","score":0.26458},{"id":"NS-048","title":"Beige handbag","score":0.19325},{"id":"NS-004","title":"Navy backpack","score":0.17889},{"id":"NS-007","title":"Grey suitcase","score":0.1472}]}];
+function tokens(text) {
+  return text.normalize('NFC').toLowerCase().replace(/[\u200C\u200D]/gu, '')
+    .match(/[\p{L}\p{M}\p{N}]+/gu) ?? [];
+}
+
+function recordText(item) {
+  return item.title && item.feature ? `${item.title}. ${item.feature}. ${item.text}` : item.text;
+}
+
+function keywords(query, items, rich = true) {
+  const terms = [...new Set(tokens(query))];
+  if (!terms.length || !items.length) return [];
+
+  const documents = items.map(item => {
+    const words = tokens(rich ? recordText(item) : item.text);
+    const counts = new Map();
+    for (const word of words) counts.set(word, (counts.get(word) ?? 0) + 1);
+    return { item, counts, length: words.length };
+  });
+
+  const averageLength = documents.reduce((sum, doc) => sum + doc.length, 0) / documents.length || 1;
+  const weights = terms.map(term => {
+    const frequency = documents.filter(doc => doc.counts.has(term)).length;
+    return Math.log1p((documents.length - frequency + 0.5) / (frequency + 0.5));
+  });
+  const k = 1.2;
+  const b = 0.75;
+
+  return documents.map(({ item, counts, length }) => {
+    const normalization = k * (1 - b + b * length / averageLength);
+    const score = terms.reduce((sum, term, index) => {
+      const count = counts.get(term) ?? 0;
+      return sum + weights[index] * count * (k + 1) / (count + normalization);
+    }, 0);
+    return { item, score };
+  }).filter(result => result.score > 0).sort((a, b) => b.score - a.score);
+}
+
+
+function review(score,cutoff) {
+  if (score==null) return 'empty'
+  if (cutoff==null) return 'unrated'
+  return Number(score.toFixed(5))<cutoff?'weak':'review'
+}
+
+
+const picker = document.querySelector('#replay-picker');
+const custom = document.querySelector('#custom-search');
+const reference = document.querySelector('#reference');
+const referenceText = document.querySelector('#replay-truth');
+const exampleNames = {D01:'Dadar → Bandra',S02:'मराठी · Schoolbag',H01:'Wired headphones',H02:'Square pattern',Q49:'Two lunchboxes',Q43:'Missing suitcase',Q45:'Missed warning',L08:'Bengali near miss'};
+const languageNamesForReplay = {hi:'Hindi',en:'English',mr:'Marathi',hinglish:'Hinglish',bn:'Bengali',ta:'Tamil',te:'Telugu',gu:'Gujarati'};
+for (const row of saved) {
+  const label = [row.id, languageNamesForReplay[row.lang] || row.lang, row.text].join(' · ');
+  picker.append(new Option(label,row.id));
+}
+
+async function localRequest(path,options) {
+  if (path==='/api/info') return {ok:true,json:async()=>({items:inventory,configured:true})};
+  const {mode,query,station,category}=JSON.parse(options.body);
+  const pool = inventory.filter(item=>(!station || station===item.station) && (!category || category===item.category));
+  if (mode==='semantic') {
+    const savedRow=saved.find(row=>row.id===picker.value);
+    if (!savedRow || query!==savedRow.text || !queryInput.readOnly || station || category) throw Error('Select a saved case');
+    const results=savedRow.top5.map(hit=>({item:inventory.find(item=>item.id===hit.id),score:hit.score}));
+    return {ok:true,json:async()=>({results,mode,signal:savedRow.signal})};
+  }
+  const results=keywords(query,pool).slice(0,5);
+  const cutoff = station || category ? null : 10.89953;
+  return {ok:true,json:async()=>({results,mode,signal:review(results[0]?.score,cutoff)})};
+}
+
+function switchDeskMode(row,preferKeyword=false) {
+  const recorded=Boolean(row);
+  showRegister(false);
+  questionLanguage=row?.lang==='mr'?'mr':row?.lang==='hi'?'hi':'en';
+  configured=recorded;
+  reportingDesk.value=row?.id==='D01' ? 'Dadar' : '';
+  stationSelect.value='';
+  categorySelect.value='';
+  stationSelect.disabled=recorded;
+  categorySelect.disabled=recorded;
+  semanticMode.disabled=!recorded;
+  semanticMode.checked=recorded && !preferKeyword;
+  keywordMode.checked=!semanticMode.checked;
+  queryInput.readOnly=recorded;
+  queryInput.setCustomValidity('');
+  queryInput.value=row?.text || '';
+  queryInput.removeAttribute('lang');
+  picker.value=row?.id || '';
+  for (const btn of document.querySelectorAll('#quick-cases button')) btn.setAttribute('aria-pressed',String(btn.dataset.id===row?.id));
+  reference.open=false;
+  reference.hidden=!recorded;
+  custom.hidden=!recorded;
+  document.querySelector('#mode-status-label').textContent=recorded?'Recorded Param 2 · Offline':'Custom keyword search · Offline';
+  document.querySelector('#engine-help').textContent=recorded?'Compare recorded Param 2 results with keyword search on the same report.':'New text uses BM25 on this device. Run the server with event access for live Param 2.';
+  document.querySelector('#pick-label').textContent=recorded?'Recorded report':'Return to a recorded report';
+  if (!row) {queryInput.focus(); return;}
+  queryInput.lang=row.lang==='hinglish'?'hi-Latn':row.lang;
+  const split=row.id==='D01'?'Walkthrough only':row.id.startsWith('S')?'Short':row.id.startsWith('L')?'Additional language':row.id.startsWith('C') || /^Q0[1-6]$/.test(row.id)?'Development':'Main';
+  reference.querySelector('summary').textContent=row.kind==='desk'?'Reveal human check':'Reveal expected record';
+  const deskNotes={"H01":"No record documents the Sony MDR-ZX310AP model number or a built-in microphone.","H02":"No lunchbox record documents a square pattern on the lid."};
+  referenceText.textContent=row.kind==='desk'?'Human-written · No target ID. '+deskNotes[row.id]:split+' · '+(row.expected.length?'Expected '+row.expected.join(' or '):'Absent from this register');
+  search(formValues(),semanticMode.checked?'semantic':'keyword',false);
+}
+picker.addEventListener('change',()=>switchDeskMode(saved.find(q=>q.id===picker.value)));
+custom.addEventListener('click',()=>switchDeskMode(null));
+for (const key of Object.keys(exampleNames)) {
+  const one=make('button','outline',exampleNames[key]);
+  one.type='button';one.dataset.id=key;
+  one.addEventListener('click',()=>switchDeskMode(saved.find(row=>row.id===key)));
+  document.querySelector('#quick-cases').append(one);
+}
+initialize().then(()=>{
+  const params=new URLSearchParams(location.search);
+  const initial=saved.find(q=>q.id===params.get('case'))||saved[0];
+  switchDeskMode(initial,params.get('mode')==='keyword');
+});
+
+
+</script></body>
+</html>

@@ -1,0 +1,717 @@
+{
+  "mode": "semantic",
+  "split": "languages",
+  "system": {
+    "name": "Param 2 Embedding",
+    "model": "param2-embedding",
+    "instruction": null,
+    "queryBatch": 1,
+    "strategy": "rich-language-centered-cosine-v2"
+  },
+  "corpusHash": "414efddb5e81db759f8e943bc7d708e3db77aa3b734b10de5cb0b173b571dae6",
+  "queriesHash": "000107bbb894cd7ea946cf2952c680139561e81520e3b98cab0d6d592e1fc433",
+  "cutoff": 0.24943,
+  "metrics": {
+    "unique": {
+      "all unique targets": {
+        "n": 16,
+        "top1": 15,
+        "top3": 16,
+        "top5": 16,
+        "mrr": 0.96875
+      },
+      "cross-language": {
+        "n": 16,
+        "top1": 15,
+        "top3": 16,
+        "top5": 16,
+        "mrr": 0.96875
+      },
+      "ta": {
+        "n": 4,
+        "top1": 4,
+        "top3": 4,
+        "top5": 4,
+        "mrr": 1
+      },
+      "bn": {
+        "n": 4,
+        "top1": 3,
+        "top3": 4,
+        "top5": 4,
+        "mrr": 0.875
+      },
+      "gu": {
+        "n": 4,
+        "top1": 4,
+        "top3": 4,
+        "top5": 4,
+        "mrr": 1
+      },
+      "te": {
+        "n": 4,
+        "top1": 4,
+        "top3": 4,
+        "top5": 4,
+        "mrr": 1
+      }
+    },
+    "ambiguous": {
+      "n": 0,
+      "twoOrMoreExpectedInTop3": 0
+    },
+    "absent": {
+      "n": 0,
+      "returnedAny": 0
+    },
+    "warning": {
+      "flaggedAbsent": 0,
+      "unflaggedAbsent": 0,
+      "flaggedPresent": 2,
+      "correctTop3WithoutWarning": 14
+    }
+  },
+  "rows": [
+    {
+      "id": "L01",
+      "text": "என் அடர் நீலப் பையின் ஜிப் பிடி உடைந்ததால் அதில் பச்சை ரிப்பன் கட்டியிருந்தேன்.",
+      "lang": "ta",
+      "expected": [
+        "NS-001"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-001",
+          "title": "Navy backpack",
+          "score": 0.33169
+        },
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 0.3172
+        },
+        {
+          "id": "NS-006",
+          "title": "Blue backpack",
+          "score": 0.21558
+        },
+        {
+          "id": "NS-004",
+          "title": "Navy backpack",
+          "score": 0.20414
+        },
+        {
+          "id": "NS-036",
+          "title": "Black headphones",
+          "score": 0.16096
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L02",
+      "text": "என் சாம்பல் நிறப் பெட்டியில் ஒரு சக்கரம் இல்லை. மஞ்சள் முக்கோண ஸ்டிக்கர் ஒட்டியிருக்கும்.",
+      "lang": "ta",
+      "expected": [
+        "NS-008"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-008",
+          "title": "Grey suitcase",
+          "score": 0.36629
+        },
+        {
+          "id": "NS-012",
+          "title": "Charcoal suitcase",
+          "score": 0.14178
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 0.13818
+        },
+        {
+          "id": "NS-011",
+          "title": "Grey suitcase",
+          "score": 0.13416
+        },
+        {
+          "id": "NS-016",
+          "title": "Steel lunchbox",
+          "score": 0.11968
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L03",
+      "text": "என் சாப்பாட்டு டப்பாவின் பக்கக் கொக்கிக்குப் பதிலாக செம்புக் கம்பியை வளைத்து மாட்டியிருந்தேன்.",
+      "lang": "ta",
+      "expected": [
+        "NS-015"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-015",
+          "title": "Steel lunchbox",
+          "score": 0.39618
+        },
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 0.32258
+        },
+        {
+          "id": "NS-018",
+          "title": "Steel lunchbox",
+          "score": 0.21454
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 0.18247
+        },
+        {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "score": 0.17043
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L04",
+      "text": "என் கருப்புக் குடையின் ஓரத்தில் முக்கோணமாகச் சிவப்புத் துணி வைத்துத் தைத்திருந்தேன்.",
+      "lang": "ta",
+      "expected": [
+        "NS-022"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-022",
+          "title": "Black folding umbrella",
+          "score": 0.17865
+        },
+        {
+          "id": "NS-036",
+          "title": "Black headphones",
+          "score": 0.16824
+        },
+        {
+          "id": "NS-025",
+          "title": "Brown wallet",
+          "score": 0.15074
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 0.14965
+        },
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 0.14426
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "L05",
+      "text": "আমার গাঢ় নীল ব্যাগের ডান কাঁধের ফিতায় একটা সবুজ ফিতে বাঁধা ছিল।",
+      "lang": "bn",
+      "expected": [
+        "NS-005"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-005",
+          "title": "Navy backpack",
+          "score": 0.40974
+        },
+        {
+          "id": "NS-004",
+          "title": "Navy backpack",
+          "score": 0.32131
+        },
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 0.27895
+        },
+        {
+          "id": "NS-006",
+          "title": "Blue backpack",
+          "score": 0.23029
+        },
+        {
+          "id": "NS-001",
+          "title": "Navy backpack",
+          "score": 0.21097
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L06",
+      "text": "আমার ধূসর সুটকেসে গোল রুপোলি স্টিকার আছে। হাত দিলে তারার ছাপটা উঁচু বোঝা যায়।",
+      "lang": "bn",
+      "expected": [
+        "NS-011"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-011",
+          "title": "Grey suitcase",
+          "score": 0.33591
+        },
+        {
+          "id": "NS-008",
+          "title": "Grey suitcase",
+          "score": 0.20007
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 0.17847
+        },
+        {
+          "id": "NS-012",
+          "title": "Charcoal suitcase",
+          "score": 0.15693
+        },
+        {
+          "id": "NS-010",
+          "title": "Grey suitcase",
+          "score": 0.11751
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L07",
+      "text": "আমার ভাঁজ করা কালো ছাতার হাতলে কবজিতে পরার জন্য হলুদ দড়ির ফাঁস ছিল।",
+      "lang": "bn",
+      "expected": [
+        "NS-019"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-019",
+          "title": "Black folding umbrella",
+          "score": 0.29277
+        },
+        {
+          "id": "NS-032",
+          "title": "Black headphones",
+          "score": 0.23398
+        },
+        {
+          "id": "NS-036",
+          "title": "Black headphones",
+          "score": 0.21285
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 0.19114
+        },
+        {
+          "id": "NS-023",
+          "title": "Black folding umbrella",
+          "score": 0.14272
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L08",
+      "text": "আমার হেডফোনের শুধু ডান কানের প্যাডে ছককাটা কাপড়ের ঢাকা আছে।",
+      "lang": "bn",
+      "expected": [
+        "NS-033"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 2,
+      "top5": [
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 0.53213
+        },
+        {
+          "id": "NS-033",
+          "title": "Black headphones",
+          "score": 0.48379
+        },
+        {
+          "id": "NS-031",
+          "title": "Black headphones",
+          "score": 0.44371
+        },
+        {
+          "id": "NS-036",
+          "title": "Black headphones",
+          "score": 0.41452
+        },
+        {
+          "id": "NS-032",
+          "title": "Black headphones",
+          "score": 0.39851
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L09",
+      "text": "મારા સ્ટીલના ડબ્બાના ઢાંકણા પર નાની વાદળી માછલી દોરેલી છે.",
+      "lang": "gu",
+      "expected": [
+        "NS-013"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 0.49958
+        },
+        {
+          "id": "NS-039",
+          "title": "Silver bottle",
+          "score": 0.22036
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 0.19399
+        },
+        {
+          "id": "NS-041",
+          "title": "Silver bottle",
+          "score": 0.18653
+        },
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 0.16824
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L10",
+      "text": "મારા ભૂરા પાકીટના જમણા ખૂણે નીચે પાણીના ટીપા જેવું ઘેરું નિશાન છે.",
+      "lang": "gu",
+      "expected": [
+        "NS-026"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-026",
+          "title": "Brown wallet",
+          "score": 0.33188
+        },
+        {
+          "id": "NS-039",
+          "title": "Silver bottle",
+          "score": 0.19193
+        },
+        {
+          "id": "NS-037",
+          "title": "Silver bottle",
+          "score": 0.16339
+        },
+        {
+          "id": "NS-012",
+          "title": "Charcoal suitcase",
+          "score": 0.16031
+        },
+        {
+          "id": "NS-025",
+          "title": "Brown wallet",
+          "score": 0.10779
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L11",
+      "text": "મારા હેડફોનનો જમણો સાંધો તૂટી ગયો હતો એટલે લાલ પ્લાસ્ટિકની પટ્ટીથી બાંધ્યો હતો.",
+      "lang": "gu",
+      "expected": [
+        "NS-036"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-036",
+          "title": "Black headphones",
+          "score": 0.47376
+        },
+        {
+          "id": "NS-032",
+          "title": "Black headphones",
+          "score": 0.35702
+        },
+        {
+          "id": "NS-031",
+          "title": "Black headphones",
+          "score": 0.31366
+        },
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 0.28481
+        },
+        {
+          "id": "NS-033",
+          "title": "Black headphones",
+          "score": 0.24536
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L12",
+      "text": "મારી આછા બદામી રંગની હેન્ડબેગના હાથા પર લાકડાના ચોરસ મણકા છે.",
+      "lang": "gu",
+      "expected": [
+        "NS-043"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-043",
+          "title": "Beige handbag",
+          "score": 0.41617
+        },
+        {
+          "id": "NS-048",
+          "title": "Beige handbag",
+          "score": 0.28336
+        },
+        {
+          "id": "NS-046",
+          "title": "Beige handbag",
+          "score": 0.26542
+        },
+        {
+          "id": "NS-047",
+          "title": "Beige handbag",
+          "score": 0.26315
+        },
+        {
+          "id": "NS-045",
+          "title": "Beige handbag",
+          "score": 0.24806
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L13",
+      "text": "నా నల్ల గొడుగు లోపల ఒక వైపు వెండి రంగు టేపు పొడవుగా అంటించి ఉంది.",
+      "lang": "te",
+      "expected": [
+        "NS-024"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-024",
+          "title": "Black folding umbrella",
+          "score": 0.17285
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 0.15922
+        },
+        {
+          "id": "NS-025",
+          "title": "Brown wallet",
+          "score": 0.13693
+        },
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 0.12465
+        },
+        {
+          "id": "NS-019",
+          "title": "Black folding umbrella",
+          "score": 0.11501
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "L14",
+      "text": "నా గోధుమ రంగు పర్సు లోపల ఆకుపచ్చ గుడ్డ ఉంటుంది. చిల్లర పెట్టే జేబుకి జిప్ ఉంది.",
+      "lang": "te",
+      "expected": [
+        "NS-028"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 0.28981
+        },
+        {
+          "id": "NS-027",
+          "title": "Brown wallet",
+          "score": 0.28584
+        },
+        {
+          "id": "NS-008",
+          "title": "Grey suitcase",
+          "score": 0.16118
+        },
+        {
+          "id": "NS-004",
+          "title": "Navy backpack",
+          "score": 0.14957
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 0.13126
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L15",
+      "text": "నా స్టీల్ సీసా మెడ దగ్గర రెండు సమాంతర గీతలు ఉన్నాయి. మూతకి ఎర్ర తాడు కట్టి ఉంది.",
+      "lang": "te",
+      "expected": [
+        "NS-038"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "score": 0.37817
+        },
+        {
+          "id": "NS-042",
+          "title": "Silver bottle",
+          "score": 0.29496
+        },
+        {
+          "id": "NS-041",
+          "title": "Silver bottle",
+          "score": 0.24605
+        },
+        {
+          "id": "NS-040",
+          "title": "Silver bottle",
+          "score": 0.19069
+        },
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 0.18346
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "L16",
+      "text": "నా లేత గోధుమ రంగు చేతి సంచిలో లోపలి జేబు జిప్‌కి ఊదా రంగు ఉన్ని కుచ్చు ఉంది.",
+      "lang": "te",
+      "expected": [
+        "NS-047"
+      ],
+      "kind": "match",
+      "split": "languages",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-047",
+          "title": "Beige handbag",
+          "score": 0.38091
+        },
+        {
+          "id": "NS-046",
+          "title": "Beige handbag",
+          "score": 0.26458
+        },
+        {
+          "id": "NS-048",
+          "title": "Beige handbag",
+          "score": 0.19325
+        },
+        {
+          "id": "NS-004",
+          "title": "Navy backpack",
+          "score": 0.17889
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 0.1472
+        }
+      ],
+      "signal": "review"
+    }
+  ],
+  "completedAt": "2026-12-17T09:54:15.763Z"
+}

@@ -1,0 +1,1978 @@
+{
+  "scope": "Post-hoc review of saved Param 2 shortlists. No ranking changes. Category filtering assumes independent, correct item-type confirmation.",
+  "splits": {
+    "dev": {
+      "summary": {
+        "match": {
+          "total": 12,
+          "weak": 0,
+          "coverage": 0,
+          "either": 0,
+          "panelShown": 12,
+          "panelContainsAllTargets": 12
+        },
+        "absent": {
+          "total": 12,
+          "weak": 9,
+          "coverage": 12,
+          "either": 12
+        }
+      },
+      "cases": [
+        {
+          "id": "Q01",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-001",
+            "NS-006",
+            "NS-002"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q02",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-008",
+            "NS-009",
+            "NS-007"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q03",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-015",
+            "NS-017"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q04",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-022",
+            "NS-020",
+            "NS-019"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q05",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-029",
+            "NS-026"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q06",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-036",
+            "NS-031",
+            "NS-032"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "C01",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-001",
+            "NS-004"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "C02",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-008",
+            "NS-007",
+            "NS-011"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "C03",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-015",
+            "NS-017",
+            "NS-018"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "C04",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-022",
+            "NS-019",
+            "NS-020"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "C05",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-029",
+            "NS-030"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "C06",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-036",
+            "NS-031",
+            "NS-032"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "C07",
+          "lang": "en",
+          "kind": "absent",
+          "weak": true,
+          "coverage": "category",
+          "panel": [
+            "NS-047",
+            "NS-044"
+          ]
+        },
+        {
+          "id": "C08",
+          "lang": "en",
+          "kind": "absent",
+          "weak": false,
+          "coverage": "color",
+          "panel": [
+            "NS-008",
+            "NS-012",
+            "NS-007"
+          ]
+        },
+        {
+          "id": "C09",
+          "lang": "en",
+          "kind": "absent",
+          "weak": false,
+          "coverage": "category",
+          "panel": []
+        },
+        {
+          "id": "C10",
+          "lang": "en",
+          "kind": "absent",
+          "weak": true,
+          "coverage": "category",
+          "panel": []
+        },
+        {
+          "id": "C11",
+          "lang": "hi",
+          "kind": "absent",
+          "weak": true,
+          "coverage": "category",
+          "panel": [
+            "NS-032",
+            "NS-033"
+          ]
+        },
+        {
+          "id": "C12",
+          "lang": "hi",
+          "kind": "absent",
+          "weak": true,
+          "coverage": "color",
+          "panel": [
+            "NS-047",
+            "NS-046"
+          ]
+        },
+        {
+          "id": "C13",
+          "lang": "hi",
+          "kind": "absent",
+          "weak": true,
+          "coverage": "category",
+          "panel": []
+        },
+        {
+          "id": "C14",
+          "lang": "hi",
+          "kind": "absent",
+          "weak": true,
+          "coverage": "category",
+          "panel": []
+        },
+        {
+          "id": "C15",
+          "lang": "mr",
+          "kind": "absent",
+          "weak": true,
+          "coverage": "color",
+          "panel": [
+            "NS-022",
+            "NS-019",
+            "NS-020"
+          ]
+        },
+        {
+          "id": "C16",
+          "lang": "mr",
+          "kind": "absent",
+          "weak": false,
+          "coverage": "category",
+          "panel": [
+            "NS-031",
+            "NS-036",
+            "NS-034"
+          ]
+        },
+        {
+          "id": "C17",
+          "lang": "mr",
+          "kind": "absent",
+          "weak": true,
+          "coverage": "category",
+          "panel": [
+            "NS-008",
+            "NS-011",
+            "NS-012"
+          ]
+        },
+        {
+          "id": "C18",
+          "lang": "mr",
+          "kind": "absent",
+          "weak": true,
+          "coverage": "category",
+          "panel": [
+            "NS-030",
+            "NS-025"
+          ]
+        }
+      ]
+    },
+    "test": {
+      "summary": {
+        "match": {
+          "total": 36,
+          "weak": 4,
+          "coverage": 0,
+          "either": 4,
+          "panelShown": 33,
+          "panelContainsAllTargets": 32
+        },
+        "absent": {
+          "total": 6,
+          "weak": 2,
+          "coverage": 5,
+          "either": 5
+        },
+        "ambiguous": {
+          "total": 6,
+          "weak": 2,
+          "coverage": 0,
+          "either": 2,
+          "panelShown": 6,
+          "panelContainsAllTargets": 4
+        }
+      },
+      "cases": [
+        {
+          "id": "Q07",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-004",
+            "NS-002"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q08",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-007",
+            "NS-008",
+            "NS-010"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q09",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-010",
+            "NS-008"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q10",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-013",
+            "NS-017",
+            "NS-018"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q11",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-002",
+            "NS-006",
+            "NS-004"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q12",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-005",
+            "NS-001",
+            "NS-006"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q13",
+          "lang": "en",
+          "kind": "match",
+          "weak": true,
+          "coverage": null,
+          "panel": [],
+          "panelContainsAllTargets": false,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q14",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-014",
+            "NS-015",
+            "NS-016"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q15",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-003",
+            "NS-001",
+            "NS-005"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q16",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-006",
+            "NS-004"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q17",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-009",
+            "NS-011"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q18",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-012",
+            "NS-008"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q19",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-017",
+            "NS-016",
+            "NS-014"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q20",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-019",
+            "NS-020",
+            "NS-022"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q21",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [],
+          "panelContainsAllTargets": false,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q22",
+          "lang": "hi",
+          "kind": "match",
+          "weak": true,
+          "coverage": null,
+          "panel": [
+            "NS-028",
+            "NS-027"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q23",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-017",
+            "NS-016",
+            "NS-014"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q24",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-020",
+            "NS-019"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q25",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-023",
+            "NS-021",
+            "NS-019"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q26",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-026",
+            "NS-025"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q27",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-018",
+            "NS-014",
+            "NS-013"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q28",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-023",
+            "NS-021",
+            "NS-024"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q29",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-024",
+            "NS-022",
+            "NS-020"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q30",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-028",
+            "NS-027",
+            "NS-026"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q31",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-031",
+            "NS-034",
+            "NS-033"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q32",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-034",
+            "NS-031",
+            "NS-032"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q33",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-037",
+            "NS-040",
+            "NS-039"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q34",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-043",
+            "NS-047"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q35",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-032",
+            "NS-034",
+            "NS-036"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q36",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-035",
+            "NS-031",
+            "NS-034"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q37",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-038",
+            "NS-040",
+            "NS-041"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q38",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-044",
+            "NS-043",
+            "NS-048"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q39",
+          "lang": "mr",
+          "kind": "match",
+          "weak": true,
+          "coverage": null,
+          "panel": [
+            "NS-014",
+            "NS-017"
+          ],
+          "panelContainsAllTargets": false,
+          "top3": false,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q40",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-034",
+            "NS-033",
+            "NS-032"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q41",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-039",
+            "NS-037",
+            "NS-041"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "Q42",
+          "lang": "mr",
+          "kind": "match",
+          "weak": true,
+          "coverage": null,
+          "panel": [],
+          "panelContainsAllTargets": false,
+          "top3": false,
+          "top3WithCorrectCategory": false
+        },
+        {
+          "id": "Q43",
+          "lang": "en",
+          "kind": "absent",
+          "weak": false,
+          "coverage": "color",
+          "panel": [
+            "NS-008",
+            "NS-010",
+            "NS-007"
+          ]
+        },
+        {
+          "id": "Q44",
+          "lang": "en",
+          "kind": "absent",
+          "weak": false,
+          "coverage": "category",
+          "panel": [
+            "NS-023",
+            "NS-019"
+          ]
+        },
+        {
+          "id": "Q45",
+          "lang": "hi",
+          "kind": "absent",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-017",
+            "NS-014",
+            "NS-018"
+          ]
+        },
+        {
+          "id": "Q46",
+          "lang": "hi",
+          "kind": "absent",
+          "weak": true,
+          "coverage": "category",
+          "panel": [
+            "NS-013",
+            "NS-014"
+          ]
+        },
+        {
+          "id": "Q47",
+          "lang": "mr",
+          "kind": "absent",
+          "weak": false,
+          "coverage": "color",
+          "panel": [
+            "NS-037",
+            "NS-038",
+            "NS-039"
+          ]
+        },
+        {
+          "id": "Q48",
+          "lang": "mr",
+          "kind": "absent",
+          "weak": true,
+          "coverage": "category",
+          "panel": []
+        },
+        {
+          "id": "Q49",
+          "lang": "en",
+          "kind": "ambiguous",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-016",
+            "NS-017",
+            "NS-014"
+          ],
+          "panelContainsAllTargets": true
+        },
+        {
+          "id": "Q50",
+          "lang": "hi",
+          "kind": "ambiguous",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-023",
+            "NS-019",
+            "NS-021"
+          ],
+          "panelContainsAllTargets": true
+        },
+        {
+          "id": "Q51",
+          "lang": "mr",
+          "kind": "ambiguous",
+          "weak": true,
+          "coverage": null,
+          "panel": [
+            "NS-027",
+            "NS-028"
+          ],
+          "panelContainsAllTargets": true
+        },
+        {
+          "id": "Q52",
+          "lang": "en",
+          "kind": "ambiguous",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-033",
+            "NS-034",
+            "NS-031"
+          ],
+          "panelContainsAllTargets": true
+        },
+        {
+          "id": "Q53",
+          "lang": "hi",
+          "kind": "ambiguous",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-037",
+            "NS-038",
+            "NS-041"
+          ],
+          "panelContainsAllTargets": false
+        },
+        {
+          "id": "Q54",
+          "lang": "mr",
+          "kind": "ambiguous",
+          "weak": true,
+          "coverage": null,
+          "panel": [
+            "NS-043",
+            "NS-046"
+          ],
+          "panelContainsAllTargets": false
+        }
+      ]
+    },
+    "stress": {
+      "summary": {
+        "match": {
+          "total": 48,
+          "weak": 4,
+          "coverage": 0,
+          "either": 4,
+          "panelShown": 48,
+          "panelContainsAllTargets": 44
+        }
+      },
+      "cases": [
+        {
+          "id": "S01",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-001",
+            "NS-006"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S02",
+          "lang": "mr",
+          "kind": "match",
+          "weak": true,
+          "coverage": null,
+          "panel": [
+            "NS-025",
+            "NS-027"
+          ],
+          "panelContainsAllTargets": false,
+          "top3": false,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S03",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-003",
+            "NS-004",
+            "NS-006"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S04",
+          "lang": "hinglish",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-004",
+            "NS-005",
+            "NS-006"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S05",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-005",
+            "NS-001"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S06",
+          "lang": "mr",
+          "kind": "match",
+          "weak": true,
+          "coverage": null,
+          "panel": [
+            "NS-002",
+            "NS-004"
+          ],
+          "panelContainsAllTargets": false,
+          "top3": false,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S07",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-007",
+            "NS-008"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S08",
+          "lang": "hinglish",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-008",
+            "NS-011",
+            "NS-009"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S09",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-008",
+            "NS-012",
+            "NS-009"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S10",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-008",
+            "NS-010"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S11",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-011",
+            "NS-008",
+            "NS-012"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S12",
+          "lang": "hinglish",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-012",
+            "NS-010",
+            "NS-008"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S13",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-013",
+            "NS-014",
+            "NS-017"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S14",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-014",
+            "NS-015",
+            "NS-017"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S15",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-015",
+            "NS-014",
+            "NS-017"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S16",
+          "lang": "hinglish",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-016",
+            "NS-017",
+            "NS-013"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S17",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-017",
+            "NS-014",
+            "NS-016"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S18",
+          "lang": "mr",
+          "kind": "match",
+          "weak": true,
+          "coverage": null,
+          "panel": [
+            "NS-015",
+            "NS-018"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": false,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S19",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-019",
+            "NS-020",
+            "NS-021"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S20",
+          "lang": "hinglish",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-020",
+            "NS-019",
+            "NS-022"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S21",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-023",
+            "NS-021",
+            "NS-022"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S22",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-022",
+            "NS-019"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S23",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-023",
+            "NS-021",
+            "NS-019"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S24",
+          "lang": "hinglish",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-024",
+            "NS-020",
+            "NS-023"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S25",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-025",
+            "NS-026",
+            "NS-030"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S26",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-026",
+            "NS-025"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S27",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-027",
+            "NS-028",
+            "NS-025"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S28",
+          "lang": "hinglish",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-028",
+            "NS-027",
+            "NS-025"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S29",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-029",
+            "NS-030",
+            "NS-025"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S30",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-014",
+            "NS-015"
+          ],
+          "panelContainsAllTargets": false,
+          "top3": false,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S31",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-031",
+            "NS-035",
+            "NS-036"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S32",
+          "lang": "hinglish",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-032",
+            "NS-036",
+            "NS-031"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S33",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-036",
+            "NS-031",
+            "NS-034"
+          ],
+          "panelContainsAllTargets": false,
+          "top3": false,
+          "top3WithCorrectCategory": false
+        },
+        {
+          "id": "S34",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-034",
+            "NS-032",
+            "NS-033"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S35",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-035",
+            "NS-031",
+            "NS-033"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S36",
+          "lang": "hinglish",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-036",
+            "NS-035",
+            "NS-031"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S37",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-037",
+            "NS-042",
+            "NS-039"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S38",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-038",
+            "NS-039",
+            "NS-037"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S39",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-039",
+            "NS-037",
+            "NS-042"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S40",
+          "lang": "hinglish",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-040",
+            "NS-041",
+            "NS-042"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S41",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-040",
+            "NS-041",
+            "NS-038"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S42",
+          "lang": "mr",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-042",
+            "NS-039",
+            "NS-041"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S43",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-043",
+            "NS-048",
+            "NS-047"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S44",
+          "lang": "hinglish",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-044",
+            "NS-048",
+            "NS-046"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S45",
+          "lang": "hi",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-045",
+            "NS-047"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S46",
+          "lang": "mr",
+          "kind": "match",
+          "weak": true,
+          "coverage": null,
+          "panel": [
+            "NS-046",
+            "NS-047"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S47",
+          "lang": "en",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-047",
+            "NS-046"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "S48",
+          "lang": "hinglish",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-048",
+            "NS-047",
+            "NS-046"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        }
+      ]
+    },
+    "languages": {
+      "summary": {
+        "match": {
+          "total": 16,
+          "weak": 2,
+          "coverage": 0,
+          "either": 2,
+          "panelShown": 15,
+          "panelContainsAllTargets": 15
+        }
+      },
+      "cases": [
+        {
+          "id": "L01",
+          "lang": "ta",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-001",
+            "NS-002",
+            "NS-006"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L02",
+          "lang": "ta",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-008",
+            "NS-012"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L03",
+          "lang": "ta",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-015",
+            "NS-014",
+            "NS-018"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L04",
+          "lang": "ta",
+          "kind": "match",
+          "weak": true,
+          "coverage": null,
+          "panel": [],
+          "panelContainsAllTargets": false,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L05",
+          "lang": "bn",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-005",
+            "NS-004",
+            "NS-002"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L06",
+          "lang": "bn",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-011",
+            "NS-008",
+            "NS-007"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L07",
+          "lang": "bn",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-019",
+            "NS-020"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L08",
+          "lang": "bn",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-034",
+            "NS-033",
+            "NS-031"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L09",
+          "lang": "gu",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-013",
+            "NS-017"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L10",
+          "lang": "gu",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-026",
+            "NS-025"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L11",
+          "lang": "gu",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-036",
+            "NS-032",
+            "NS-031"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L12",
+          "lang": "gu",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-043",
+            "NS-048",
+            "NS-046"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L13",
+          "lang": "te",
+          "kind": "match",
+          "weak": true,
+          "coverage": null,
+          "panel": [
+            "NS-024",
+            "NS-020"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L14",
+          "lang": "te",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-028",
+            "NS-027"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L15",
+          "lang": "te",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-038",
+            "NS-042",
+            "NS-041"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        },
+        {
+          "id": "L16",
+          "lang": "te",
+          "kind": "match",
+          "weak": false,
+          "coverage": null,
+          "panel": [
+            "NS-047",
+            "NS-046",
+            "NS-048"
+          ],
+          "panelContainsAllTargets": true,
+          "top3": true,
+          "top3WithCorrectCategory": true
+        }
+      ]
+    }
+  }
+}

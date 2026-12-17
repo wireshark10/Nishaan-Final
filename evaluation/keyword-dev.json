@@ -1,0 +1,997 @@
+{
+  "mode": "keyword",
+  "split": "dev",
+  "system": {
+    "name": "BM25",
+    "k1": 1.2,
+    "b": 0.75,
+    "strategy": "rich-bm25-v2"
+  },
+  "completedAt": "2026-12-17T08:32:17.121Z",
+  "corpusHash": "414efddb5e81db759f8e943bc7d708e3db77aa3b734b10de5cb0b173b571dae6",
+  "queriesHash": "3718635a2d286acda5ca654cc064e21bd9badafe74c7d918d5bd9953e8e8d1fb",
+  "cutoff": 10.89953,
+  "metrics": {
+    "unique": {
+      "all unique targets": {
+        "n": 12,
+        "top1": 7,
+        "top3": 8,
+        "top5": 8,
+        "mrr": 0.61111
+      },
+      "cross-language": {
+        "n": 6,
+        "top1": 1,
+        "top3": 2,
+        "top5": 2,
+        "mrr": 0.22222
+      },
+      "same-language": {
+        "n": 6,
+        "top1": 6,
+        "top3": 6,
+        "top5": 6,
+        "mrr": 1
+      },
+      "hi": {
+        "n": 4,
+        "top1": 2,
+        "top3": 2,
+        "top5": 2,
+        "mrr": 0.5
+      },
+      "mr": {
+        "n": 4,
+        "top1": 2,
+        "top3": 2,
+        "top5": 2,
+        "mrr": 0.5
+      },
+      "en": {
+        "n": 4,
+        "top1": 3,
+        "top3": 4,
+        "top5": 4,
+        "mrr": 0.83333
+      }
+    },
+    "ambiguous": {
+      "n": 0,
+      "twoOrMoreExpectedInTop3": 0
+    },
+    "absent": {
+      "n": 12,
+      "returnedAny": 12
+    },
+    "warning": {
+      "flaggedAbsent": 11,
+      "unflaggedAbsent": 1,
+      "flaggedPresent": 4,
+      "correctTop3WithoutWarning": 7
+    }
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "text": "मेरे बैग की चेन टूट गई थी, उसकी जगह हरा फीता बाँधा था।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-001"
+      ],
+      "split": "dev",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-005",
+          "title": "Navy backpack",
+          "score": 8.43061
+        },
+        {
+          "id": "NS-041",
+          "title": "Silver bottle",
+          "score": 5.48279
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 4.85004
+        },
+        {
+          "id": "NS-044",
+          "title": "Beige handbag",
+          "score": 4.38939
+        },
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 4.17319
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q02",
+      "text": "I lost a small roller case. One wheel had already fallen off and there's a yellow triangle by the grip.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-008"
+      ],
+      "split": "dev",
+      "cross": true,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-008",
+          "title": "Grey suitcase",
+          "score": 7.20434
+        },
+        {
+          "id": "NS-018",
+          "title": "Steel lunchbox",
+          "score": 7.16607
+        },
+        {
+          "id": "NS-009",
+          "title": "Grey suitcase",
+          "score": 6.81178
+        },
+        {
+          "id": "NS-045",
+          "title": "Beige handbag",
+          "score": 5.3127
+        },
+        {
+          "id": "NS-042",
+          "title": "Silver bottle",
+          "score": 5.25721
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q03",
+      "text": "माझ्या तीन मजली डब्याची कडी तुटली होती. बंद करण्यासाठी तिथे तांब्याची तार वाकवून लावली होती.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-015"
+      ],
+      "split": "dev",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-016",
+          "title": "Steel lunchbox",
+          "score": 6.9097
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 3.72229
+        },
+        {
+          "id": "NS-001",
+          "title": "Navy backpack",
+          "score": 3.498
+        },
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 3.31239
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 2.77971
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q04",
+      "text": "My umbrella has a piece of red cloth sewn over a tear toward the bottom. The piece is cut like a triangle.",
+      "lang": "en",
+      "kind": "match",
+      "expected": [
+        "NS-022"
+      ],
+      "split": "dev",
+      "cross": true,
+      "rank": 3,
+      "top5": [
+        {
+          "id": "NS-012",
+          "title": "Charcoal suitcase",
+          "score": 10.89953
+        },
+        {
+          "id": "NS-021",
+          "title": "Black folding umbrella",
+          "score": 10.10659
+        },
+        {
+          "id": "NS-022",
+          "title": "Black folding umbrella",
+          "score": 8.44118
+        },
+        {
+          "id": "NS-036",
+          "title": "Black headphones",
+          "score": 7.80246
+        },
+        {
+          "id": "NS-024",
+          "title": "Black folding umbrella",
+          "score": 7.3573
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "Q05",
+      "text": "हरवलेलं पाकीट चामड्याचं आहे. पुढच्या बाजूला दाबून उमटवलेली पानाची छोटी आकृती आहे.",
+      "lang": "mr",
+      "kind": "match",
+      "expected": [
+        "NS-029"
+      ],
+      "split": "dev",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-025",
+          "title": "Brown wallet",
+          "score": 8.37272
+        },
+        {
+          "id": "NS-004",
+          "title": "Navy backpack",
+          "score": 5.29439
+        },
+        {
+          "id": "NS-037",
+          "title": "Silver bottle",
+          "score": 4.69313
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 3.76919
+        },
+        {
+          "id": "NS-040",
+          "title": "Silver bottle",
+          "score": 3.72643
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "Q06",
+      "text": "बिना तार वाले हेडफ़ोन का दायाँ जोड़ चटक गया था। मैंने दरार के पास से लाल प्लास्टिक की पट्टी डालकर उसे कस दिया था।",
+      "lang": "hi",
+      "kind": "match",
+      "expected": [
+        "NS-036"
+      ],
+      "split": "dev",
+      "cross": true,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-035",
+          "title": "Black headphones",
+          "score": 19.2979
+        },
+        {
+          "id": "NS-032",
+          "title": "Black headphones",
+          "score": 14.37381
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 9.67289
+        },
+        {
+          "id": "NS-008",
+          "title": "Grey suitcase",
+          "score": 7.87529
+        },
+        {
+          "id": "NS-023",
+          "title": "Black folding umbrella",
+          "score": 7.54727
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "C01",
+      "lang": "mr",
+      "text": "पाठीवरच्या गडद निळ्या पिशवीची साखळी तुटली म्हणून मी ओढायला हिरवी फीत लावली होती.",
+      "kind": "match",
+      "expected": [
+        "NS-001"
+      ],
+      "split": "dev",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-001",
+          "title": "Navy backpack",
+          "score": 15.95242
+        },
+        {
+          "id": "NS-004",
+          "title": "Navy backpack",
+          "score": 13.27316
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 2.62217
+        },
+        {
+          "id": "NS-010",
+          "title": "Grey suitcase",
+          "score": 2.58723
+        },
+        {
+          "id": "NS-043",
+          "title": "Beige handbag",
+          "score": 2.58723
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "C02",
+      "lang": "hi",
+      "text": "मेरे सलेटी सूटकेस का एक पहिया निकल गया था। हैंडल के पास पीला तिकोना स्टिकर था।",
+      "kind": "match",
+      "expected": [
+        "NS-008"
+      ],
+      "split": "dev",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-008",
+          "title": "Grey suitcase",
+          "score": 25.46472
+        },
+        {
+          "id": "NS-011",
+          "title": "Grey suitcase",
+          "score": 12.13403
+        },
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 5.77773
+        },
+        {
+          "id": "NS-029",
+          "title": "Brown wallet",
+          "score": 5.59894
+        },
+        {
+          "id": "NS-023",
+          "title": "Black folding umbrella",
+          "score": 5.5045
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "C03",
+      "lang": "en",
+      "text": "My steel food carrier has three tiers. I fixed a clasp with some copper wire.",
+      "kind": "match",
+      "expected": [
+        "NS-015"
+      ],
+      "split": "dev",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-015",
+          "title": "Steel lunchbox",
+          "score": 28.06293
+        },
+        {
+          "id": "NS-018",
+          "title": "Steel lunchbox",
+          "score": 9.48662
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 7.99004
+        },
+        {
+          "id": "NS-016",
+          "title": "Steel lunchbox",
+          "score": 7.51704
+        },
+        {
+          "id": "NS-042",
+          "title": "Silver bottle",
+          "score": 5.40316
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "C04",
+      "lang": "mr",
+      "text": "माझ्या काळ्या छत्रीला खालच्या बाजूला लाल त्रिकोणी कापड शिवले आहे.",
+      "kind": "match",
+      "expected": [
+        "NS-022"
+      ],
+      "split": "dev",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-022",
+          "title": "Black folding umbrella",
+          "score": 11.44176
+        },
+        {
+          "id": "NS-025",
+          "title": "Brown wallet",
+          "score": 8.37272
+        },
+        {
+          "id": "NS-016",
+          "title": "Steel lunchbox",
+          "score": 4.89185
+        },
+        {
+          "id": "NS-037",
+          "title": "Silver bottle",
+          "score": 4.69313
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 4.43995
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "C05",
+      "lang": "hi",
+      "text": "मेरे चमड़े के बटुए पर सामने की तरफ एक छोटा पत्ता उकेरा हुआ है।",
+      "kind": "match",
+      "expected": [
+        "NS-029"
+      ],
+      "split": "dev",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-029",
+          "title": "Brown wallet",
+          "score": 23.0339
+        },
+        {
+          "id": "NS-011",
+          "title": "Grey suitcase",
+          "score": 10.46891
+        },
+        {
+          "id": "NS-041",
+          "title": "Silver bottle",
+          "score": 9.21691
+        },
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 8.31162
+        },
+        {
+          "id": "NS-008",
+          "title": "Grey suitcase",
+          "score": 8.15291
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "C06",
+      "lang": "en",
+      "text": "I fixed a crack in the right hinge of my headphones with a red cable tie.",
+      "kind": "match",
+      "expected": [
+        "NS-036"
+      ],
+      "split": "dev",
+      "cross": false,
+      "rank": 1,
+      "top5": [
+        {
+          "id": "NS-036",
+          "title": "Black headphones",
+          "score": 26.42923
+        },
+        {
+          "id": "NS-033",
+          "title": "Black headphones",
+          "score": 8.88754
+        },
+        {
+          "id": "NS-006",
+          "title": "Blue backpack",
+          "score": 5.96283
+        },
+        {
+          "id": "NS-035",
+          "title": "Black headphones",
+          "score": 5.07955
+        },
+        {
+          "id": "NS-045",
+          "title": "Beige handbag",
+          "score": 5.06208
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "C07",
+      "lang": "en",
+      "text": "Small leather camera case with two gold locks and a long braided sling.",
+      "kind": "absent",
+      "expected": [],
+      "split": "dev",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-012",
+          "title": "Charcoal suitcase",
+          "score": 8.1526
+        },
+        {
+          "id": "NS-003",
+          "title": "Navy backpack",
+          "score": 6.54771
+        },
+        {
+          "id": "NS-009",
+          "title": "Grey suitcase",
+          "score": 5.61763
+        },
+        {
+          "id": "NS-036",
+          "title": "Black headphones",
+          "score": 4.61444
+        },
+        {
+          "id": "NS-030",
+          "title": "Tan wallet",
+          "score": 4.55558
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "C08",
+      "lang": "en",
+      "text": "A purple suitcase with my initials painted along the side and a broken lock.",
+      "kind": "absent",
+      "expected": [],
+      "split": "dev",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-015",
+          "title": "Steel lunchbox",
+          "score": 7.03293
+        },
+        {
+          "id": "NS-009",
+          "title": "Grey suitcase",
+          "score": 6.94993
+        },
+        {
+          "id": "NS-012",
+          "title": "Charcoal suitcase",
+          "score": 6.81973
+        },
+        {
+          "id": "NS-039",
+          "title": "Silver bottle",
+          "score": 6.04797
+        },
+        {
+          "id": "NS-010",
+          "title": "Grey suitcase",
+          "score": 5.89166
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "C09",
+      "lang": "en",
+      "text": "I lost a red bicycle helmet with a black chin strap.",
+      "kind": "absent",
+      "expected": [],
+      "split": "dev",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-036",
+          "title": "Black headphones",
+          "score": 7.53941
+        },
+        {
+          "id": "NS-045",
+          "title": "Beige handbag",
+          "score": 5.01172
+        },
+        {
+          "id": "NS-048",
+          "title": "Beige handbag",
+          "score": 4.85541
+        },
+        {
+          "id": "NS-003",
+          "title": "Navy backpack",
+          "score": 4.51279
+        },
+        {
+          "id": "NS-039",
+          "title": "Silver bottle",
+          "score": 3.89348
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "C10",
+      "lang": "en",
+      "text": "My cream cotton jacket had a badge shaped like a kite.",
+      "kind": "absent",
+      "expected": [],
+      "split": "dev",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-012",
+          "title": "Charcoal suitcase",
+          "score": 6.77817
+        },
+        {
+          "id": "NS-009",
+          "title": "Grey suitcase",
+          "score": 5.21012
+        },
+        {
+          "id": "NS-014",
+          "title": "Steel lunchbox",
+          "score": 2.81201
+        },
+        {
+          "id": "NS-026",
+          "title": "Brown wallet",
+          "score": 2.55337
+        },
+        {
+          "id": "NS-030",
+          "title": "Tan wallet",
+          "score": 1.65936
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "C11",
+      "lang": "hi",
+      "text": "सफेद कपड़े की टोपी पर सामने नीली चिड़िया की कढ़ाई है।",
+      "kind": "absent",
+      "expected": [],
+      "split": "dev",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-044",
+          "title": "Beige handbag",
+          "score": 13.25735
+        },
+        {
+          "id": "NS-032",
+          "title": "Black headphones",
+          "score": 8.9003
+        },
+        {
+          "id": "NS-029",
+          "title": "Brown wallet",
+          "score": 7.62623
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 7.54746
+        },
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 6.9973
+        }
+      ],
+      "signal": "review"
+    },
+    {
+      "id": "C12",
+      "lang": "hi",
+      "text": "मेरे पीले बैग की दोनों पट्टियों पर गुलाबी फूल बने हैं।",
+      "kind": "absent",
+      "expected": [],
+      "split": "dev",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-005",
+          "title": "Navy backpack",
+          "score": 10.0148
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 7.09811
+        },
+        {
+          "id": "NS-047",
+          "title": "Beige handbag",
+          "score": 6.05639
+        },
+        {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "score": 6.02312
+        },
+        {
+          "id": "NS-044",
+          "title": "Beige handbag",
+          "score": 5.56753
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "C13",
+      "lang": "hi",
+      "text": "मेरी छोटी हरी डायरी में लाल धागे का बुकमार्क था।",
+      "kind": "absent",
+      "expected": [],
+      "split": "dev",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 5.14401
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 5.04833
+        },
+        {
+          "id": "NS-017",
+          "title": "Steel lunchbox",
+          "score": 5.04611
+        },
+        {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "score": 4.30304
+        },
+        {
+          "id": "NS-035",
+          "title": "Black headphones",
+          "score": 4.02222
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "C14",
+      "lang": "hi",
+      "text": "मेरा चमड़े का बेल्ट खो गया है। बकल पर पीतल का घोड़ा है।",
+      "kind": "absent",
+      "expected": [],
+      "split": "dev",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-029",
+          "title": "Brown wallet",
+          "score": 10.47365
+        },
+        {
+          "id": "NS-035",
+          "title": "Black headphones",
+          "score": 6.62186
+        },
+        {
+          "id": "NS-002",
+          "title": "Navy backpack",
+          "score": 6.27727
+        },
+        {
+          "id": "NS-032",
+          "title": "Black headphones",
+          "score": 5.93312
+        },
+        {
+          "id": "NS-020",
+          "title": "Black folding umbrella",
+          "score": 5.28967
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "C15",
+      "lang": "mr",
+      "text": "मी लाल छत्री विसरले. दांड्यावर काळ्या शाईने नाव लिहिलं आहे.",
+      "kind": "absent",
+      "expected": [],
+      "split": "dev",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-022",
+          "title": "Black folding umbrella",
+          "score": 7.7138
+        },
+        {
+          "id": "NS-019",
+          "title": "Black folding umbrella",
+          "score": 5.29439
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 4.43995
+        },
+        {
+          "id": "NS-038",
+          "title": "Silver bottle",
+          "score": 2.43739
+        },
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 1.60914
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "C16",
+      "lang": "mr",
+      "text": "निळ्या रंगाचा छोटा रेडिओ राहिला. त्याच्या एका बाजूला भेग आहे.",
+      "kind": "absent",
+      "expected": [],
+      "split": "dev",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 10.10664
+        },
+        {
+          "id": "NS-037",
+          "title": "Silver bottle",
+          "score": 7.21321
+        },
+        {
+          "id": "NS-043",
+          "title": "Beige handbag",
+          "score": 6.99075
+        },
+        {
+          "id": "NS-010",
+          "title": "Grey suitcase",
+          "score": 6.35386
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 4.80453
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "C17",
+      "lang": "mr",
+      "text": "गाडीमध्ये माझी चांदीची अंगठी पडली. त्यावर हिरवा खडा आहे.",
+      "kind": "absent",
+      "expected": [],
+      "split": "dev",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 1.60914
+        },
+        {
+          "id": "NS-034",
+          "title": "Black headphones",
+          "score": 1.60914
+        },
+        {
+          "id": "NS-013",
+          "title": "Steel lunchbox",
+          "score": 1.59464
+        },
+        {
+          "id": "NS-007",
+          "title": "Grey suitcase",
+          "score": 1.58041
+        },
+        {
+          "id": "NS-004",
+          "title": "Navy backpack",
+          "score": 1.56643
+        }
+      ],
+      "signal": "weak"
+    },
+    {
+      "id": "C18",
+      "lang": "mr",
+      "text": "माझ्या घड्याळाला तपकिरी पट्टा आणि सोनेरी काटे होते.",
+      "kind": "absent",
+      "expected": [],
+      "split": "dev",
+      "cross": null,
+      "rank": null,
+      "top5": [
+        {
+          "id": "NS-028",
+          "title": "Brown wallet",
+          "score": 3.31239
+        },
+        {
+          "id": "NS-025",
+          "title": "Brown wallet",
+          "score": 3.14044
+        }
+      ],
+      "signal": "weak"
+    }
+  ]
+}

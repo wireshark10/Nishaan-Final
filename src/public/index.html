@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e6">
+  <meta name="description" content="Nishaan is a fictional railway lost property desk for multilingual search and in-person verification.">
+  <title>Nishaan — Railway Lost Property Desk</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/coverage.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.9"/><path d="m15 15 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 4.3-7 10-7 10S5 14.3 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><rect x="5" y="6" width="14" height="15" rx="3"/><path d="M10 6V3h4v3M5 14h14m-4 1v2M3 12v6m18-6v6"/></symbol>
+    <symbol id="i-case" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M7 8v11m10-11v11"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4 14v-3a8 8 0 0 1 16 0v3m-16 0h2a2 2 0 0 1 2 2v3H6a2 2 0 0 1-2-2Zm16 0h-2a2 2 0 0 0-2 2v3h2a2 2 0 0 0 2-2Z"/></symbol>
+    <symbol id="i-bottle" viewBox="0 0 24 24"><path d="M9 3h6v4l3 4v8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-8l3-4Zm0 4h6m-9 7h12"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 8V6a2 2 0 0 1 2-2h13v4m2 3V8H5a2 2 0 0 1-2-2v12a2 2 0 0 0 2 2h15v-4m-3-5h4v5h-4a2.5 2.5 0 0 1 0-5Z"/><path d="M17 13.5h.1"/></symbol>
+    <symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 18 0H3Zm9-9V1m0 11v7a2 2 0 0 0 4 0"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 9 5v8l-9 5-9-5V8l9-5Zm-9 5 9 5 9-5m-9 5v8M7.5 5.5l9 5"/></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 6h18v4a2 2 0 1 0 0 4v4H3v-4a2 2 0 1 0 0-4V6Zm12 0v2m0 3v2m0 3v2"/></symbol>
+    <symbol id="i-language" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.4 3.7 5.4 3.7 9s-1 6.6-3.7 9c-2.7-2.4-3.7-5.4-3.7-9s1-6.6 3.7-9Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5m-10 9H4V9h16v8h-3M7 14h10v7H7zm10-3h.5"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <a class="brand" href="/" aria-label="Nishaan home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <rect width="48" height="48" rx="9" fill="currentColor"/>
+          <path d="M14 36V12l20 24V12M20 12l14 17M14 19l14 17" fill="none" stroke="#faf5e9" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="14" cy="10.5" r="2.9" fill="#faf5e9"/><circle cx="34" cy="37.5" r="2.9" fill="#faf5e9"/>
+        </svg>
+        <span class="brand-name">Nishaan<span class="brand-script" lang="hi">निशान</span></span>
+      </a>
+      <a class="archive-link" href="rapid.html">Rapid Metro archive <span>↗</span></a>
+      <span class="mode-status" id="mode-status" role="status"><span class="status-light"></span><span id="mode-status-label">Checking search availability</span></span>
+    </div>
+  </header>
+
+  <main class="frame">
+    <section class="masthead" aria-labelledby="page-title">
+      <div class="masthead-copy">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> STAFF DESK</p>
+        <h1 id="page-title">Lost <em>&amp;</em> Found</h1>
+          <p class="masthead-note">One enquiry across four Mumbai stations · 48 fictional records</p>
+      </div>
+      <div class="rail-graphic" aria-hidden="true">
+        <svg viewBox="0 0 400 140" fill="none">
+          <defs>
+            <pattern id="rail-grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b9aa96" opacity=".5"/></pattern>
+          </defs>
+          <path d="M36 11h359v119H36z" fill="url(#rail-grid)"/>
+          <path d="M13 97h95q21 0 36-15l34-32q15-15 38-15h168" stroke="#c5ae89" stroke-width="2" stroke-dasharray="3 5"/>
+          <path d="M12 87h92q25 0 43-18l29-28q17-17 43-17h166" stroke="#a93226" stroke-width="3"/>
+          <path d="M14 104h99q33 0 53-20l16-16q18-18 45-18h156" stroke="#173f3e" stroke-width="2"/>
+          <circle cx="57" cy="87" r="6.5" fill="#f5f0e6" stroke="#a93226" stroke-width="2.5"/>
+          <circle cx="220" cy="24" r="6.5" fill="#f5f0e6" stroke="#a93226" stroke-width="2.5"/>
+          <circle cx="344" cy="24" r="6.5" fill="#a93226"/>
+          <path d="M57 76v-9M220 14V4m124 30v15" stroke="#a93226" stroke-width="1"/>
+          <rect x="271" y="73" width="108" height="39" rx="3" transform="rotate(-5 271 73)" fill="#f5f0e6" stroke="#756b53" stroke-width="1.1"/>
+          <rect x="276" y="77" width="98" height="31" rx="1" transform="rotate(-5 276 77)" stroke="#756b53" stroke-width=".6" stroke-dasharray="2 2"/>
+          <text x="325" y="94" text-anchor="middle" letter-spacing="2.1" transform="rotate(-5 325 94)" class="rail-stamp">DEMO ROUTE</text>
+        </svg>
+      </div>
+    </section>
+
+    <div class="desk">
+      <section class="ticket search-ticket" aria-labelledby="search-heading">
+        <div class="search-header">
+          <span class="section-mark"><svg class="icon"><use href="#i-search"></use></svg></span>
+          <div>
+            <p class="eyebrow section-kicker">PROPERTY SEARCH</p>
+            <h2 id="search-heading">Describe the item</h2>
+          </div>
+        </div>
+        <form id="search-form">
+          <label for="query">Passenger’s description</label>
+          <textarea id="query" name="query" rows="4" maxlength="500" required autocomplete="off" placeholder="A blue bag with a green ribbon tied to the zip…"></textarea>
+          <div class="sample-row">
+            <span>Try a sample</span>
+            <button type="button" data-sample="en" disabled>English</button>
+            <button type="button" data-sample="hi" lang="hi" disabled>हिंदी</button>
+            <button type="button" data-sample="mr" lang="mr" disabled>मराठी</button>
+          </div>
+          <div class="filter-row">
+            <div>
+              <label for="station">Found at</label>
+              <div class="select-control">
+                <select id="station" name="station"><option value="">All stations</option></select>
+                <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+              </div>
+            </div>
+            <div>
+              <label for="category">Category</label>
+              <div class="select-control">
+                <select id="category" name="category"><option value="">All categories</option></select>
+                <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+              </div>
+            </div>
+          </div>
+          <div class="reporting-desk">
+            <label for="reporting-desk">Reporting desk</label>
+            <div class="select-control">
+              <select id="reporting-desk" aria-describedby="reporting-desk-help"><option value="">Any desk</option></select>
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </div>
+            <p id="reporting-desk-help">Desk taking the enquiry. Search results stay the same.</p>
+          </div>
+          <fieldset class="mode-picker" aria-describedby="engine-help">
+            <legend>Search engine</legend>
+            <div class="mode-options">
+              <label>
+                <input type="radio" name="mode" value="semantic" id="semantic-mode" disabled>
+                <span>Param 2</span>
+              </label>
+              <label>
+                <input type="radio" name="mode" value="keyword" id="keyword-mode" checked>
+                <span>Keyword</span>
+              </label>
+            </div>
+            <p id="engine-help">Checking search availability…</p>
+          </fieldset>
+          <button class="primary search-button" id="search-button" type="submit" disabled><span>Search register</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+        </form>
+        <div class="search-foot"><svg class="icon" aria-hidden="true"><use href="#i-language"></use></svg> Use fictional details only. Param 2 receives the search text.</div>
+      </section>
+
+      <section class="register" aria-labelledby="results-title">
+        <div class="register-header">
+          <div class="register-title">
+            <p class="eyebrow section-kicker">FOUND PROPERTY</p>
+            <h2 id="results-title">Property register</h2>
+          </div>
+          <button id="browse-button" class="outline" type="button" disabled>Browse all<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+        </div>
+        <p id="result-summary" class="result-summary" role="status" tabindex="-1">Loading records…</p>
+        <aside id="coverage" class="detail-alert" role="status" hidden></aside>
+        <div id="narrow" hidden></div>
+        <div id="detail-check" hidden></div>
+        <div id="result-actions" class="result-actions" hidden>
+          <button id="compare-button" class="outline" type="button" hidden></button>
+        </div>
+        <div id="clarification" class="clarification" hidden>
+          <span class="question-mark" aria-hidden="true">?</span>
+          <div><strong>Ask the passenger</strong><p id="clarification-text"></p></div>
+        </div>
+        <details id="comparison" class="comparison" hidden>
+          <summary>Compare both shortlists</summary>
+          <div id="comparison-lists" class="comparison-lists"></div>
+        </details>
+        <section id="lookalikes" class="lookalikes" aria-labelledby="lookalikes-title" hidden>
+          <div class="lookalikes-heading">
+            <h3 id="lookalikes-title">Compare lookalikes</h3>
+            <p id="lookalikes-metric"></p>
+          </div>
+          <div class="passenger-script">
+            <div class="passenger-script-controls">
+              <strong>Ask the passenger</strong>
+              <div class="script-languages" role="group" aria-label="Question language">
+                <button type="button" data-script-language="en" aria-pressed="true">English</button>
+                <button type="button" data-script-language="hi" lang="hi" aria-pressed="false">हिंदी</button>
+                <button type="button" data-script-language="mr" lang="mr" aria-pressed="false">मराठी</button>
+              </div>
+            </div>
+            <p id="passenger-question" aria-live="polite"></p>
+          </div>
+          <p class="lookalikes-staff">Staff reference</p>
+          <div id="lookalikes-records" class="lookalikes-records"></div>
+        </section>
+        <div class="result-list" id="result-list" aria-busy="true"></div>
+        <button id="dismiss-button" class="text-button" type="button" hidden>None of these</button>
+        <div class="verify-note">
+          <svg class="icon" aria-hidden="true"><use href="#i-ticket"></use></svg>
+          <p><strong>Verify in person.</strong> Staff must confirm identifying details before releasing property.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="frame footer">
+    <span><b>Nishaan</b> <span class="footer-dot">/</span> Demonstration desk</span>
+    <span>Fictional records · Unaffiliated with any railway operator</span>
+  </footer>
+
+  <dialog id="verification-dialog" aria-labelledby="ticket-title">
+    <article class="handoff-ticket">
+      <header class="handoff-header">
+        <div>
+          <p class="eyebrow">NISHAAN · STAFF HANDOFF</p>
+          <h2 id="ticket-title">Verification ticket</h2>
+        </div>
+        <form method="dialog">
+          <button class="icon-button" aria-label="Close verification ticket"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+        </form>
+      </header>
+      <div class="handoff-body">
+        <div class="handoff-reference">Record ID <span class="handoff-code" id="ticket-code"></span></div>
+        <p class="handoff-route" id="ticket-route"></p>
+        <dl id="ticket-fields"></dl>
+        <p id="ticket-travel" class="handoff-travel"></p>
+        <p><strong>Manual ownership check.</strong> Staff must ask the passenger to describe a distinguishing feature in person.</p>
+        <p>No claim, transfer, or release has been performed. Keep ownership details private.</p>
+        <p class="handoff-disclaimer">Demonstration only · Fictional property record</p>
+      </div>
+      <footer class="handoff-actions">
+        <button type="button" class="primary" id="print-button"><svg class="icon" aria-hidden="true"><use href="#i-print"></use></svg> Print ticket</button>
+      </footer>
+    </article>
+  </dialog>
+</body>
+</html>

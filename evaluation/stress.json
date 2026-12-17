@@ -1,0 +1,482 @@
+[
+  {
+    "id": "S01",
+    "text": "मेरा बैग छूट गया, बड़ी चेन हरे रिबन से खींचनी पड़ती है।",
+    "lang": "hi",
+    "expected": [
+      "NS-001"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S02",
+    "text": "दप्तर राहिलंय, बाटलीच्या खिशावर हिरवं चौकोनी कापड लावलंय.",
+    "lang": "mr",
+    "expected": [
+      "NS-002"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S03",
+    "text": "I left my rucksack behind, the front zipper jingles because there's a little brass bell.",
+    "lang": "en",
+    "expected": [
+      "NS-003"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S04",
+    "text": "Mera blue backpack reh gaya, saamne wali zip pe orange ribbon hai.",
+    "lang": "hinglish",
+    "expected": [
+      "NS-004"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S05",
+    "text": "बैग नहीं मिल रहा, दाहिने कंधे की पट्टी पर हरा रिबन है।",
+    "lang": "hi",
+    "expected": [
+      "NS-005"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S06",
+    "text": "माझी बॅग राहिली, मोठं झिप उघडायला करडी बुटाची लेस बांधलीय.",
+    "lang": "mr",
+    "expected": [
+      "NS-006"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S07",
+    "text": "Has a grey roller case turned up? There's red fabric wound round the top grip.",
+    "lang": "en",
+    "expected": [
+      "NS-007"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S08",
+    "text": "Grey suitcase reh gaya, ek wheel nahi hai aur peela triangle sticker laga hai.",
+    "lang": "hinglish",
+    "expected": [
+      "NS-008"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S09",
+    "text": "मेरा सूटकेस छूट गया, कोने पर चाँद की तरह पिचका निशान है।",
+    "lang": "hi",
+    "expected": [
+      "NS-009"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S10",
+    "text": "माझी सुटकेस हरवली, बाजूच्या हँडलला निळ्या लोकरीचा झुबका आहे.",
+    "lang": "mr",
+    "expected": [
+      "NS-010"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S11",
+    "text": "I lost a rolling case with a silver sticker you can feel the star on.",
+    "lang": "en",
+    "expected": [
+      "NS-011"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S12",
+    "text": "Suitcase reh gaya, neeche tape ke andar anda jaisa jala daag hai.",
+    "lang": "hinglish",
+    "expected": [
+      "NS-012"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S13",
+    "text": "मेरा स्टील का टिफिन छूट गया, ढक्कन पर नीली मछली बनी है।",
+    "lang": "hi",
+    "expected": [
+      "NS-013"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S14",
+    "text": "जेवणाचा डबा राहिलाय, आतल्या वाटीच्या कडेवर दातासारखं काहीतरी उभं आहे.",
+    "lang": "mr",
+    "expected": [
+      "NS-014"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S15",
+    "text": "I left my tiffin behind, one latch is just a bit of copper wire.",
+    "lang": "en",
+    "expected": [
+      "NS-015"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S16",
+    "text": "Steel tiffin reh gaya, lid pe purple dots aur do dabbe hain.",
+    "lang": "hinglish",
+    "expected": [
+      "NS-016"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S17",
+    "text": "टिफिन छूट गया, ऊपर बैंगनी निशान हैं और नीचे चम्मच अटकती है।",
+    "lang": "hi",
+    "expected": [
+      "NS-017"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S18",
+    "text": "स्टीलचा डबा कुठे मिळाला का? हँडलवर निळी रबरी नळी चढवलीय.",
+    "lang": "mr",
+    "expected": [
+      "NS-018"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S19",
+    "text": "Has anyone seen a folding brolly with a yellow string loop at the grip?",
+    "lang": "en",
+    "expected": [
+      "NS-019"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S20",
+    "text": "Kaali umbrella chhoot gayi, ek rib pe taar aur safed dhaaga bandha hai.",
+    "lang": "hinglish",
+    "expected": [
+      "NS-020"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S21",
+    "text": "काली छतरी छूट गई, नीला तारा है और लपेटने वाली पट्टी बटन से बंद होती है।",
+    "lang": "hi",
+    "expected": [
+      "NS-021"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S22",
+    "text": "छत्री विसरलो, कडेपाशी लाल त्रिकोण शिवलेला आहे.",
+    "lang": "mr",
+    "expected": [
+      "NS-022"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S23",
+    "text": "I lost my umbrella with the blue star and the wrap that sticks like Velcro.",
+    "lang": "en",
+    "expected": [
+      "NS-023"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S24",
+    "text": "Black umbrella reh gayi, ek panel ke andar chamakdar tape ki line hai.",
+    "lang": "hinglish",
+    "expected": [
+      "NS-024"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S25",
+    "text": "मेरा भूरा बटुआ छूट गया, बायाँ कोना मोटे सफेद धागे से सिला है।",
+    "lang": "hi",
+    "expected": [
+      "NS-025"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S26",
+    "text": "पाकीट राहिलंय, बाहेर उजवीकडे खाली पावसाच्या थेंबासारखा काळसर डाग आहे.",
+    "lang": "mr",
+    "expected": [
+      "NS-026"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S27",
+    "text": "Has anyone handed in a brown wallet with green inside and a popper for coins?",
+    "lang": "en",
+    "expected": [
+      "NS-027"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S28",
+    "text": "Brown wallet chhoot gaya, andar hara kapda hai aur coins ki zip wali pocket hai.",
+    "lang": "hinglish",
+    "expected": [
+      "NS-028"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S29",
+    "text": "मेरा बटुआ छूट गया, सामने चमड़े में पत्ते की छाप बनी है।",
+    "lang": "hi",
+    "expected": [
+      "NS-029"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S30",
+    "text": "पाकीट हरवलंय, वरच्या कोपऱ्यातल्या भोकाला पितळेची कडी आहे.",
+    "lang": "mr",
+    "expected": [
+      "NS-030"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S31",
+    "text": "I left my headphones behind, there's a little white half moon on the left side.",
+    "lang": "en",
+    "expected": [
+      "NS-031"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S32",
+    "text": "Headphones chhoot gaye, upar tooti band pe purple dhari wala kapda lapeta hai.",
+    "lang": "hinglish",
+    "expected": [
+      "NS-032"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S33",
+    "text": "मेरे हेडफोन छूट गए, सिर्फ दाएँ कुशन पर चौखाने वाला खोल चढ़ा है।",
+    "lang": "hi",
+    "expected": [
+      "NS-033"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S34",
+    "text": "हेडफोन राहिलेत, दोन्ही कानांच्या गाद्यांना चौकटीचं कापड चढवलंय.",
+    "lang": "mr",
+    "expected": [
+      "NS-034"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S35",
+    "text": "My headphones have a neon green triangle right where the left earpiece folds.",
+    "lang": "en",
+    "expected": [
+      "NS-035"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S36",
+    "text": "Mere headphones reh gaye, right hinge pe laal zip tie daali hui hai.",
+    "lang": "hinglish",
+    "expected": [
+      "NS-036"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S37",
+    "text": "मेरी बोतल छूट गई, नीचे काला तीर और ढक्कन पर नीला रबड़ का छल्ला है।",
+    "lang": "hi",
+    "expected": [
+      "NS-037"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S38",
+    "text": "पाण्याची बाटली राहिली, मानेवर दोन आडवे ओरखडे आणि झाकणाला लाल दोरी आहे.",
+    "lang": "mr",
+    "expected": [
+      "NS-038"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S39",
+    "text": "My bottle has a pale blue lid and a black arrow drawn on the bottom.",
+    "lang": "en",
+    "expected": [
+      "NS-039"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S40",
+    "text": "Steel bottle reh gayi, cap pe peela rubber band ganth wala, body ekdum plain.",
+    "lang": "hinglish",
+    "expected": [
+      "NS-040"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S41",
+    "text": "बोतल छूट गई, ढक्कन पर पीली डोरी है और बीच में गोल गड्ढा है।",
+    "lang": "hi",
+    "expected": [
+      "NS-041"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S42",
+    "text": "स्टीलची बाटली राहिली, काळं झाकण आहे आणि मानेवर उभा खोल ओरखडा आहे.",
+    "lang": "mr",
+    "expected": [
+      "NS-042"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S43",
+    "text": "I left my handbag behind, there are wooden cube beads at the handle attachment.",
+    "lang": "en",
+    "expected": [
+      "NS-043"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S44",
+    "text": "Beige handbag reh gaya, saamne pocket pe gol si metal ghanti hai.",
+    "lang": "hinglish",
+    "expected": [
+      "NS-044"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S45",
+    "text": "मेरा हैंडबैग छूट गया, फ्लैप के अंदर गहरे नीले धागे से आधा चाँद बना है।",
+    "lang": "hi",
+    "expected": [
+      "NS-045"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S46",
+    "text": "पर्स राहिली, बाहेरच्या खिशाच्या झिपला जांभळा झुबका लटकतोय.",
+    "lang": "mr",
+    "expected": [
+      "NS-046"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S47",
+    "text": "My handbag vanished, the zip inside has a little bunch of purple yarn dangling off it.",
+    "lang": "en",
+    "expected": [
+      "NS-047"
+    ],
+    "kind": "match",
+    "split": "stress"
+  },
+  {
+    "id": "S48",
+    "text": "Handbag chhoot gaya, andar pocket ki zip pe ek gol lakdi ka bead latakta hai.",
+    "lang": "hinglish",
+    "expected": [
+      "NS-048"
+    ],
+    "kind": "match",
+    "split": "stress"
+  }
+]
